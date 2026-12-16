@@ -43,5 +43,6 @@ __pycache__/
 *.wav
 *.mod
 
-## Old working copy of the list
+## Working copies of the list (the program only reads Gamelist.xml)
 Gamelist_old.xml
+Gamelist_?.xml

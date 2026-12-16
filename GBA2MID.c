@@ -10,6 +10,9 @@
 #include "CRC.h"
 #include "Gamelist.h"
 #include "Shared.h"
+#ifdef _WIN32
+#include <windows.h>
+#endif
 
 #define headerSize 192
 #define maxRomSize 0x02000000	/*32 MiB, the largest cart the GBA can address*/
@@ -24,58 +27,49 @@ uint8_t* romData;
 GameList* gameList;
 const GLRom* foundROM;
 
-/*Open Gamelist.xml from the working directory, or else from the folder the
-  program is in. Returns the database, or NULL after printing why not.*/
+/*Open Gamelist.xml from the folder the program is in, or else from the
+  working directory. Returns the database, or NULL after printing why not.*/
 GameList* openGameList(const char* exePath)
 {
 	static const char* listName = "Gamelist.xml";
-	char* path;
-	const char* slash;
-	size_t dirLength;
+	static char path[4096];
+	char* slash;
 	FILE* test;
-	GameList* list;
 
-	/*Working directory first*/
+	/*Next to the executable first, so the program works from any folder and
+	  when a ROM is dropped onto it*/
+	path[0] = '\0';
+#ifdef _WIN32
+	{
+		DWORD length = GetModuleFileNameA(NULL, path, (DWORD)sizeof(path));
+		if (length == 0 || length >= sizeof(path))
+			path[0] = '\0';
+	}
+#endif
+	if (path[0] == '\0' && strlen(exePath) < sizeof(path))
+		strcpy(path, exePath);
+	slash = strrchr(path, '\\');
+	if (strrchr(path, '/') > slash)
+		slash = strrchr(path, '/');
+	if (slash != NULL && (size_t)(slash + 1 - path) + strlen(listName) < sizeof(path))
+	{
+		strcpy(slash + 1, listName);
+		if ((test = fopen(path, "rb")) != NULL)
+		{
+			fclose(test);
+			return gamelist_load(path, 0);
+		}
+	}
+
+	/*Then the working directory*/
 	if ((test = fopen(listName, "rb")) != NULL)
 	{
 		fclose(test);
 		return gamelist_load(listName, 0);
 	}
 
-	/*Then next to the executable*/
-	slash = strrchr(exePath, '\\');
-	if (strrchr(exePath, '/') > slash)
-	{
-		slash = strrchr(exePath, '/');
-	}
-	if (slash == NULL)
-	{
-		printf("ERROR: Unable to find %s!\n", listName);
-		return NULL;
-	}
-
-	dirLength = (size_t)(slash - exePath) + 1;
-	path = (char*)malloc(dirLength + strlen(listName) + 1);
-	if (path == NULL)
-	{
-		printf("ERROR: Out of memory!\n");
-		return NULL;
-	}
-	memcpy(path, exePath, dirLength);
-	strcpy(path + dirLength, listName);
-
-	if ((test = fopen(path, "rb")) == NULL)
-	{
-		printf("ERROR: Unable to find %s in the current folder or in %.*s!\n", listName,
-			(int)dirLength, exePath);
-		free(path);
-		return NULL;
-	}
-	fclose(test);
-
-	list = gamelist_load(path, 0);
-	free(path);
-	return list;
+	printf("ERROR: Unable to find %s next to the program or in the current folder!\n", listName);
+	return NULL;
 }
 
 /*Validate the whole database and print every warning*/

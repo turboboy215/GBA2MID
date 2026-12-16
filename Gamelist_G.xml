@@ -1,0 +1,1213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GBA2MID ROM database, batch G (main folder, then Multi-Game Carts; no Classic NES Series titles start with G). Engines from GBA compatibility.xlsx (with Will's corrections); MP2K tables and multiboot parts found with tools/gbascan.py. Format: gba2mid-xml-format-spec.md v1. -->
+<roms version="1">
+  <rom>
+    <name>Gachasute! Dino Device 2 - Dragon (J)</name>
+    <gamecode>A4XJ</gamecode>
+    <rev>0</rev>
+    <crc32>A63DFD2C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0807B320" entries="85"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gachasute! Dino Device 2 - Phoenix (J)</name>
+    <gamecode>A4WJ</gamecode>
+    <rev>0</rev>
+    <crc32>67E21BFE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0807B320" entries="85"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gachasute! Dino Device Blue (J)</name>
+    <gamecode>ABIJ</gamecode>
+    <rev>0</rev>
+    <crc32>EB9F6F11</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUINTET" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gachasute! Dino Device Red (J)</name>
+    <gamecode>AAIJ</gamecode>
+    <rev>0</rev>
+    <crc32>DDA5EC5E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUINTET" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gachinko Pro Yakyuu (J)</name>
+    <gamecode>ANYJ</gamecode>
+    <rev>0</rev>
+    <crc32>81DE0C16</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081AFDE4" entries="278"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gadget Racers (E) (M3)</name>
+    <gamecode>AQ2P</gamecode>
+    <rev>0</rev>
+    <crc32>D2BC5027</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08361534" entries="118"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gadget Racers (U)</name>
+    <gamecode>AQAE</gamecode>
+    <rev>0</rev>
+    <crc32>95DD156A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0835EE54" entries="69"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gakkou no Kaidan - Hyakuyoubako no Fuuin (J)</name>
+    <gamecode>BGHJ</gamecode>
+    <rev>0</rev>
+    <crc32>5847A906</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0841B9E8" entries="5"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gakkou o Tsukurou!! Advance (J)</name>
+    <gamecode>AYSJ</gamecode>
+    <rev>0</rev>
+    <crc32>6EB70422</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0811AA40" entries="81"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gakuen Alice - DokiDoki Fushigi Taiken (J) (V1.0)</name>
+    <gamecode>BASJ</gamecode>
+    <rev>0</rev>
+    <crc32>AAB51F8C</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0804603C" entries="130"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gakuen Alice - DokiDoki Fushigi Taiken (J) (V1.1)</name>
+    <gamecode>BASJ</gamecode>
+    <rev>1</rev>
+    <crc32>8CB61158</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08045FC4" entries="130"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gakuen Senki Muryou (J)</name>
+    <gamecode>BGSJ</gamecode>
+    <rev>0</rev>
+    <crc32>82983321</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080721CC" entries="52"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Galaxy Angel (J)</name>
+    <gamecode>AGZJ</gamecode>
+    <rev>0</rev>
+    <crc32>B99E2333</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0810F9F4" entries="350"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Galidor - Defenders of the Outer Dimension (U) (M8)</name>
+    <gamecode>AG8E</gamecode>
+    <rev>0</rev>
+    <crc32>4D8F49F9</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083FE9C0 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Game &amp; Watch Gallery 4 (U)</name>
+    <gamecode>AQWE</gamecode>
+    <rev>0</rev>
+    <crc32>7E90CEA2</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080D4E84" entries="444"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Game &amp; Watch Gallery Advance (E)</name>
+    <gamecode>AQWP</gamecode>
+    <rev>0</rev>
+    <crc32>85C837AF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080D4E84" entries="444"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gameboy Wars Advance 1 + 2 (J)</name>
+    <gamecode>BGWJ</gamecode>
+    <rev>0</rev>
+    <crc32>49EE1FDD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0803A74C" entries="505"/>
+        <program id="2" engine="MP2K" variant="m4a" table="0x085BDEC4" entries="505"/>
+        <program id="3" engine="MP2K" variant="m4a" table="0x08C45150" entries="225"/>
+      </part>
+      <part id="2" name="Multiboot 1" type="multiboot" fileOfs="0x9463FC">
+        <!-- client header: (blank) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0202423C" entries="21"/>
+      </part>
+      <part id="3" name="Multiboot 2" type="multiboot" fileOfs="0x97ECA0">
+        <!-- client header: (blank) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0202423C" entries="21"/>
+      </part>
+      <part id="4" name="Multiboot 3" type="multiboot" fileOfs="0x9B7544">
+        <!-- client header: (blank) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0202423C" entries="21"/>
+      </part>
+      <part id="5" name="Multiboot 4" type="multiboot" fileOfs="0xEC6374">
+        <!-- client header: (blank) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02023F58" entries="21"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Games Explosion (U)</name>
+    <gamecode>BG7E</gamecode>
+    <rev>0</rev>
+    <crc32>68D63D5F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="FUH" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ganbare! Dodge Fighters (J)</name>
+    <gamecode>BG8J</gamecode>
+    <rev>0</rev>
+    <crc32>276E5814</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08033680" entries="58"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gang del Bosco, La (I)</name>
+    <gamecode>BH5I</gamecode>
+    <rev>0</rev>
+    <crc32>52A5B59D</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Garfield - The Search for Pooky (E) (M4)</name>
+    <gamecode>BGOP</gamecode>
+    <rev>0</rev>
+    <crc32>CE9291F1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="FUH" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Garfield - The Search for Pooky (U) (M5)</name>
+    <gamecode>BGOE</gamecode>
+    <rev>0</rev>
+    <crc32>76035741</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="FUH" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Garfield and His Nine Lives (E) (M6)</name>
+    <gamecode>BG9P</gamecode>
+    <rev>0</rev>
+    <crc32>F0BA1A8E</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Garfield and His Nine Lives (U) (M3)</name>
+    <gamecode>BG9E</gamecode>
+    <rev>0</rev>
+    <crc32>D442F13D</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gauntlet &amp; Rampart (E) (M5)</name>
+    <gamecode>B69P</gamecode>
+    <rev>0</rev>
+    <crc32>36717B52</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gauntlet &amp; Rampart (U)</name>
+    <gamecode>B69E</gamecode>
+    <rev>0</rev>
+    <crc32>5F255362</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gauntlet - Dark Legacy (U)</name>
+    <gamecode>AYGE</gamecode>
+    <rev>0</rev>
+    <crc32>E99DE964</crc32>
+    <parts>
+      <part id="1">
+        <!-- Developed by Pocket Studios: probably the same sound engine as The Incredible Hulk (per Will); where the engine comes from is unknown, it may not be in-house -->
+        <program id="1" engine="POCKETSTUDIOS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gegege no Kitarou - Kikiippatsu! Youkai Rettou (J)</name>
+    <gamecode>BGKJ</gamecode>
+    <rev>0</rev>
+    <crc32>7F2B2657</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gekido Advance - Kintaro's Revenge (E) (M5)</name>
+    <gamecode>AGEP</gamecode>
+    <rev>0</rev>
+    <crc32>2FB5B819</crc32>
+    <parts>
+      <part id="1">
+        <!-- PCM-based (per Will; the sheet has it as unknown) -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gekido Advance - Kintaro's Revenge (U)</name>
+    <gamecode>AGEE</gamecode>
+    <rev>0</rev>
+    <crc32>6BBC5F4D</crc32>
+    <parts>
+      <part id="1">
+        <!-- PCM-based (per Will; the sheet has it as unknown) -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gekitou Densetsu Noah - Dream Management (J)</name>
+    <gamecode>ANA5</gamecode>
+    <rev>0</rev>
+    <crc32>B7293DBA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806CD4C" entries="65"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gekitou! Car Battler Go!! (J)</name>
+    <gamecode>ACBJ</gamecode>
+    <rev>0</rev>
+    <crc32>321B19B6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08061908" entries="231"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gem Smashers (U)</name>
+    <gamecode>AZSE</gamecode>
+    <rev>0</rev>
+    <crc32>2EB60177</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080523C8" entries="43"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Genseishin Justirisers - Souchaku! Chikyuu no Senshitachi (J)</name>
+    <gamecode>BGJJ</gamecode>
+    <rev>0</rev>
+    <crc32>580A00A5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x088C322C" entries="328"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gensou Maden Saiyuki (J)</name>
+    <gamecode>BGMJ</gamecode>
+    <rev>0</rev>
+    <crc32>1DFBD741</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805C944" entries="79"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gensou Suikoden - Card Stories (J)</name>
+    <gamecode>AGKJ</gamecode>
+    <rev>0</rev>
+    <crc32>5E67AAB4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080CAAC8" entries="191"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Get Ride! AMDriver - Senkou no Hero Tanjou (J)</name>
+    <gamecode>BGIJ</gamecode>
+    <rev>0</rev>
+    <crc32>9CF6887C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08802FDC" entries="363"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Get! Boku no Mushitsu (J)</name>
+    <gamecode>BGBJ</gamecode>
+    <rev>0</rev>
+    <crc32>41EA70A3</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0803A9E0" entries="82"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GetBackers - Jigoku no Sukaramushu (J)</name>
+    <gamecode>AGBJ</gamecode>
+    <rev>0</rev>
+    <crc32>C0A0A979</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GetBackers Dakkanoku - Jagan Fuuin (J)</name>
+    <gamecode>BGFJ</gamecode>
+    <rev>0</rev>
+    <crc32>205C9F56</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08A937C8" entries="985"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GetBackers Dakkanoku - Metropolis Dakkan Sakusen (J)</name>
+    <gamecode>A8GJ</gamecode>
+    <rev>0</rev>
+    <crc32>91DAD468</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081DB920" entries="431"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ghost Rider (U) (M6)</name>
+    <gamecode>BR8E</gamecode>
+    <rev>0</rev>
+    <crc32>CF190F2E</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ghost Trap (J)</name>
+    <gamecode>AGVJ</gamecode>
+    <rev>0</rev>
+    <crc32>81EA54E2</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08042F90" entries="197"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Glory Days - Essence of a War (E) (M5)</name>
+    <gamecode>BG6P</gamecode>
+    <rev>0</rev>
+    <crc32>84ADB2C3</crc32>
+    <parts>
+      <part id="1">
+        <!-- PCM-based (per Will; the sheet has it as unknown). The US release is Super Army War -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Glucoboy (A)</name>
+    <gamecode>BJGE</gamecode>
+    <rev>0</rev>
+    <crc32>6E2D7EFF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0811346C" entries="928"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Go! Go! Beckham! - Adventure on Soccer Island (E) (M5)</name>
+    <gamecode>AGQP</gamecode>
+    <rev>0</rev>
+    <crc32>DFF3E861</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083DEA74 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Godzilla - Domination! (E) (M5)</name>
+    <gamecode>AG4P</gamecode>
+    <rev>0</rev>
+    <crc32>7C43545E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Godzilla - Domination! (U)</name>
+    <gamecode>AG4E</gamecode>
+    <rev>0</rev>
+    <crc32>EADE083F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Goemon New Age Shutsudou! (J)</name>
+    <gamecode>AGNJ</gamecode>
+    <rev>0</rev>
+    <crc32>86D6C574</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0804B100" entries="1"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gojira - Kaijuu Dairantou Advance (J)</name>
+    <gamecode>AG4J</gamecode>
+    <rev>0</rev>
+    <crc32>3157A4FC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Nugget Casino (U)</name>
+    <gamecode>BGGE</gamecode>
+    <rev>0</rev>
+    <crc32>56B9E9E1</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v2.01a (Jun  6 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Sun (F)</name>
+    <gamecode>AGSF</gamecode>
+    <rev>0</rev>
+    <crc32>F6521161</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a: some voices are Golden Sun synth instruments (pulse with moving duty, saw, triangle), built into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x080FEE84" entries="312"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Sun (G)</name>
+    <gamecode>AGSD</gamecode>
+    <rev>0</rev>
+    <crc32>1053DCE4</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a: some voices are Golden Sun synth instruments (pulse with moving duty, saw, triangle), built into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x080FD484" entries="312"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Sun (I)</name>
+    <gamecode>AGSI</gamecode>
+    <rev>0</rev>
+    <crc32>F3128812</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a: some voices are Golden Sun synth instruments (pulse with moving duty, saw, triangle), built into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x080FC684" entries="312"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Sun (S)</name>
+    <gamecode>AGSS</gamecode>
+    <rev>0</rev>
+    <crc32>C63008D6</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a: some voices are Golden Sun synth instruments (pulse with moving duty, saw, triangle), built into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x080FEE84" entries="312"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Sun (U)</name>
+    <gamecode>AGSE</gamecode>
+    <rev>0</rev>
+    <crc32>E1FB68E8</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a: some voices are Golden Sun synth instruments (pulse with moving duty, saw, triangle), built into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x080FC684" entries="312"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Sun - Die Vergessene Epoche (G)</name>
+    <gamecode>AGFD</gamecode>
+    <rev>0</rev>
+    <crc32>D981D889</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a: some voices are Golden Sun synth instruments (pulse with moving duty, saw, triangle), built into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081C4530" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Sun - L'Age Perdu (F)</name>
+    <gamecode>AGFF</gamecode>
+    <rev>0</rev>
+    <crc32>1090BD33</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a: some voices are Golden Sun synth instruments (pulse with moving duty, saw, triangle), built into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081C4530" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Sun - L'era Perduta (I)</name>
+    <gamecode>AGFI</gamecode>
+    <rev>0</rev>
+    <crc32>A3E49743</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a: some voices are Golden Sun synth instruments (pulse with moving duty, saw, triangle), built into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081C4530" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Sun - La Edad Perdida (S)</name>
+    <gamecode>AGFS</gamecode>
+    <rev>0</rev>
+    <crc32>EE38BA94</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a: some voices are Golden Sun synth instruments (pulse with moving duty, saw, triangle), built into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081C4530" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Sun - The Lost Age (U)</name>
+    <gamecode>AGFE</gamecode>
+    <rev>0</rev>
+    <crc32>606A1C4D</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a: some voices are Golden Sun synth instruments (pulse with moving duty, saw, triangle), built into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081C4530" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golf Masters (J)</name>
+    <gamecode>AGRJ</gamecode>
+    <rev>0</rev>
+    <crc32>0BA5809F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0860D7FC" entries="708"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GP-1 Racing (U) (Beta)</name>
+    <gamecode>ARCE</gamecode>
+    <rev>0</rev>
+    <crc32>4851B490</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: player.c,v 1.2.2.17 2003/01/13 13:53:32 seb Exp $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gradius Advance (E)</name>
+    <gamecode>AGAP</gamecode>
+    <rev>0</rev>
+    <crc32>3722BDFA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080A5E7C" entries="134"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gradius Galaxies (U)</name>
+    <gamecode>AGAE</gamecode>
+    <rev>0</rev>
+    <crc32>8103428D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080A5E7C" entries="134"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gradius Generation (J)</name>
+    <gamecode>AGAJ</gamecode>
+    <rev>0</rev>
+    <crc32>6C20EA42</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080AA35C" entries="134"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Grand Theft Auto Advance (E) (M5)</name>
+    <gamecode>BGTP</gamecode>
+    <rev>0</rev>
+    <crc32>4189E07F</crc32>
+    <parts>
+      <part id="1">
+        <!-- PCM-based (per Will; the sheet has it as unknown). Not the same game as Advance GTA -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Grand Theft Auto Advance (U)</name>
+    <gamecode>BGTE</gamecode>
+    <rev>0</rev>
+    <crc32>1FA131E8</crc32>
+    <parts>
+      <part id="1">
+        <!-- PCM-based (per Will; the sheet has it as unknown). Not the same game as Advance GTA -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Grandbo (J)</name>
+    <gamecode>AIBJ</gamecode>
+    <rev>0</rev>
+    <crc32>CDD2E273</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080AEC20" entries="463"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Greatest Nine (J)</name>
+    <gamecode>AG9J</gamecode>
+    <rev>0</rev>
+    <crc32>379E64D7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080806E0" entries="131"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Green Eggs and Ham (U)</name>
+    <gamecode>BUSE</gamecode>
+    <rev>0</rev>
+    <crc32>E4AE2CD1</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x0836246C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Greg Hastings' Tournament Paintball Max'd (U)</name>
+    <gamecode>BGQE</gamecode>
+    <rev>0</rev>
+    <crc32>649F7BB2</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0862CD18" entries="904"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gremlins - Stripe vs. Gizmo (E) (M6) (Beta)</name>
+    <gamecode>AGGP</gamecode>
+    <rev>0</rev>
+    <crc32>68AE6BBB</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gremlins - Stripe vs. Gizmo (E) (M6)</name>
+    <gamecode>AGGP</gamecode>
+    <rev>0</rev>
+    <crc32>B6225186</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gremlins - Stripe vs. Gizmo (U)</name>
+    <gamecode>AGGE</gamecode>
+    <rev>0</rev>
+    <crc32>5E72899A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Grim Adventures of Billy &amp; Mandy, The (U)</name>
+    <gamecode>BIEE</gamecode>
+    <rev>0</rev>
+    <crc32>155587BC</crc32>
+    <parts>
+      <part id="1">
+        <!-- "Not enough RAM for sound mixer" string at 0x081A3130 -->
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Groove Adventure Rave (J)</name>
+    <gamecode>ARVJ</gamecode>
+    <rev>0</rev>
+    <crc32>E7421B14</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Groove Adventure Rave 2 (J)</name>
+    <gamecode>ARIJ</gamecode>
+    <rev>0</rev>
+    <crc32>006F9150</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GT Advance 2 - Rally Racing (E)</name>
+    <gamecode>AGWP</gamecode>
+    <rev>0</rev>
+    <crc32>73411578</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809ED00" entries="83"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GT Advance 2 - Rally Racing (U)</name>
+    <gamecode>AGWE</gamecode>
+    <rev>0</rev>
+    <crc32>F335DB88</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809ED00" entries="83"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GT Advance 3 - Pro Concept Racing (E)</name>
+    <gamecode>A2GP</gamecode>
+    <rev>0</rev>
+    <crc32>03898E7F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08061FA4" entries="68"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GT Advance 3 - Pro Concept Racing (U)</name>
+    <gamecode>A2GE</gamecode>
+    <rev>0</rev>
+    <crc32>0A331E11</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08061FA4" entries="68"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GT Championship (E)</name>
+    <gamecode>ATCX</gamecode>
+    <rev>0</rev>
+    <crc32>E92EC7AA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0836BC48" entries="100"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GT Championship Racing (U)</name>
+    <gamecode>ACAE</gamecode>
+    <rev>0</rev>
+    <crc32>8C411ACC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0801E654" entries="53"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GT Racers (E) (M5)</name>
+    <gamecode>BJAP</gamecode>
+    <rev>0</rev>
+    <crc32>362D9F86</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Guilty Gear X - Advance Edition (E)</name>
+    <gamecode>AGXP</gamecode>
+    <rev>0</rev>
+    <crc32>BA95861D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08744CBC" entries="209"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Guilty Gear X - Advance Edition (J) (Beta)</name>
+    <gamecode>????</gamecode>
+    <!-- the header has no game code (blank bytes) -->
+    <rev>0</rev>
+    <crc32>4506ADA8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x086E8A18" entries="209"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Guilty Gear X - Advance Edition (J)</name>
+    <gamecode>AGXJ</gamecode>
+    <rev>0</rev>
+    <crc32>160903EE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08741410" entries="209"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Guilty Gear X - Advance Edition (U)</name>
+    <gamecode>AGXE</gamecode>
+    <rev>0</rev>
+    <crc32>70DB3F96</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08744CBC" entries="209"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gulroz Chang Poo (J)</name>
+    <gamecode>AGCJ</gamecode>
+    <rev>0</rev>
+    <crc32>30D04AD9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080714E8" entries="211"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gumby vs. the Astrobots (U)</name>
+    <gamecode>BGVE</gamecode>
+    <rev>0</rev>
+    <crc32>2B7E3CCB</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="TORUS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gunstar Future Heroes (E) (M6)</name>
+    <gamecode>BHGP</gamecode>
+    <rev>0</rev>
+    <crc32>8C541D13</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0822C0C0" entries="502"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gunstar Super Heroes (J)</name>
+    <gamecode>BGXJ</gamecode>
+    <rev>0</rev>
+    <crc32>5317CB4C</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0822AFB0" entries="502"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gunstar Super Heroes (U)</name>
+    <gamecode>BHGE</gamecode>
+    <rev>0</rev>
+    <crc32>7CD86B02</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0822BDD4" entries="502"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gyakuten Saiban 2 (J)</name>
+    <gamecode>A3GJ</gamecode>
+    <rev>0</rev>
+    <crc32>191AD26A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0802E584" entries="245"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gyakuten Saiban 3 (J)</name>
+    <gamecode>A3JJ</gamecode>
+    <rev>0</rev>
+    <crc32>51B6CF22</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08054824" entries="406"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gyakuten Saiban Best Price (J) (V1.0)</name>
+    <gamecode>ASBJ</gamecode>
+    <rev>0</rev>
+    <crc32>C88F0952</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0804132C" entries="111"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Gyakuten Saiban Best Price (J) (V1.1)</name>
+    <gamecode>ASBJ</gamecode>
+    <rev>1</rev>
+    <crc32>A0F4801F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08041324" entries="111"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Nugget Casino &amp; Texas Hold'em Poker (E)</name>
+    <gamecode>BWCP</gamecode>
+    <rev>0</rev>
+    <crc32>CFF20829</crc32>
+    <parts>
+      <part id="1" name="Golden Nugget Casino">
+        <!-- Game at file 0x000000 (header HOLDM&amp;CASINO); GAX Sound Engine v2.01a (Jun  6 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="2" name="Texas Hold'em Poker">
+        <!-- Game at file 0x400000 (header TEXAS HOLDEM BXAE), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08608B0C" entries="47"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Golden Nugget Casino &amp; Texas Hold'em Poker (U)</name>
+    <gamecode>BWCE</gamecode>
+    <rev>0</rev>
+    <crc32>6F88E088</crc32>
+    <parts>
+      <part id="1" name="Golden Nugget Casino">
+        <!-- Game at file 0x000000 (header CASINO/HOLDM); GAX Sound Engine v2.01a (Jun  6 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="2" name="Texas Hold'em Poker">
+        <!-- Game at file 0x400000 (header TEXAS HOLDEM BXAE), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08608B0C" entries="47"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GT Advance - Championship Racing &amp; GT Advance 2 - Rally Racing &amp; GT Advance 3 - Pro Concept Racing &amp; Moto GP (U) (M6)</name>
+    <gamecode>BI4E</gamecode>
+    <rev>0</rev>
+    <crc32>04A40017</crc32>
+    <parts>
+      <part id="1" name="Menu">
+        <!-- Menu program at file 0x000000 (header 4PACKRACING). The menu has no sound: this m4a table is SpongeBob SquarePants: SuperSponge's music, left over from the THQ build this cart shares with the Nickelodeon 4-pack (padding, not reachable) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08216C08" entries="120"/>
+      </part>
+      <part id="2" name="GT Advance - Championship Racing">
+        <!-- Game at file 0x400000 (header GT ADVANCE C ACAE), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0841E658" entries="53"/>
+      </part>
+      <part id="3" name="GT Advance 2 - Rally Racing">
+        <!-- Game at file 0xC00000 (header GT ADVANCE 2 AGWP), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08CA465C" entries="83"/>
+      </part>
+      <part id="4" name="GT Advance 3 - Pro Concept Racing">
+        <!-- Game at file 0x1400000 (header GT ADVANCE 3 A2GE), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x09467870" entries="68"/>
+      </part>
+      <part id="5" name="Moto GP">
+        <!-- Game at file 0x1C00000 (header MOTOGP AM4E); Visual Impact per the compatibility sheet -->
+        <program id="1" engine="VISUALIMPACT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>GT Advance 3 - Pro Concept Racing &amp; Moto GP (E) (M5)</name>
+    <gamecode>BARP</gamecode>
+    <rev>0</rev>
+    <crc32>51D6CEB0</crc32>
+    <parts>
+      <part id="1" name="GT Advance 3 - Pro Concept Racing">
+        <!-- Game at file 0x000000 (header GTA3MGP) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08061FA4" entries="68"/>
+      </part>
+      <part id="2" name="Moto GP">
+        <!-- Game at file 0x800000 (header MOTOGP AM4E); Visual Impact per the compatibility sheet -->
+        <program id="1" engine="VISUALIMPACT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+</roms>

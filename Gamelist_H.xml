@@ -1,0 +1,1336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GBA2MID ROM database, batch H (main folder, then Multi-Game Carts; no Classic NES Series titles start with H). Engines from GBA compatibility.xlsx (with Will's corrections); MP2K tables and multiboot parts found with tools/gbascan.py. Format: gba2mid-xml-format-spec.md v1. -->
+<roms version="1">
+  <rom>
+    <name>Hachiemon (J)</name>
+    <gamecode>A8EJ</gamecode>
+    <rev>0</rev>
+    <crc32>47C45B41</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hajime no Ippo - The Fighting! (J)</name>
+    <gamecode>A2HJ</gamecode>
+    <rev>0</rev>
+    <crc32>782DC7EB</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08553D30" entries="281"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hajimete no Orusuban (J)</name>
+    <gamecode>HJRS</gamecode>
+    <rev>0</rev>
+    <crc32>3891A660</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hajimete no Orusuban Voice-Spec (J)</name>
+    <gamecode>AISJ</gamecode>
+    <rev>4</rev>
+    <crc32>FAEDE331</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamepane Tokyo Myumyu (J)</name>
+    <gamecode>AM7J</gamecode>
+    <rev>0</rev>
+    <crc32>5875C07A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081DC3DC" entries="65"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamster Gurakubu 3 (J)</name>
+    <gamecode>AJHJ</gamecode>
+    <rev>0</rev>
+    <crc32>8173F699</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08646DDC" entries="58"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamster Gurakubu 4 - Shigessa Daidassou (J)</name>
+    <gamecode>A4KJ</gamecode>
+    <rev>0</rev>
+    <crc32>F424D4E2</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x086ED744" entries="46"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamster Monogatari 2 GBA (J)</name>
+    <gamecode>AHBJ</gamecode>
+    <rev>0</rev>
+    <crc32>617724C5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080B2050" entries="394"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamster Monogatari 3 (J)</name>
+    <gamecode>A83J</gamecode>
+    <rev>0</rev>
+    <crc32>C99D3787</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080C39DC" entries="394"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamster Monogatari 3EX + 4 Special (J)</name>
+    <gamecode>BHSJ</gamecode>
+    <rev>0</rev>
+    <crc32>5DCBCC79</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0810212C" entries="554"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamster Monogatari Collection (J)</name>
+    <gamecode>BHCJ</gamecode>
+    <rev>0</rev>
+    <crc32>35584EA6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08111D04" entries="394"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamster Paradise - Pure Heart (J)</name>
+    <gamecode>A82J</gamecode>
+    <rev>0</rev>
+    <crc32>0E9D0144</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0811700C" entries="116"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamster Paradise Advance (J)</name>
+    <gamecode>AHAJ</gamecode>
+    <rev>0</rev>
+    <crc32>902BEFB0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08082660" entries="121"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamtaro - Ham-Ham Games (E) (M5)</name>
+    <gamecode>B85P</gamecode>
+    <rev>0</rev>
+    <crc32>D9341D9C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ALPHADREAM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamtaro - Ham-Ham Heartbreak (E) (M5)</name>
+    <gamecode>AH3P</gamecode>
+    <rev>0</rev>
+    <crc32>ECBD80EA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x086EAE34" entries="346"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamtaro - Ham-Ham Heartbreak (U)</name>
+    <gamecode>AH3E</gamecode>
+    <rev>0</rev>
+    <crc32>CD48B673</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x084B996C" entries="346"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hamtaro - Rainbow Rescue (E) (M5)</name>
+    <gamecode>A84P</gamecode>
+    <rev>0</rev>
+    <crc32>5D051081</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ALPHADREAM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hanabi Hyakkei Advance (J)</name>
+    <gamecode>BHAJ</gamecode>
+    <rev>0</rev>
+    <crc32>173A6C4A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806E5C8" entries="137"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hanafuda Trump Mahjong - Depachika Wayounaka (J)</name>
+    <gamecode>ARNJ</gamecode>
+    <rev>0</rev>
+    <crc32>BF12B590</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Happy Feet (E) (M5)</name>
+    <gamecode>BH3P</gamecode>
+    <rev>0</rev>
+    <crc32>7A53173C</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05B (Sep  5 2006) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Happy Feet (U) (M2)</name>
+    <gamecode>BH3E</gamecode>
+    <rev>0</rev>
+    <crc32>682617CF</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05B (Sep  5 2006) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hardcore Pinball (U)</name>
+    <gamecode>AH6E</gamecode>
+    <rev>0</rev>
+    <crc32>5466C757</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hardcore Pool (E) (M4)</name>
+    <gamecode>BHOP</gamecode>
+    <rev>0</rev>
+    <crc32>2BE4F2BC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="FUH" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harlem Globetrotters - World Tour (E) (M5)</name>
+    <gamecode>BHNP</gamecode>
+    <rev>0</rev>
+    <crc32>37B20866</crc32>
+    <parts>
+      <part id="1">
+        <!-- "Not enough RAM for sound mixer" string at 0x0818B4D8 -->
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harlem Globetrotters - World Tour (U)</name>
+    <gamecode>BHNE</gamecode>
+    <rev>0</rev>
+    <crc32>737C286F</crc32>
+    <parts>
+      <part id="1">
+        <!-- "Not enough RAM for sound mixer" string at 0x08187E34 -->
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Haro no Puyo Puyo (J)</name>
+    <gamecode>BH6J</gamecode>
+    <rev>0</rev>
+    <crc32>A7825224</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x080D9EFC" entries="482"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harobots - Robo Hero Battling (J)</name>
+    <gamecode>AHQJ</gamecode>
+    <rev>0</rev>
+    <crc32>F54976C8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080E8C90" entries="56"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter - Quidditch World Cup (J)</name>
+    <gamecode>BHPJ</gamecode>
+    <rev>0</rev>
+    <crc32>C1F26F37</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.03A (Jul 21 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter - Quidditch World Cup (U) (M8)</name>
+    <gamecode>BHPE</gamecode>
+    <rev>0</rev>
+    <crc32>486041A4</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.03A (Jul 21 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter and the Chamber of Secrets (U) (M12)</name>
+    <gamecode>A7HE</gamecode>
+    <rev>0</rev>
+    <crc32>342816DB</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087F0714 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter and the Goblet of Fire (U) (M8)</name>
+    <gamecode>BH8E</gamecode>
+    <rev>0</rev>
+    <crc32>052708D7</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter and the Order of the Phoenix (U) (M7)</name>
+    <gamecode>BJXE</gamecode>
+    <rev>0</rev>
+    <crc32>302B8B3D</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter and the Prisoner of Azkaban (U) (M8)</name>
+    <gamecode>BHTE</gamecode>
+    <rev>0</rev>
+    <crc32>C0BCCAAD</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Date: 2003/09/01 06:51:01 $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter and the Sorcerer's Stone (U) (M12)</name>
+    <gamecode>AHRE</gamecode>
+    <rev>0</rev>
+    <crc32>F755065C</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087D6270 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter to Azkaban no Shuujin (J)</name>
+    <gamecode>BHTJ</gamecode>
+    <rev>0</rev>
+    <crc32>42E590D6</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Date: 2003/09/01 06:51:01 $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter to Himitsu no Heya (J)</name>
+    <gamecode>A7HJ</gamecode>
+    <rev>0</rev>
+    <crc32>B485DABF</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x08768414 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter to Kenja no Ishi (J)</name>
+    <gamecode>AHRJ</gamecode>
+    <rev>0</rev>
+    <crc32>A069750D</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087319C4 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Haruka Naru Toki no Naka De (J)</name>
+    <gamecode>ADYJ</gamecode>
+    <rev>0</rev>
+    <crc32>DE7B8DCD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082DDB18" entries="27"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harvest Moon - Friends of Mineral Town (E)</name>
+    <gamecode>A4NP</gamecode>
+    <rev>0</rev>
+    <crc32>F50F82AD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0813AC48" entries="211"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harvest Moon - Friends of Mineral Town (G)</name>
+    <gamecode>A4ND</gamecode>
+    <rev>0</rev>
+    <crc32>C11757D7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0813CC70" entries="211"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harvest Moon - Friends of Mineral Town (U)</name>
+    <gamecode>A4NE</gamecode>
+    <rev>0</rev>
+    <crc32>8E923168</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0813ABF0" entries="211"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harvest Moon - More Friends of Mineral Town (U)</name>
+    <gamecode>BFGE</gamecode>
+    <rev>0</rev>
+    <crc32>1736B957</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08144FF4" entries="211"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hatena Satena (J)</name>
+    <gamecode>AHSJ</gamecode>
+    <rev>0</rev>
+    <crc32>6139E34D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805CCAC" entries="235"/>
+      </part>
+      <part id="2" name="Multiboot" type="multiboot" fileOfs="0x365154">
+        <!-- client header: HATENASATENA -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201DFA8" entries="22"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Haunted Mansion, The (U)</name>
+    <gamecode>ALIE</gamecode>
+    <rev>0</rev>
+    <crc32>DEBC5439</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Heidi - The Game (E) (M5)</name>
+    <gamecode>BHJP</gamecode>
+    <rev>0</rev>
+    <crc32>E8C44FB8</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083E1CD8 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hello Idol Debut (J)</name>
+    <gamecode>BHDJ</gamecode>
+    <rev>0</rev>
+    <crc32>304BDFC3</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x085920BC" entries="70"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hello Kitty - Happy Party Pals (E) (M4)</name>
+    <gamecode>B86X</gamecode>
+    <rev>0</rev>
+    <crc32>1A080C10</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hello Kitty - Happy Party Pals (E)</name>
+    <gamecode>B86P</gamecode>
+    <rev>0</rev>
+    <crc32>9C45920E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hello Kitty - Happy Party Pals (U)</name>
+    <gamecode>B86E</gamecode>
+    <rev>0</rev>
+    <crc32>E49C45A0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hello Kitty Collection Miracle (J)</name>
+    <gamecode>AKTJ</gamecode>
+    <rev>0</rev>
+    <crc32>C8F4D874</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0845D6B4" entries="108"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Herbie - Fully Loaded (E) (M3)</name>
+    <gamecode>B8FP</gamecode>
+    <rev>0</rev>
+    <crc32>2521A98C</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Herbie - Fully Loaded (U)</name>
+    <gamecode>B8FE</gamecode>
+    <rev>0</rev>
+    <crc32>9C6A3DD1</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hey Arnold! - The Movie (E) (M3) (Prototype)</name>
+    <gamecode>AAEE</gamecode>
+    <rev>0</rev>
+    <crc32>9E4773BA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08266240" entries="96"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hey Arnold! - The Movie (E) (M3)</name>
+    <gamecode>AAEP</gamecode>
+    <rev>0</rev>
+    <crc32>2B666FED</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08267848" entries="96"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hey Arnold! - The Movie (U)</name>
+    <gamecode>AAEE</gamecode>
+    <rev>0</rev>
+    <crc32>59DFAB9E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0824F348" entries="96"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hi Hi Puffy AmiYumi - Kaznapped! (E) (M2) (Eng-Ger)</name>
+    <gamecode>BHHP</gamecode>
+    <rev>0</rev>
+    <crc32>E5531D04</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080875A4" entries="128"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hi Hi Puffy AmiYumi - Kaznapped! (J)</name>
+    <gamecode>BHHJ</gamecode>
+    <rev>0</rev>
+    <crc32>90239C3D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08082F18" entries="128"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hi Hi Puffy AmiYumi - Kaznapped! (U)</name>
+    <gamecode>BHHE</gamecode>
+    <rev>0</rev>
+    <crc32>E613AA43</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0807CB70" entries="128"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Higanbana (J) (V1.1)</name>
+    <gamecode>AHZJ</gamecode>
+    <rev>1</rev>
+    <crc32>C23AC287</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08050BC4" entries="132"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>High Heat Major League Baseball 2002 (U)</name>
+    <gamecode>ASSE</gamecode>
+    <rev>0</rev>
+    <crc32>6EA3F4E4</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>High Heat Major League Baseball 2003 (J)</name>
+    <gamecode>AHXJ</gamecode>
+    <rev>0</rev>
+    <crc32>0D9043A4</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>High Heat Major League Baseball 2003 (U)</name>
+    <gamecode>AHHE</gamecode>
+    <rev>0</rev>
+    <crc32>59D72CB9</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>High School Musical (Beta)</name>
+    <gamecode>BJ2E</gamecode>
+    <rev>0</rev>
+    <crc32>C340D5F7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>High School Musical - Livin' the Dream (U)</name>
+    <gamecode>BJ2E</gamecode>
+    <rev>0</rev>
+    <crc32>7B31D4DA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hikaru no Go (J) (V1.0)</name>
+    <gamecode>AHKJ</gamecode>
+    <rev>0</rev>
+    <crc32>5A6C7537</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hikaru no Go (J) (V1.1)</name>
+    <gamecode>AHKJ</gamecode>
+    <rev>1</rev>
+    <crc32>53116FD7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hikaru no Go - Taikenban (Shonen Jump Limited Edition) (J)</name>
+    <gamecode>AHTJ</gamecode>
+    <rev>0</rev>
+    <crc32>4955FA1B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hikaru no Go 2 (J)</name>
+    <gamecode>AKEJ</gamecode>
+    <rev>0</rev>
+    <crc32>04129A22</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Himawari Doubutsu Byouin Pet no Oishasan (J)</name>
+    <gamecode>BNBJ</gamecode>
+    <rev>0</rev>
+    <crc32>8EA9AFCC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x085520A8" entries="83"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hime Kishi Monogatari - Princess Blue (J)</name>
+    <gamecode>A3HJ</gamecode>
+    <rev>0</rev>
+    <crc32>46810F68</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081738A0" entries="143"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hobbit no Bouken - Lord of the Rings - Hajimari no Monogatari (J)</name>
+    <gamecode>AH9J</gamecode>
+    <rev>0</rev>
+    <crc32>65FB830A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x085DEA50" entries="160"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hobbit, The (E) (M5)</name>
+    <gamecode>AH9P</gamecode>
+    <rev>0</rev>
+    <crc32>EACDFE0F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0863C278" entries="160"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hobbit, The (U)</name>
+    <gamecode>AH9E</gamecode>
+    <rev>0</rev>
+    <crc32>D3F654B3</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0863A8B8" entries="160"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Home on the Range (E) (M4)</name>
+    <gamecode>BHMP</gamecode>
+    <rev>0</rev>
+    <crc32>D88FEB4E</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05 (Aug 13 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Home on the Range (U) (M2)</name>
+    <gamecode>BHME</gamecode>
+    <rev>0</rev>
+    <crc32>DBD4A6CB</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05 (Aug 13 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Horse &amp; Pony - Let's Ride 2 (E) (M2)</name>
+    <gamecode>BYPP</gamecode>
+    <rev>0</rev>
+    <crc32>6217469F</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Horse &amp; Pony - My Stud Farm (E) (M2)</name>
+    <gamecode>BHUP</gamecode>
+    <rev>0</rev>
+    <crc32>2819BDF5</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087B9D38 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Horsez (U)</name>
+    <gamecode>BHUE</gamecode>
+    <rev>0</rev>
+    <crc32>5B2B4452</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087C6694 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hoshi no Kirby - Kagami no Daimeikyuu (J) (Beta)</name>
+    <gamecode>MAKO</gamecode>
+    <rev>0</rev>
+    <crc32>BF80F1A1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0882A704" entries="611"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hoshi no Kirby - Kagami no Daimeikyuu (J) (V1.1)</name>
+    <gamecode>B8KJ</gamecode>
+    <rev>1</rev>
+    <crc32>683D772C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08B253E0" entries="620"/>
+      </part>
+      <part id="2" name="Multiboot 1" type="multiboot" fileOfs="0xD3D3E4">
+        <!-- client header: AGB KIRBY AM -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201118C" entries="573"/>
+      </part>
+      <part id="3" name="Multiboot 2" type="multiboot" fileOfs="0xDEB168">
+        <!-- client header: AGB KIRBY AM -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02015210" entries="562"/>
+      </part>
+      <part id="4" name="Multiboot 3" type="multiboot" fileOfs="0xEACD14">
+        <!-- client header: AGB KIRBY AM -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201AF40" entries="566"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hoshi no Kirby - Yume no Izumi Deluxe (J)</name>
+    <gamecode>A7KJ</gamecode>
+    <rev>0</rev>
+    <crc32>C55A3C2C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0860F36C" entries="579"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Potato! (E) (M3)</name>
+    <gamecode>AHPX</gamecode>
+    <rev>0</rev>
+    <crc32>2EB72B95</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Potato! (E)</name>
+    <gamecode>AHPP</gamecode>
+    <rev>0</rev>
+    <crc32>99175C62</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Potato! (U)</name>
+    <gamecode>AHPE</gamecode>
+    <rev>0</rev>
+    <crc32>5ACB7A95</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - All Out (E) (M5)</name>
+    <gamecode>BHXP</gamecode>
+    <rev>0</rev>
+    <crc32>74E787DC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - All Out (U)</name>
+    <gamecode>BHXE</gamecode>
+    <rev>0</rev>
+    <crc32>C73658F9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - Burnin' Rubber (E) (M2)</name>
+    <gamecode>AHWP</gamecode>
+    <rev>0</rev>
+    <crc32>4764D029</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080317F8" entries="85"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - Burnin' Rubber (U)</name>
+    <gamecode>AHWE</gamecode>
+    <rev>0</rev>
+    <crc32>37DCBB0D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08030308" entries="85"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - Stunt Track Challenge (U)</name>
+    <gamecode>BHEE</gamecode>
+    <rev>0</rev>
+    <crc32>D0AB6A37</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - Velocity X (E)</name>
+    <gamecode>AH8P</gamecode>
+    <rev>0</rev>
+    <crc32>A7DDBCA3</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08599454" entries="72"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - Velocity X (U)</name>
+    <gamecode>AH8E</gamecode>
+    <rev>0</rev>
+    <crc32>9592F553</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08599454" entries="72"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - World Race (E)</name>
+    <gamecode>BHWP</gamecode>
+    <rev>0</rev>
+    <crc32>B9F17F8F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809C690" entries="52"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - World Race (U)</name>
+    <gamecode>BHWE</gamecode>
+    <rev>0</rev>
+    <crc32>CB313505</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809C970" entries="52"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels Advance (J)</name>
+    <gamecode>AHWJ</gamecode>
+    <rev>0</rev>
+    <crc32>F79FFEDF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080307C0" entries="85"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hudson Best Collection Vol. 1 (J)</name>
+    <gamecode>B7IJ</gamecode>
+    <rev>0</rev>
+    <crc32>9D22604D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08070E5C" entries="124"/>
+        <!-- Incomplete (per Will): m4a covers only the menu music; the NES games are emulated and use their own sound engines -->
+        <program id="2" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hudson Best Collection Vol. 2 (J)</name>
+    <gamecode>B72J</gamecode>
+    <rev>0</rev>
+    <crc32>87390220</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08068A5C" entries="124"/>
+        <!-- Incomplete (per Will): m4a covers only the menu music; the NES games are emulated and use their own sound engines -->
+        <program id="2" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hudson Best Collection Vol. 3 (J)</name>
+    <gamecode>B73J</gamecode>
+    <rev>0</rev>
+    <crc32>C207A245</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806FB68" entries="124"/>
+        <!-- Incomplete (per Will): m4a covers only the menu music; the NES games are emulated and use their own sound engines -->
+        <program id="2" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hudson Best Collection Vol. 4 - Nazotoki Collection (J)</name>
+    <gamecode>B74J</gamecode>
+    <rev>0</rev>
+    <crc32>1262443A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080A02F8" entries="124"/>
+        <!-- Incomplete (per Will): m4a covers only the menu music; the NES games are emulated and use their own sound engines -->
+        <program id="2" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hudson Best Collection Vol. 5 - Shooting Collection (J)</name>
+    <gamecode>B75J</gamecode>
+    <rev>0</rev>
+    <crc32>39D88481</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08079CA8" entries="101"/>
+        <!-- Incomplete (per Will): m4a covers only the menu music; the NES games are emulated and use their own sound engines -->
+        <program id="2" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hudson Best Collection Vol. 6 (J)</name>
+    <gamecode>B76J</gamecode>
+    <rev>0</rev>
+    <crc32>C51CD05F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0815B524" entries="124"/>
+        <!-- Incomplete (per Will): m4a covers only the menu music; the NES games are emulated and use their own sound engines -->
+        <program id="2" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hugo - Bukkazoom! (E) (M12)</name>
+    <gamecode>AZHP</gamecode>
+    <rev>0</rev>
+    <crc32>B34A2071</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: player.c,v 1.4 2003/03/19 23:12:15 seb Exp $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hugo - The Evil Mirror Advance (E) (M12)</name>
+    <gamecode>AHJP</gamecode>
+    <rev>0</rev>
+    <crc32>9E9D5AD7</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hugo - The Evil Mirror Advance (U) (M3)</name>
+    <gamecode>AHJE</gamecode>
+    <rev>0</rev>
+    <crc32>ED5CA311</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hunter X Hunter - Minna Tomodachi Daisakusen (J)</name>
+    <gamecode>A8NJ</gamecode>
+    <rev>0</rev>
+    <crc32>AF22A5EA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hyokkori Hyotanjima Don Gabacho Daikastuyaku no Maki (J)</name>
+    <gamecode>BHYJ</gamecode>
+    <rev>0</rev>
+    <crc32>481D1D5F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08039EAC" entries="63"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hyper Sports 2002 Winter (J)</name>
+    <gamecode>AWIJ</gamecode>
+    <rev>0</rev>
+    <crc32>1A8B6863</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Harry Potter Collection - The Philosopher's Stone &amp; The Chamber of Secrets &amp; The Prisoner of Azkaban (E) (M12)</name>
+    <gamecode>BJPP</gamecode>
+    <rev>0</rev>
+    <crc32>FFA9F4FB</crc32>
+    <parts>
+      <!-- Menu program at file 0x000000 (header HPCOLLECTIO); no sound engine found. -->
+      <part id="1" name="Harry Potter and the Philosopher's Stone">
+        <!-- Game at file 0x020000 (header HARRY POTTER AHRE); MusyX register-pointer table at 0x087DB500 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+      <part id="2" name="Harry Potter and the Chamber of Secrets">
+        <!-- Game at file 0x800000 (header HPOTTER COS A7HE); MusyX register-pointer table at 0x087F0438 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+      <part id="3" name="Harry Potter and the Prisoner of Azkaban">
+        <!-- Game at file 0x1000000 (header HARRY POTTER BHTE); Krawall ($Date: 2003/09/01 06:51:01 $) -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hermano Oso &amp; Disney Princesas (S) (M8)</name>
+    <gamecode>BWBS</gamecode>
+    <rev>0</rev>
+    <crc32>01B143A9</crc32>
+    <parts>
+      <!-- Menu program MULTIGAME at file 0x7F0000 not analysed. -->
+      <part id="1" name="Disney Princesas">
+        <!-- Game at file 0x000000 (header BB_&amp;_DP_SPAN) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08136904" entries="341"/>
+      </part>
+      <part id="2" name="Hermano Oso">
+        <!-- Game at file 0x800000 (header BROTHER BEAR BBRX); GAX Sound Engine 3.03A (Jun 30 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - Stunt Track Challenge &amp; Hot Wheels - World Race (U)</name>
+    <gamecode>BQJE</gamecode>
+    <rev>0</rev>
+    <crc32>20929EC1</crc32>
+    <parts>
+      <!-- Menu program at file 0x000000 (header HOTSTCHOTWR); no sound engine found. -->
+      <part id="1" name="Hot Wheels - World Race">
+        <!-- Game at file 0x080000 (blank header), linked for whole-cart addresses. Song 0 is empty, so the scanner's SelectSong check skipped this table; it was confirmed by hand (38 of 52 songs have tracks). -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0811C61C" entries="52"/>
+      </part>
+      <part id="2" name="Hot Wheels - Stunt Track Challenge">
+        <!-- Game at file 0x800000 (header HOTWHEELS AOEP); GBAMODPlay v3 data at file 0x3EEAC of the game -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - Velocity X &amp; Hot Wheels - World Race (E)</name>
+    <gamecode>BHZP</gamecode>
+    <rev>0</rev>
+    <crc32>B3C2CF9F</crc32>
+    <parts>
+      <part id="1" name="Hot Wheels - World Race">
+        <!-- Game and menu at file 0x000000 (header HOTWHEELS PA) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809C660" entries="52"/>
+      </part>
+      <part id="2" name="Hot Wheels - Velocity X">
+        <!-- Game at file 0x800000 (header VELOCITYX AH8P), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08D99454" entries="72"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hot Wheels - Velocity X &amp; Hot Wheels - World Race (U)</name>
+    <gamecode>BHZE</gamecode>
+    <rev>0</rev>
+    <crc32>A440A760</crc32>
+    <parts>
+      <!-- Menu program MULTIGAME at file 0x740000 not analysed. -->
+      <part id="1" name="Hot Wheels - World Race">
+        <!-- Game and menu at file 0x000000 (header HWVX HWWR) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809C970" entries="52"/>
+      </part>
+      <part id="2" name="Hot Wheels - Velocity X">
+        <!-- Game at file 0x800000 (header VELOCITYX AH8P), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08D99454" entries="72"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Hugo - Bukkazoom! &amp; Hugo - The Evil Mirror Advance (E) (M12)</name>
+    <gamecode>B2HP</gamecode>
+    <rev>0</rev>
+    <crc32>8EAE8860</crc32>
+    <parts>
+      <!-- Both games are in one program (header HUGO 2IN1 at file 0x000000); there are no separate game headers. -->
+      <part id="1" name="Hugo - Bukkazoom!">
+        <!-- Krawall ($Id: player.c,v 1.4 2003/03/19 23:12:15 seb Exp $) -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+      <part id="2" name="Hugo - The Evil Mirror Advance">
+        <!-- Engine unknown, as for the single release -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+</roms>

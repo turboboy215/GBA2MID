@@ -1,0 +1,1169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GBA2MID ROM database, batch R (main folder, then Multi-Game Carts; no Classic NES Series titles start with R). Engines from GBA compatibility.xlsx (with Will's corrections); MP2K tables and multi-game parts found with tools/gbascan.py. Format: gba2mid-xml-format-spec.md v1. -->
+<roms version="1">
+  <rom>
+    <name>R-Type III - The Third Lightning (E) (M5)</name>
+    <gamecode>BR3P</gamecode>
+    <rev>0</rev>
+    <crc32>41BB7F8A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080D27B0" entries="74"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>R-Type III - The Third Lightning (U)</name>
+    <gamecode>BR3E</gamecode>
+    <rev>0</rev>
+    <crc32>EA863F4D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080CF6C0" entries="74"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Racing Fever (E) (M4)</name>
+    <gamecode>BRWP</gamecode>
+    <rev>0</rev>
+    <crc32>E40EC737</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: player.c,v 1.2.2.14 2002/09/12 13:48:46 seb Exp $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Racing Gears Advance (E) (M5)</name>
+    <gamecode>BRAP</gamecode>
+    <rev>0</rev>
+    <crc32>49A88E52</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087B2DD4 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Racing Gears Advance (U)</name>
+    <gamecode>BRAE</gamecode>
+    <rev>0</rev>
+    <crc32>BF648E5C</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087B2D9C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rampage - Puzzle Attack (U)</name>
+    <gamecode>ARXE</gamecode>
+    <rev>0</rev>
+    <crc32>8ECA2B0F</crc32>
+    <parts>
+      <part id="1">
+        <!-- PCM-based (per Will; the sheet has it as unknown). In emulators it needs a real BIOS file to have sound -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rapala Pro Fishing (U)</name>
+    <gamecode>BRFE</gamecode>
+    <rev>0</rev>
+    <crc32>964D39A7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="TORUS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ratatouille (E) (M2) (Spa-Ita)</name>
+    <gamecode>BNLY</gamecode>
+    <rev>0</rev>
+    <crc32>7A80B515</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x08767870 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ratatouille (E) (M3) (Fre-Dut-Ger)</name>
+    <gamecode>BNLX</gamecode>
+    <rev>0</rev>
+    <crc32>5C48C362</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087708B0 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ratatouille (E) (M5) (Eng-Ita-Dan-Nor-Swe)</name>
+    <gamecode>BNLP</gamecode>
+    <rev>0</rev>
+    <crc32>82F9C596</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x0877F230 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ratatouille (U)</name>
+    <gamecode>BNLE</gamecode>
+    <rev>0</rev>
+    <crc32>AA2EB686</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x08757640 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rave Master Special Attack Force (U)</name>
+    <gamecode>BRME</gamecode>
+    <rev>0</rev>
+    <crc32>C39B9418</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman - Hoodlum's Revenge (U) (M3)</name>
+    <gamecode>BRYE</gamecode>
+    <rev>0</rev>
+    <crc32>025A9998</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087F4FCC -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman - Hoodlums' Revenge (E) (M6)</name>
+    <gamecode>BRYP</gamecode>
+    <rev>0</rev>
+    <crc32>C221C419</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087F6504 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman - Raving Rabbids (E) (M6)</name>
+    <gamecode>BQ3P</gamecode>
+    <rev>0</rev>
+    <crc32>9914DA23</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05 (Aug 13 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman - Raving Rabbids (U) (M3)</name>
+    <gamecode>BQ3E</gamecode>
+    <rev>0</rev>
+    <crc32>751EF0D2</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05 (Aug 13 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman 3 (E) (M10) (Beta)</name>
+    <gamecode>AYZP</gamecode>
+    <rev>0</rev>
+    <crc32>8F34B14F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080EFA94" entries="619"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman 3 (E) (M10)</name>
+    <gamecode>AYZP</gamecode>
+    <rev>0</rev>
+    <crc32>29F83314</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080EFD64" entries="619"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman 3 (U) (M3)</name>
+    <gamecode>AYZE</gamecode>
+    <rev>0</rev>
+    <crc32>D1613266</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080EFD04" entries="619"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman Advance (E) (M5) (Pre-Release)</name>
+    <gamecode>ARYP</gamecode>
+    <rev>0</rev>
+    <crc32>4B1B4E02</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x086EF330 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman Advance (E) (M5)</name>
+    <gamecode>ARYP</gamecode>
+    <rev>0</rev>
+    <crc32>B43783B4</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x086EF33C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman Advance (U) (M5)</name>
+    <gamecode>ARYE</gamecode>
+    <rev>0</rev>
+    <crc32>8ABA5AB8</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x086EF744 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Razmoket, Les - Voler N'est Pas Jouer (F)</name>
+    <gamecode>ARGF</gamecode>
+    <rev>0</rev>
+    <crc32>809A103A</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083EC458 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Razor Freestyle Scooter (U)</name>
+    <gamecode>ARFE</gamecode>
+    <rev>0</rev>
+    <crc32>FFE38431</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0814BE08" entries="55"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ready 2 Rumble Boxing - Round 2 (E) (M3)</name>
+    <gamecode>AR2P</gamecode>
+    <rev>0</rev>
+    <crc32>E418E962</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083FF2FC -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ready 2 Rumble Boxing - Round 2 (U)</name>
+    <gamecode>AR2E</gamecode>
+    <rev>0</rev>
+    <crc32>5DFCC5E5</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083F781C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rebelstar - Tactical Command (E) (M5)</name>
+    <gamecode>BRLP</gamecode>
+    <rev>0</rev>
+    <crc32>E448C5D4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082B9EC4" entries="117"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rebelstar - Tactical Command (U)</name>
+    <gamecode>BRLE</gamecode>
+    <rev>0</rev>
+    <crc32>FB6C590F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0826B5DC" entries="117"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rec Room Challenge - Darts &amp; Shuffle &amp; Skeeball (E)</name>
+    <gamecode>BRQP</gamecode>
+    <rev>0</rev>
+    <crc32>4FBC3F62</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08114E94" entries="101"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rec Room Challenge - Darts &amp; Shuffle &amp; Skeeball (U)</name>
+    <gamecode>BRQE</gamecode>
+    <rev>0</rev>
+    <crc32>AAFC9AFA</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08114E94" entries="101"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Reign of Fire (E) (M5)</name>
+    <gamecode>AR9P</gamecode>
+    <rev>0</rev>
+    <crc32>79D7F4BC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083DB664" entries="76"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Reign of Fire (U) (M5)</name>
+    <gamecode>AR9E</gamecode>
+    <rev>0</rev>
+    <crc32>B48F8D57</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083DB664" entries="76"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Relaxuma na Mainichi (J)</name>
+    <gamecode>BR9J</gamecode>
+    <rev>0</rev>
+    <crc32>9F333017</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x080377D4" entries="138"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rescue Heroes - Billy Blazes! (U)</name>
+    <gamecode>AQHE</gamecode>
+    <rev>0</rev>
+    <crc32>8111261C</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x080D9878 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Revenge of Shinobi, The (E) (Beta) (M5)</name>
+    <gamecode>A3RP</gamecode>
+    <rev>0</rev>
+    <crc32>58A3F0E1</crc32>
+    <parts>
+      <part id="1">
+        <!-- m4a holds only the music: sound effects are probably missing (per Will), like Altered Beast, Atlantis: The Lost Empire and Tetris Worlds (separate SFX system, not identified) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08142E88" entries="17"/>
+        <!-- Music only: the sound effects are not in this sound system (not identified), so the game is incomplete -->
+        <program id="2" name="Sound effects" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Revenge of Shinobi, The (E) (M5)</name>
+    <gamecode>A3RP</gamecode>
+    <rev>0</rev>
+    <crc32>DDB4496A</crc32>
+    <parts>
+      <part id="1">
+        <!-- m4a holds only the music: sound effects are probably missing (per Will), like Altered Beast, Atlantis: The Lost Empire and Tetris Worlds (separate SFX system, not identified) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08142CF0" entries="17"/>
+        <!-- Music only: the sound effects are not in this sound system (not identified), so the game is incomplete -->
+        <program id="2" name="Sound effects" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Revenge of Shinobi, The (U)</name>
+    <gamecode>A3RE</gamecode>
+    <rev>0</rev>
+    <crc32>E9339304</crc32>
+    <parts>
+      <part id="1">
+        <!-- m4a holds only the music: sound effects are probably missing (per Will), like Altered Beast, Atlantis: The Lost Empire and Tetris Worlds (separate SFX system, not identified) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08157D38" entries="17"/>
+        <!-- Music only: the sound effects are not in this sound system (not identified), so the game is incomplete -->
+        <program id="2" name="Sound effects" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rhythm Tengoku (J) (V1.0)</name>
+    <gamecode>BRIJ</gamecode>
+    <rev>0</rev>
+    <crc32>349D7025</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SMF" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rhythm Tengoku (J) (V1.1)</name>
+    <gamecode>BRIJ</gamecode>
+    <rev>1</rev>
+    <crc32>A6CD88E1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SMF" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ride Amdriver Shuggeki Battle Party (J)</name>
+    <gamecode>BGPJ</gamecode>
+    <rev>0</rev>
+    <crc32>66D6E299</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x086D4E3C" entries="915"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ripping Friends, The (U)</name>
+    <gamecode>ARDE</gamecode>
+    <rev>0</rev>
+    <crc32>9850BF21</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SOFTCREATIONS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Risk, Battleship, Clue (U) (V1.0)</name>
+    <gamecode>B66E</gamecode>
+    <rev>0</rev>
+    <crc32>F6F70922</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Risk, Battleship, Clue (U) (V1.1)</name>
+    <gamecode>B66E</gamecode>
+    <rev>1</rev>
+    <crc32>15C24091</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>River City Ransom EX (U)</name>
+    <gamecode>BDTE</gamecode>
+    <rev>0</rev>
+    <crc32>8686436E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082C6084" entries="223"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Riviera - The Promised Land (U)</name>
+    <gamecode>BREE</gamecode>
+    <rev>0</rev>
+    <crc32>4FB6958D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080967EC" entries="486"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Riviera - Yakusoku no Chi Riviera (J)</name>
+    <gamecode>BREJ</gamecode>
+    <rev>0</rev>
+    <crc32>F73B840F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080946C0" entries="486"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Road Rash - Jailbreak (E) (M5)</name>
+    <gamecode>A9RP</gamecode>
+    <rev>0</rev>
+    <crc32>F4693458</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.03A (Mar  5 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Road Rash - Jailbreak (U)</name>
+    <gamecode>A9RE</gamecode>
+    <rev>0</rev>
+    <crc32>8834AF99</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.03A (Mar  5 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>RoboCop (U) (M6)</name>
+    <gamecode>ARCE</gamecode>
+    <rev>0</rev>
+    <crc32>282E6408</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robopon 2 - Cross Version (U)</name>
+    <gamecode>ACVE</gamecode>
+    <rev>0</rev>
+    <crc32>00140429</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUINTET" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robopon 2 - Ring Version (U)</name>
+    <gamecode>ARPE</gamecode>
+    <rev>0</rev>
+    <crc32>C2EAAD1F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUINTET" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robot Ponkotto 2 - Cross Version (J)</name>
+    <gamecode>ACVJ</gamecode>
+    <rev>0</rev>
+    <crc32>0C6F2B1B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUINTET" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robot Ponkotto 2 - Ring Version (J)</name>
+    <gamecode>ARPJ</gamecode>
+    <rev>0</rev>
+    <crc32>6002159C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUINTET" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robot Wars - Advanced Destruction (E) (M5)</name>
+    <gamecode>ARWP</gamecode>
+    <rev>0</rev>
+    <crc32>CF8231BE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083792FC" entries="46"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robot Wars - Advanced Destruction (U)</name>
+    <gamecode>ARUE</gamecode>
+    <rev>0</rev>
+    <crc32>E6CB567D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0836DDF8" entries="47"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robot Wars - Extreme Destruction (E) (M6)</name>
+    <gamecode>ARSP</gamecode>
+    <rev>0</rev>
+    <crc32>5EE9D6C5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robotech - The Macross Saga (U) (M6)</name>
+    <gamecode>ARBE</gamecode>
+    <rev>0</rev>
+    <crc32>325A6596</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="LUCKYCHICKEN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robots (E) (M5)</name>
+    <gamecode>BRTP</gamecode>
+    <rev>0</rev>
+    <crc32>2ACBDB64</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Date: 2003/09/01 06:51:01 $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robots (J)</name>
+    <gamecode>BRTJ</gamecode>
+    <rev>0</rev>
+    <crc32>1BEB9E91</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Date: 2003/09/01 06:51:01 $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Robots (U)</name>
+    <gamecode>BRTE</gamecode>
+    <rev>0</rev>
+    <crc32>5370AE1F</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Date: 2003/09/01 06:51:01 $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rock 'em Sock 'em Robots (E) (M5)</name>
+    <gamecode>BR7P</gamecode>
+    <rev>0</rev>
+    <crc32>6AD6E952</crc32>
+    <parts>
+      <part id="1">
+        <!-- "Not enough RAM for sound mixer" string at 0x08084910 -->
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rock 'em Sock 'em Robots (U)</name>
+    <gamecode>BR7E</gamecode>
+    <rev>0</rev>
+    <crc32>C8896C62</crc32>
+    <parts>
+      <part id="1">
+        <!-- "Not enough RAM for sound mixer" string at 0x08081DCC -->
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rock N' Roll Racing (E)</name>
+    <gamecode>A4RP</gamecode>
+    <rev>0</rev>
+    <crc32>53D1A142</crc32>
+    <parts>
+      <part id="1">
+        <!-- Mass Media: PCM-based, sample locations not found yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rock N' Roll Racing (U)</name>
+    <gamecode>A4RE</gamecode>
+    <rev>0</rev>
+    <crc32>15F2DD16</crc32>
+    <parts>
+      <part id="1">
+        <!-- Mass Media: PCM-based, sample locations not found yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rocket no Natu (J)</name>
+    <gamecode>AISJ</gamecode>
+    <rev>0</rev>
+    <crc32>CB244EFA</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rocket Power - Beach Bandits (U)</name>
+    <gamecode>AR4E</gamecode>
+    <rev>0</rev>
+    <crc32>13695669</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083DDF78 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rocket Power - Dream Scheme (Beta)</name>
+    <!-- the header has no game code (blank bytes) -->
+    <gamecode>????</gamecode>
+    <rev>0</rev>
+    <crc32>D3755452</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083E9258 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rocket Power - Dream Scheme (U)</name>
+    <gamecode>ARKE</gamecode>
+    <rev>0</rev>
+    <crc32>93961CB2</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083F1778 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rocket Power - Le Cauchemar D'Otto (F)</name>
+    <gamecode>ARKF</gamecode>
+    <rev>0</rev>
+    <crc32>17B8B786</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083EE41C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rocket Power - Zero Gravity Zone (U)</name>
+    <gamecode>AZZE</gamecode>
+    <rev>0</rev>
+    <crc32>26D62D32</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080467FC" entries="113"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman &amp; Forte (J)</name>
+    <gamecode>AFCJ</gamecode>
+    <rev>0</rev>
+    <crc32>CE2B48C4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08067600" entries="384"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman EXE (J)</name>
+    <gamecode>AREJ</gamecode>
+    <rev>0</rev>
+    <crc32>D9516E50</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080A0EFC" entries="238"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman EXE - Battle Chip GP (J)</name>
+    <gamecode>A89J</gamecode>
+    <rev>0</rev>
+    <crc32>9217FB18</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08160658" entries="170"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman EXE 3 (J)</name>
+    <gamecode>A6BJ</gamecode>
+    <rev>0</rev>
+    <crc32>1C57724E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08149390" entries="330"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman EXE 4 - Tournament Blue Moon (J)</name>
+    <gamecode>B4BJ</gamecode>
+    <rev>0</rev>
+    <crc32>ED7C5B50</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155DFC" entries="457"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman EXE 4 - Tournament Red Sun (J) (V1.0)</name>
+    <gamecode>B4WJ</gamecode>
+    <rev>0</rev>
+    <crc32>6A51907D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155DE8" entries="457"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman EXE 4 - Tournament Red Sun (J) (V1.1)</name>
+    <gamecode>B4WJ</gamecode>
+    <rev>1</rev>
+    <crc32>CF0E8B05</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155E64" entries="457"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman EXE 5 - Team of Blues (J)</name>
+    <gamecode>BRBJ</gamecode>
+    <rev>0</rev>
+    <crc32>C73F23C0</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155674" entries="372"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman EXE 5 - Team of Carnel (J)</name>
+    <gamecode>BRKJ</gamecode>
+    <rev>0</rev>
+    <crc32>16842635</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0815575C" entries="372"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman EXE 6 - Dennoujuu Faltzer (J)</name>
+    <gamecode>BR6J</gamecode>
+    <rev>0</rev>
+    <crc32>2DFB603E</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081632D0" entries="474"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman EXE 6 - Dennoujuu Grega (J)</name>
+    <gamecode>BR5J</gamecode>
+    <rev>0</rev>
+    <crc32>6285918A</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08164E0C" entries="474"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman Zero (J)</name>
+    <gamecode>ARZJ</gamecode>
+    <rev>0</rev>
+    <crc32>FF2A67B1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080D2D10" entries="237"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman Zero 2 (J)</name>
+    <gamecode>A62J</gamecode>
+    <rev>0</rev>
+    <crc32>9B5C8A4C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080FFC6C" entries="273"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman Zero 3 (J)</name>
+    <gamecode>BZ3J</gamecode>
+    <rev>0</rev>
+    <crc32>5A2C41A9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0810F810" entries="336"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rockman Zero 4 (J)</name>
+    <gamecode>B4ZJ</gamecode>
+    <rev>0</rev>
+    <crc32>ECE42D0E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0813BC00" entries="459"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rocky (E) (M5)</name>
+    <gamecode>AROP</gamecode>
+    <rev>0</rev>
+    <crc32>D2E55FB5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rocky (U) (M5)</name>
+    <gamecode>AR8E</gamecode>
+    <rev>0</rev>
+    <crc32>C8F4FF1B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Roland Garros 2002 - Next Generation Tennis (E) (M6)</name>
+    <gamecode>ATXP</gamecode>
+    <rev>0</rev>
+    <crc32>5297693A</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 2.11 (Jan  4 2002) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>RPG Tsukuru Advance (J)</name>
+    <gamecode>A8TJ</gamecode>
+    <rev>0</rev>
+    <crc32>E7FC81D0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08137118" entries="307"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rugrats - All Grown Up! - Express Yourself (E) (M2)</name>
+    <gamecode>BALX</gamecode>
+    <rev>0</rev>
+    <crc32>A169B3B5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080F6D38" entries="128"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rugrats - All Grown Up! - Express Yourself (U)</name>
+    <gamecode>BALE</gamecode>
+    <rev>0</rev>
+    <crc32>E9C9DD2B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080EF014" entries="128"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rugrats - Castle Capers (U)</name>
+    <gamecode>ARGE</gamecode>
+    <rev>0</rev>
+    <crc32>8AABD86A</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083E70B8 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rugrats - Go Wild (U)</name>
+    <gamecode>A5WE</gamecode>
+    <rev>0</rev>
+    <crc32>52A33375</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x0804C20C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rugrats - I Gotta Go Party (F)</name>
+    <gamecode>AR5F</gamecode>
+    <rev>0</rev>
+    <crc32>4130F7D0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rugrats - I Gotta Go Party (U)</name>
+    <gamecode>AR5E</gamecode>
+    <rev>0</rev>
+    <crc32>DF167D1D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rugrats - Travesuras en el Castillo (S)</name>
+    <gamecode>ARGS</gamecode>
+    <rev>0</rev>
+    <crc32>0BCAB7D0</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083EC5F8 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman 10th Anniversary - Rayman Advance &amp; Rayman 3 (E) (M10)</name>
+    <gamecode>BX5P</gamecode>
+    <rev>0</rev>
+    <crc32>437E95B9</crc32>
+    <parts>
+      <part id="1" name="Rayman Advance">
+        <!-- MusyX register-pointer table at 0x08981AD4; both games are in one program (header RAYMAN 10TH at file 0x000000) -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+      <part id="2" name="Rayman 3">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08147988" entries="619"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rayman 10th Anniversary - Rayman Advance &amp; Rayman 3 (U) (M5)</name>
+    <gamecode>BX5E</gamecode>
+    <rev>0</rev>
+    <crc32>AE72B0EE</crc32>
+    <parts>
+      <part id="1" name="Rayman Advance">
+        <!-- MusyX register-pointer table at 0x08981E20; both games are in one program (header RAYMAN 10TH at file 0x000000) -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+      <part id="2" name="Rayman 3">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08147918" entries="619"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Rugrats - I Gotta Go Party &amp; SpongeBob - SuperSponge &amp; Tak and the Power of Juju (E) (M3)</name>
+    <gamecode>B44P</gamecode>
+    <rev>0</rev>
+    <crc32>6721794B</crc32>
+    <parts>
+      <part id="1" name="Rugrats - I Gotta Go Party">
+        <!-- Game at file 0x000000 (header TAK_RUG_SSPO B44P); matches the single Rugrats - I Gotta Go Party (U); GBASS per the compatibility sheet -->
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+      <part id="2" name="SpongeBob SquarePants - SuperSponge">
+        <!-- Game at file 0x400000 (header SBSP SS ASPE), relinked for that address -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0841FC88" entries="120"/>
+      </part>
+      <part id="3" name="Tak and the Power of Juju">
+        <!-- Game at file 0x800000 (its header still says FAIRLYODDAGB FOPE); data matches the single Tak and the Power of Juju; MusyX register-pointer table at 0x086C8924 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+      <part id="4" name="Menu">
+        <!-- THQ MULTIGAME menu program (header at file 0x7D0400); per Will some THQ menus play sound samples when a game is picked. Sample format and location not analysed yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+</roms>

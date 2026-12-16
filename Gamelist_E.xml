@@ -1,0 +1,697 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GBA2MID ROM database, batch E (main folder, then Multi-Game Carts; no Classic NES Series titles start with E). Engines from GBA compatibility.xlsx (with Will's corrections); MP2K tables and multiboot parts found with tools/gbascan.py. Format: gba2mid-xml-format-spec.md v1. -->
+<roms version="1">
+  <rom>
+    <name>E.T. - The Extra-Terrestrial (E) (M6)</name>
+    <gamecode>AETP</gamecode>
+    <rev>0</rev>
+    <crc32>10ECE4CB</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>E.T. - The Extra-Terrestrial (U)</name>
+    <gamecode>AETE</gamecode>
+    <rev>0</rev>
+    <crc32>8B082CCE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Earthworm Jim (U)</name>
+    <gamecode>AEJE</gamecode>
+    <rev>0</rev>
+    <crc32>C4991D13</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v1.99d (Mar 30 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Earthworm Jim 2 (E) (M5)</name>
+    <gamecode>AJ4P</gamecode>
+    <rev>0</rev>
+    <crc32>D211E8DA</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087FFC68 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Earthworm Jim 2 (U)</name>
+    <gamecode>AJ4E</gamecode>
+    <rev>0</rev>
+    <crc32>7496555C</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087FFC68 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ecks vs. Sever (E) (M5)</name>
+    <gamecode>AESP</gamecode>
+    <rev>0</rev>
+    <crc32>AF726026</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08029CE4" entries="11"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ecks vs. Sever (U) (M5)</name>
+    <gamecode>AESE</gamecode>
+    <rev>0</rev>
+    <crc32>86A861F1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08029C6C" entries="11"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ecks vs. Sever 2 - Ballistic (E) (M5)</name>
+    <gamecode>AEEP</gamecode>
+    <rev>0</rev>
+    <crc32>83297D13</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0803B1D4" entries="19"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ed, Edd n Eddy - Jawbreakers! (E) (M5)</name>
+    <gamecode>AE3P</gamecode>
+    <rev>0</rev>
+    <crc32>E7F6E42F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08037688" entries="85"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ed, Edd n Eddy - Jawbreakers! (U) (V1.0)</name>
+    <gamecode>AE3E</gamecode>
+    <rev>0</rev>
+    <crc32>48E5A70E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08037540" entries="85"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ed, Edd n Eddy - Jawbreakers! (U) (V1.1)</name>
+    <gamecode>AE3E</gamecode>
+    <rev>1</rev>
+    <crc32>315A9114</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08037678" entries="85"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ed, Edd n Eddy - The Mis-Edventures (E) (M2)</name>
+    <gamecode>BEDP</gamecode>
+    <rev>0</rev>
+    <crc32>BAA13BC4</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ed, Edd n Eddy - The Mis-Edventures (U) (M2)</name>
+    <gamecode>BEDE</gamecode>
+    <rev>0</rev>
+    <crc32>64EDB487</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Egg Mania (J)</name>
+    <gamecode>AEMJ</gamecode>
+    <rev>0</rev>
+    <crc32>4BEAB3AC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Egg Mania (U) (M3)</name>
+    <gamecode>AEME</gamecode>
+    <rev>0</rev>
+    <crc32>E8B15678</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Eggo Mania (E) (Beta) (M6)</name>
+    <gamecode>AEMP</gamecode>
+    <rev>0</rev>
+    <crc32>F4C9A628</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Eggo Mania (E) (M6)</name>
+    <gamecode>AEMP</gamecode>
+    <rev>0</rev>
+    <crc32>0B2961CE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Eigo Koubunhen (J)</name>
+    <gamecode>A54J</gamecode>
+    <rev>0</rev>
+    <crc32>576DA6F6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0801D7BC" entries="80"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Elemix! (J)</name>
+    <gamecode>AEKJ</gamecode>
+    <rev>0</rev>
+    <crc32>FA28BED8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083790F0" entries="151"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Elevator Action - Old &amp; New (J)</name>
+    <gamecode>ANWJ</gamecode>
+    <rev>0</rev>
+    <crc32>2D88526A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08257C78" entries="121"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Elf - The Movie (E) (M5)</name>
+    <gamecode>BELP</gamecode>
+    <rev>0</rev>
+    <crc32>1E107999</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0802FD30" entries="87"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Elf - The Movie (U) (M5)</name>
+    <gamecode>BELE</gamecode>
+    <rev>0</rev>
+    <crc32>9A1F8165</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0802FD30" entries="87"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Elf Bowling 1 &amp; 2 (U)</name>
+    <gamecode>BEBE</gamecode>
+    <rev>0</rev>
+    <crc32>68FEFF40</crc32>
+    <parts>
+      <part id="1">
+        <!-- $.$Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Enchanted - Once Upon Andalasia (U) (M2)</name>
+    <gamecode>BZRE</gamecode>
+    <rev>0</rev>
+    <crc32>AF23FFFF</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Eragon (E) (M5)</name>
+    <gamecode>BENP</gamecode>
+    <rev>0</rev>
+    <crc32>BB05A63F</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Eragon (U)</name>
+    <gamecode>BENE</gamecode>
+    <rev>0</rev>
+    <crc32>AF8AF2E8</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Erementar Gerad (J)</name>
+    <gamecode>BEJJ</gamecode>
+    <rev>0</rev>
+    <crc32>8C1AFCA4</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0837E8E4" entries="350"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN Final Round Golf 2002 (E)</name>
+    <gamecode>AGRP</gamecode>
+    <rev>0</rev>
+    <crc32>4878BBEA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x085C0F70" entries="591"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN Final Round Golf 2002 (U)</name>
+    <gamecode>AGRE</gamecode>
+    <rev>0</rev>
+    <crc32>C9BC75A5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x085C0B48" entries="591"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN Great Outdoor Games - Bass 2002 (U)</name>
+    <gamecode>AMGE</gamecode>
+    <rev>0</rev>
+    <crc32>DA9D815F</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN Great Outdoor Games - Bass Tournament (E)</name>
+    <gamecode>AMGP</gamecode>
+    <rev>0</rev>
+    <crc32>28F0A921</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN International Winter Sports (E)</name>
+    <gamecode>AWIP</gamecode>
+    <rev>0</rev>
+    <crc32>A56AFBB7</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN International Winter Sports 2002 (U)</name>
+    <gamecode>AWIE</gamecode>
+    <rev>0</rev>
+    <crc32>FF51A9A9</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN Winter X-Games Snowboarding 2 (E)</name>
+    <gamecode>AWXP</gamecode>
+    <rev>0</rev>
+    <crc32>CE62F1F4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08014754" entries="43"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN Winter X-Games Snowboarding 2002 (J)</name>
+    <gamecode>AWXJ</gamecode>
+    <rev>0</rev>
+    <crc32>3C5AC0C5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0801473C" entries="43"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN Winter X-Games Snowboarding 2002 (U)</name>
+    <gamecode>AWXE</gamecode>
+    <rev>0</rev>
+    <crc32>DE9E85BF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08014754" entries="43"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN X-Games Skateboarding (E) (M5)</name>
+    <gamecode>AXSP</gamecode>
+    <rev>0</rev>
+    <crc32>2C79E3D1</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087E2108 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN X-Games Skateboarding (J)</name>
+    <gamecode>AXSJ</gamecode>
+    <rev>0</rev>
+    <crc32>7ABD7E9A</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087E1C54 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ESPN X-Games Skateboarding (U)</name>
+    <gamecode>AXSE</gamecode>
+    <rev>0</rev>
+    <crc32>9766B309</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087E2090 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Estopolis Densetsu (J)</name>
+    <gamecode>AGDJ</gamecode>
+    <rev>0</rev>
+    <crc32>2C00B4E6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080D44F4" entries="299"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>European Super League (E) (M5)</name>
+    <gamecode>AELP</gamecode>
+    <rev>0</rev>
+    <crc32>748AD738</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v1.99d (Mar 13 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Evergirl (U)</name>
+    <gamecode>BEVE</gamecode>
+    <rev>0</rev>
+    <crc32>AFBB1D35</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>EX Monopoly (J)</name>
+    <gamecode>AMOJ</gamecode>
+    <rev>0</rev>
+    <crc32>916EFD5B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08053968" entries="87"/>
+      </part>
+      <part id="2" name="Multiboot" type="multiboot" fileOfs="0x379170">
+        <!-- client header: EX MONOPOLY -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02038210" entries="86"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Exciting Bass (J)</name>
+    <gamecode>AMGJ</gamecode>
+    <rev>0</rev>
+    <crc32>AB27E52A</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Expedition der Stachelbeeren - Zoff im Zoo (G)</name>
+    <gamecode>AWTD</gamecode>
+    <rev>0</rev>
+    <crc32>9D60610D</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083C934C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Extreme Ghostbusters - Code Ecto-1 (E) (M6)</name>
+    <gamecode>AEGP</gamecode>
+    <rev>0</rev>
+    <crc32>88CC876C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Extreme Ghostbusters - Code Ecto-1 (U)</name>
+    <gamecode>AEGE</gamecode>
+    <rev>0</rev>
+    <crc32>E434FA06</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Extreme Mahjong Deluxe - Terminator 21 (J)</name>
+    <gamecode>AKMJ</gamecode>
+    <rev>0</rev>
+    <crc32>66F7614B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08091F68" entries="88"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Extreme Skate Adventure (E) (M2)</name>
+    <gamecode>BESX</gamecode>
+    <rev>0</rev>
+    <crc32>58594AE9</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.03A (Mar  5 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Extreme Skate Adventure (U)</name>
+    <gamecode>BESE</gamecode>
+    <rev>0</rev>
+    <crc32>AD7BB7C8</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.03A (Mar  5 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Eye of the Beholder (E) (M5)</name>
+    <gamecode>AD4P</gamecode>
+    <rev>0</rev>
+    <crc32>26351555</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08041D24" entries="101"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Eye of the Beholder (U)</name>
+    <gamecode>AD4E</gamecode>
+    <rev>0</rev>
+    <crc32>91B16892</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08034550" entries="101"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Eyeshield 21 - Devilbats Devildays (J)</name>
+    <gamecode>BE4J</gamecode>
+    <rev>0</rev>
+    <crc32>620784AF</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081724B4" entries="276"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>EZ-Talk 1 (J)</name>
+    <gamecode>A22J</gamecode>
+    <rev>0</rev>
+    <crc32>D256F6F7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806AFB4" entries="804"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>EZ-Talk 2 (J)</name>
+    <gamecode>A23J</gamecode>
+    <rev>0</rev>
+    <crc32>38D91A54</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806B588" entries="960"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>EZ-Talk 3 (J)</name>
+    <gamecode>A24J</gamecode>
+    <rev>0</rev>
+    <crc32>5FA07E85</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806B564" entries="812"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>EZ-Talk 4 (J)</name>
+    <gamecode>A25J</gamecode>
+    <rev>0</rev>
+    <crc32>0CA6DCF1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806B754" entries="953"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>EZ-Talk 5 (J)</name>
+    <gamecode>A26J</gamecode>
+    <rev>0</rev>
+    <crc32>A0E8EB88</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806B768" entries="929"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>EZ-Talk 6 (J)</name>
+    <gamecode>A27J</gamecode>
+    <rev>0</rev>
+    <crc32>A8AB645D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806B940" entries="940"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>El Rey Leon &amp; Disney Princesas (S) (M8)</name>
+    <gamecode>BLPS</gamecode>
+    <rev>0</rev>
+    <crc32>6472AC25</crc32>
+    <parts>
+      <part id="1" name="Disney Princesas">
+        <!-- Game at file 0x000000 (header LK_AND_DP_SP). Menu program MULTIGAME at 0x7F0000 not analysed. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08136904" entries="341"/>
+      </part>
+      <part id="2" name="El Rey Leon">
+        <!-- Game at file 0x800000 (header LIONKING BLKP); GAX Sound Engine 3.03A (Jun 30 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+</roms>

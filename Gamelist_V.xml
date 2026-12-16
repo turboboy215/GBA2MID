@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GBA2MID ROM database, batch V (main folder, then Multi-Game Carts; no Classic NES Series titles start with V). Engines from GBA compatibility.xlsx (with Will's corrections); MP2K tables and multi-game parts found with tools/gbascan.py. Format: gba2mid-xml-format-spec.md v1. -->
+<roms version="1">
+  <rom>
+    <name>V-Master Cross (J)</name>
+    <gamecode>AVMJ</gamecode>
+    <rev>0</rev>
+    <crc32>251B2503</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081A99D8" entries="295"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>V-Rally 3 (E) (M5)</name>
+    <gamecode>AVRP</gamecode>
+    <rev>0</rev>
+    <crc32>02D20287</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>V-Rally 3 (J)</name>
+    <gamecode>AVRJ</gamecode>
+    <rev>0</rev>
+    <crc32>A0AA46B9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>V-Rally 3 (U) (M3)</name>
+    <gamecode>AVRE</gamecode>
+    <rev>0</rev>
+    <crc32>D3AE3D37</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Van Helsing (E) (M5)</name>
+    <gamecode>BANP</gamecode>
+    <rev>0</rev>
+    <crc32>9E8748C9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08308230" entries="101"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Van Helsing (U)</name>
+    <gamecode>BANE</gamecode>
+    <rev>0</rev>
+    <crc32>36159D63</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083082F8" entries="101"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Vattroller X (J)</name>
+    <gamecode>BRXJ</gamecode>
+    <rev>0</rev>
+    <crc32>E368A67A</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0807CC40" entries="256"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Vecinos Invasores (S)</name>
+    <gamecode>BH5S</gamecode>
+    <rev>0</rev>
+    <crc32>96AF60F3</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>VeggieTales - LarryBoy and the Bad Apple (U)</name>
+    <gamecode>BZTE</gamecode>
+    <rev>0</rev>
+    <crc32>B5213253</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>VIP (E) (M6)</name>
+    <gamecode>AVPP</gamecode>
+    <rev>0</rev>
+    <crc32>718A6C3B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Virtua Tennis (E) (M5)</name>
+    <gamecode>AVTP</gamecode>
+    <rev>0</rev>
+    <crc32>E52A3AB8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0807F5D4" entries="100"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Virtua Tennis (U)</name>
+    <gamecode>AVTE</gamecode>
+    <rev>0</rev>
+    <crc32>E0BD3B75</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0807BAD4" entries="100"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Virtual Kasparov (E) (M5)</name>
+    <gamecode>AVKP</gamecode>
+    <rev>0</rev>
+    <crc32>23B92CF7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08064258" entries="24"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Virtual Kasparov (U) (M5)</name>
+    <gamecode>AVKE</gamecode>
+    <rev>0</rev>
+    <crc32>815B722F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08064258" entries="24"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>V-Rally 3 &amp; Stuntman (E) (M5)</name>
+    <gamecode>BCSP</gamecode>
+    <rev>0</rev>
+    <crc32>5813810F</crc32>
+    <parts>
+      <part id="1" name="Stuntman">
+        <!-- Game and menu at file 0x000000 (header COMPILATION1 BCSP); GBAMODPlay v3 data at file 0x3C859C -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+      <part id="2" name="V-Rally 3">
+        <!-- Game at file 0x400000 (header COMPILATION1 AVRP); QuickThunder per the compatibility sheet -->
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+</roms>

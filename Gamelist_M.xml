@@ -1,0 +1,3477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GBA2MID ROM database, batch M (main folder, then Multi-Game Carts; no Classic NES Series titles start with M). Engines from GBA compatibility.xlsx (with Will's corrections); MP2K tables and multiboot parts found with tools/gbascan.py. Format: gba2mid-xml-format-spec.md v1. -->
+<roms version="1">
+  <rom>
+    <name>M&amp;M's - Blast! (U)</name>
+    <gamecode>AMLE</gamecode>
+    <rev>0</rev>
+    <crc32>AD38C301</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v2.01b (Jun 22 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>M&amp;M's - Break' Em (U) (V1.1)</name>
+    <gamecode>BEME</gamecode>
+    <rev>1</rev>
+    <crc32>A4EA65C0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar (E) (M3)</name>
+    <gamecode>BGZX</gamecode>
+    <rev>0</rev>
+    <crc32>274C9135</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar (E)</name>
+    <gamecode>BGZP</gamecode>
+    <rev>0</rev>
+    <crc32>394F2126</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar (I)</name>
+    <gamecode>BGZI</gamecode>
+    <rev>0</rev>
+    <crc32>9467225B</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar (J)</name>
+    <gamecode>BGZJ</gamecode>
+    <rev>0</rev>
+    <crc32>2D6D478C</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar (Nl)</name>
+    <gamecode>BGZH</gamecode>
+    <rev>0</rev>
+    <crc32>EBFAB740</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar (S)</name>
+    <gamecode>BGZS</gamecode>
+    <rev>0</rev>
+    <crc32>0C6070B5</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar (U)</name>
+    <gamecode>BGZE</gamecode>
+    <rev>0</rev>
+    <crc32>7503F71B</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar - Operacion Pinguino (S)</name>
+    <gamecode>BM7S</gamecode>
+    <rev>0</rev>
+    <crc32>5B519E47</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar - Operation Penguin (E) (M2) (Fre-Ger)</name>
+    <gamecode>BM7X</gamecode>
+    <rev>0</rev>
+    <crc32>6B5B70C5</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar - Operation Penguin (E) (M2) (Ita-Dut)</name>
+    <gamecode>BM7Y</gamecode>
+    <rev>0</rev>
+    <crc32>8D8B5808</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar - Operation Penguin (E)</name>
+    <gamecode>BM7P</gamecode>
+    <rev>0</rev>
+    <crc32>15BB7278</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar - Operation Penguin (U)</name>
+    <gamecode>BM7E</gamecode>
+    <rev>0</rev>
+    <crc32>DA3FA501</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madden NFL 06 (U)</name>
+    <gamecode>B6ME</gamecode>
+    <rev>0</rev>
+    <crc32>374FD6F9</crc32>
+    <parts>
+      <part id="1">
+        <!-- AAS (Apex Audio System) per the compatibility sheet; needs more verification -->
+        <program id="1" engine="AAS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madden NFL 07 (U)</name>
+    <gamecode>B7ME</gamecode>
+    <rev>0</rev>
+    <crc32>C5805B1D</crc32>
+    <parts>
+      <part id="1">
+        <!-- AAS (Apex Audio System) per the compatibility sheet; needs more verification -->
+        <program id="1" engine="AAS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madden NFL 2002 (U)</name>
+    <gamecode>A2ME</gamecode>
+    <rev>0</rev>
+    <crc32>8E797ECD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0800B52C" entries="58"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madden NFL 2003 (U)</name>
+    <gamecode>ANJE</gamecode>
+    <rev>0</rev>
+    <crc32>64B93824</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0800AC28" entries="58"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madden NFL 2004 (U)</name>
+    <gamecode>BMDE</gamecode>
+    <rev>0</rev>
+    <crc32>170BB11A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0800B6C8" entries="58"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madden NFL 2005 (U)</name>
+    <gamecode>BMFE</gamecode>
+    <rev>0</rev>
+    <crc32>0B79A67B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Made in Wario (J)</name>
+    <gamecode>AZWJ</gamecode>
+    <rev>0</rev>
+    <crc32>87A0EEA0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SMF" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Magi Nation (J)</name>
+    <gamecode>A2IJ</gamecode>
+    <rev>0</rev>
+    <crc32>6A94531B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Magical Houshin (J)</name>
+    <gamecode>AJOJ</gamecode>
+    <rev>0</rev>
+    <crc32>70123550</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="CLICHE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Magical Quest (J)</name>
+    <gamecode>A3MJ</gamecode>
+    <rev>0</rev>
+    <crc32>BBAE85C8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08167F64" entries="112"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Magical Quest 2 Starring Mickey &amp; Minnie (E) (M3)</name>
+    <gamecode>AQMP</gamecode>
+    <rev>0</rev>
+    <crc32>F9498038</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080743E4" entries="284"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Magical Quest 2 Starring Mickey &amp; Minnie (U) (M3)</name>
+    <gamecode>AQME</gamecode>
+    <rev>0</rev>
+    <crc32>69F1117D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080743E4" entries="284"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Magical Quest 3 Starring Mickey &amp; Donald (E) (M3)</name>
+    <gamecode>BMQP</gamecode>
+    <rev>0</rev>
+    <crc32>AAD912F9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08122E1C" entries="204"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Magical Quest 3 Starring Mickey &amp; Donald (U) (M3)</name>
+    <gamecode>BMQE</gamecode>
+    <rev>0</rev>
+    <crc32>5A23094D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08122E1C" entries="204"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Magical Quest Starring Mickey &amp; Minnie (E) (M5)</name>
+    <gamecode>A3MP</gamecode>
+    <rev>0</rev>
+    <crc32>94F3B7C0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081B6734" entries="112"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Magical Quest Starring Mickey &amp; Minnie (U)</name>
+    <gamecode>A3ME</gamecode>
+    <rev>0</rev>
+    <crc32>B4294FA7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08167178" entries="112"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Magical Vacation (J)</name>
+    <gamecode>AMVJ</gamecode>
+    <rev>0</rev>
+    <crc32>59CBE914</crc32>
+    <parts>
+      <part id="1">
+        <!-- Brownie Brown driver, version 1 per the sheet -->
+        <program id="1" engine="BROWNIE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mahjong Detective (J)</name>
+    <gamecode>AMPJ</gamecode>
+    <rev>0</rev>
+    <crc32>AD32A2D3</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080E5EB0" entries="142"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mahou no Pumpkin (J)</name>
+    <gamecode>AWNJ</gamecode>
+    <rev>0</rev>
+    <crc32>F9652B4D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mahou Sensei Negima! 1 Tokime - Magister Negi Magi (J)</name>
+    <gamecode>BNGJ</gamecode>
+    <rev>0</rev>
+    <crc32>79D04DAD</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08058A2C" entries="101"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mahou Sensei Negima! Private Lesson 2 (J)</name>
+    <gamecode>BNMJ</gamecode>
+    <rev>0</rev>
+    <crc32>6357C53B</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0838CDDC" entries="119"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mail de Cute (J)</name>
+    <gamecode>AMCJ</gamecode>
+    <rev>0</rev>
+    <crc32>3B984291</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="BRAINSTORM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Majesco Sports Pack - Paintball Splat! &amp; Dodgeball &amp; Big Alley Bowling (E)</name>
+    <gamecode>B3NP</gamecode>
+    <rev>0</rev>
+    <crc32>99140705</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0818D008" entries="103"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Majesco Sports Pack - Paintball Splat! &amp; Dodgeball &amp; Big Alley Bowling (U)</name>
+    <gamecode>B3NE</gamecode>
+    <rev>0</rev>
+    <crc32>A91BEC73</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0818D008" entries="103"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Majokko Cream-chan no Gokko Series 1 - Wannyan Idol Gakuen (J)</name>
+    <gamecode>BWAJ</gamecode>
+    <rev>0</rev>
+    <crc32>91BEBBEE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805BDE0" entries="116"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Majokko Cream-chan no Gokko Series 2 - Kisekae Angel (J)</name>
+    <gamecode>BE2J</gamecode>
+    <rev>0</rev>
+    <crc32>2ED6C55F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809D7AC" entries="116"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Major League Baseball 2007 (U)</name>
+    <gamecode>B2YE</gamecode>
+    <rev>0</rev>
+    <crc32>8F3FF0E4</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x084BAE94" entries="111"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Manga-ka Debut Monogatari (J) (V1.0)</name>
+    <gamecode>ACOJ</gamecode>
+    <rev>0</rev>
+    <crc32>61A602D7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082CAACC" entries="61"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Manga-ka Debut Monogatari (J) (V1.1)</name>
+    <gamecode>ACOJ</gamecode>
+    <rev>1</rev>
+    <crc32>F0C22C62</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082CAB38" entries="61"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Maniac Racers Advance (E) (M5)</name>
+    <gamecode>AMRP</gamecode>
+    <rev>0</rev>
+    <crc32>2412C5EB</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x08378F08 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Manic Miner (E) (M5)</name>
+    <gamecode>A4MP</gamecode>
+    <rev>0</rev>
+    <crc32>138439F4</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Marble Madness &amp; Klax (E) (M5)</name>
+    <gamecode>B68P</gamecode>
+    <rev>0</rev>
+    <crc32>40DA6C26</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0801C93C" entries="69"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Marble Madness &amp; Klax (U)</name>
+    <gamecode>B68E</gamecode>
+    <rev>0</rev>
+    <crc32>5DA05880</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0801C5E4" entries="69"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>March of the Penguins (E) (M5)</name>
+    <gamecode>BQLP</gamecode>
+    <rev>0</rev>
+    <crc32>F680B0F3</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x082B5968" entries="106"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>March of the Penguins (U)</name>
+    <gamecode>BQLE</gamecode>
+    <rev>0</rev>
+    <crc32>5195429F</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08286678" entries="106"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Marheaven - Knockin' on Heaven's Door (J)</name>
+    <gamecode>BM9J</gamecode>
+    <rev>0</rev>
+    <crc32>EF6807CA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0808B1B0" entries="221"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Marie, Elie &amp; Anis No Atelier - Soyokaze Kara No Dengon (J)</name>
+    <gamecode>ANSJ</gamecode>
+    <rev>0</rev>
+    <crc32>1B70A454</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080686A0" entries="87"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario &amp; Luigi - Superstar Saga (E) (M5)</name>
+    <gamecode>A88P</gamecode>
+    <rev>0</rev>
+    <crc32>170CC574</crc32>
+    <parts>
+      <part id="1">
+        <!-- AlphaDream driver (alphadream-technical-reference.md) plus an m4a song table (AlphaDream + MediaPlayer2000 per the sheet) -->
+        <program id="1" engine="ALPHADREAM" status="incomplete"/>
+        <program id="2" engine="MP2K" variant="m4a" table="0x08FB5DA4" entries="323"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario &amp; Luigi - Superstar Saga (U) (Kiosk Demo)</name>
+    <gamecode>B88E</gamecode>
+    <rev>0</rev>
+    <crc32>A94B04B2</crc32>
+    <parts>
+      <part id="1">
+        <!-- AlphaDream driver; this demo has no m4a song table (the full game has one) -->
+        <program id="1" engine="ALPHADREAM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario &amp; Luigi - Superstar Saga (U)</name>
+    <gamecode>A88E</gamecode>
+    <rev>0</rev>
+    <crc32>E718D850</crc32>
+    <parts>
+      <part id="1">
+        <!-- AlphaDream driver (alphadream-technical-reference.md) plus an m4a song table (AlphaDream + MediaPlayer2000 per the sheet) -->
+        <program id="1" engine="ALPHADREAM" status="incomplete"/>
+        <program id="2" engine="MP2K" variant="m4a" table="0x08FB5DA4" entries="323"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario &amp; Luigi RPG (J)</name>
+    <gamecode>A88J</gamecode>
+    <rev>0</rev>
+    <crc32>4EF93D41</crc32>
+    <parts>
+      <part id="1">
+        <!-- AlphaDream driver (alphadream-technical-reference.md) plus an m4a song table (AlphaDream + MediaPlayer2000 per the sheet) -->
+        <program id="1" engine="ALPHADREAM" status="incomplete"/>
+        <program id="2" engine="MP2K" variant="m4a" table="0x08FB5E00" entries="323"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Golf - Advance Tour (A)</name>
+    <gamecode>BMGU</gamecode>
+    <rev>0</rev>
+    <crc32>D6AD422F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082054CC" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Golf - Advance Tour (E)</name>
+    <gamecode>BMGP</gamecode>
+    <rev>0</rev>
+    <crc32>B483127C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082054CC" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Golf - Advance Tour (F)</name>
+    <gamecode>BMGF</gamecode>
+    <rev>0</rev>
+    <crc32>BD5BE463</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082054CC" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Golf - Advance Tour (G)</name>
+    <gamecode>BMGD</gamecode>
+    <rev>0</rev>
+    <crc32>3E19E279</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082054CC" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Golf - Advance Tour (I)</name>
+    <gamecode>BMGI</gamecode>
+    <rev>0</rev>
+    <crc32>05B0454A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082054CC" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Golf - Advance Tour (J)</name>
+    <gamecode>BMGJ</gamecode>
+    <rev>0</rev>
+    <crc32>A8342A16</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082054CC" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Golf - Advance Tour (S)</name>
+    <gamecode>BMGS</gamecode>
+    <rev>0</rev>
+    <crc32>C35DD9F8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082054CC" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Golf - Advance Tour (U)</name>
+    <gamecode>BMGE</gamecode>
+    <rev>0</rev>
+    <crc32>D56C2E54</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082054CC" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Kart - Super Circuit (E)</name>
+    <gamecode>AMKP</gamecode>
+    <rev>0</rev>
+    <crc32>20025842</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08102498" entries="403"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Kart - Super Circuit (U)</name>
+    <gamecode>AMKE</gamecode>
+    <rev>0</rev>
+    <crc32>ED316E37</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08102498" entries="403"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Kart Advance (J)</name>
+    <gamecode>AMKJ</gamecode>
+    <rev>0</rev>
+    <crc32>30E99FCD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081245C8" entries="399"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Party Advance (E) (M5)</name>
+    <gamecode>B8MP</gamecode>
+    <rev>0</rev>
+    <crc32>C8C889E2</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081DF1A0" entries="1071"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Party Advance (J)</name>
+    <gamecode>B8MJ</gamecode>
+    <rev>0</rev>
+    <crc32>BAA4A82B</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081B6128" entries="1071"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Party Advance (U)</name>
+    <gamecode>B8ME</gamecode>
+    <rev>0</rev>
+    <crc32>F094A4CB</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081B42DC" entries="1071"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Pinball Land (U)</name>
+    <gamecode>BMVE</gamecode>
+    <rev>0</rev>
+    <crc32>70A6D2C1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x085E63A0" entries="134"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Power Tennis (E) (M5)</name>
+    <gamecode>BTMP</gamecode>
+    <rev>0</rev>
+    <crc32>C8DB4F60</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a (as in Golden Sun): synth instruments, and the voice clips are Camelot ADPCM samples (negative length), both decoded into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08256EB4" entries="1500"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Tennis Advance (J)</name>
+    <gamecode>BTMJ</gamecode>
+    <rev>0</rev>
+    <crc32>975E8D98</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a (as in Golden Sun): synth instruments, and the voice clips are Camelot ADPCM samples (negative length), both decoded into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x082062F8" entries="1200"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario Tennis Advance - Power Tour (U) (M5)</name>
+    <gamecode>BTME</gamecode>
+    <rev>0</rev>
+    <crc32>DA192D29</crc32>
+    <parts>
+      <part id="1">
+        <!-- Camelot's m4a (as in Golden Sun): synth instruments, and the voice clips are Camelot ADPCM samples (negative length), both decoded into the SoundFont -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08256EB4" entries="1500"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario vs. Donkey Kong (E) (M5)</name>
+    <gamecode>BM5P</gamecode>
+    <rev>0</rev>
+    <crc32>CA030D61</crc32>
+    <parts>
+      <part id="1">
+        <!-- Nintendo Software Technology XM-style driver (mvdk_technical_reference.md). Each address is the table's count word; U and J were found by matching the E tables -->
+        <program id="1" engine="MVDK" status="incomplete" songTable="0x08DDD85C" sfxTable="0x08B92E20" instruments="0x08F035BC"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario vs. Donkey Kong (J)</name>
+    <gamecode>BM5J</gamecode>
+    <rev>0</rev>
+    <crc32>7C2B5269</crc32>
+    <parts>
+      <part id="1">
+        <!-- Nintendo Software Technology XM-style driver (mvdk_technical_reference.md). Each address is the table's count word; U and J were found by matching the E tables -->
+        <program id="1" engine="MVDK" status="incomplete" songTable="0x08D8CBA0" sfxTable="0x08B42164" instruments="0x08ED1924"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mario vs. Donkey Kong (U)</name>
+    <gamecode>BM5E</gamecode>
+    <rev>0</rev>
+    <crc32>25C394D1</crc32>
+    <parts>
+      <part id="1">
+        <!-- Nintendo Software Technology XM-style driver (mvdk_technical_reference.md). Each address is the table's count word; U and J were found by matching the E tables -->
+        <program id="1" engine="MVDK" status="incomplete" songTable="0x08D7B10C" sfxTable="0x08B3A4DC" instruments="0x08EBFE90"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Marvel Ultimate Alliance (E) (M2) (Eng-Ita)</name>
+    <gamecode>B4MP</gamecode>
+    <rev>0</rev>
+    <crc32>C150790F</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Marvel Ultimate Alliance (U)</name>
+    <gamecode>B4ME</gamecode>
+    <rev>0</rev>
+    <crc32>A74294DB</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mary-Kate and Ashley - Girls Night Out (U)</name>
+    <gamecode>AKSE</gamecode>
+    <rev>0</rev>
+    <crc32>8AF3F3AD</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083FBB60 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mary-Kate and Ashley - Sweet 16 - Licensed to Drive (U)</name>
+    <gamecode>AAYE</gamecode>
+    <rev>0</rev>
+    <crc32>5FE092C6</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x0835EE04 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Masters of the Universe - He-man - Power of Grayskull (U)</name>
+    <gamecode>AGUE</gamecode>
+    <rev>0</rev>
+    <crc32>75491E30</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mat Hoffman's Pro BMX (E) (M2)</name>
+    <gamecode>AHOX</gamecode>
+    <rev>0</rev>
+    <crc32>78D22AE9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mat Hoffman's Pro BMX (U)</name>
+    <gamecode>AHOE</gamecode>
+    <rev>0</rev>
+    <crc32>A333FA51</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mat Hoffman's Pro BMX 2 (U)</name>
+    <gamecode>AH2E</gamecode>
+    <rev>0</rev>
+    <crc32>E7FA71C6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Matantei Loki Ragnarok - Gensou no Labyrinth (J)</name>
+    <gamecode>BMRJ</gamecode>
+    <rev>0</rev>
+    <crc32>31843E8D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0801F444" entries="41"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Matchbox Cross Town Heroes (E)</name>
+    <gamecode>ARQP</gamecode>
+    <rev>0</rev>
+    <crc32>C9EA02F5</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x0803B258 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Matchbox Cross Town Heroes (U)</name>
+    <gamecode>ARQE</gamecode>
+    <rev>0</rev>
+    <crc32>0FFFB458</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x0803B258 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Matchbox Missions - Emergency Response &amp; Air, Land and Sea Rescue (E) (M5)</name>
+    <gamecode>BB4P</gamecode>
+    <rev>0</rev>
+    <crc32>0A907F58</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0831102C" entries="83"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Matchbox Missions - Emergency Response &amp; Air, Land and Sea Rescue (U)</name>
+    <gamecode>BB4E</gamecode>
+    <rev>0</rev>
+    <crc32>4080AAC1</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0830D1E4" entries="83"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Math Patrol - The Kleptoid Threat (U)</name>
+    <gamecode>BIYE</gamecode>
+    <rev>0</rev>
+    <crc32>AECD1301</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mawaru - Made in Wario (J)</name>
+    <gamecode>RZWJ</gamecode>
+    <rev>0</rev>
+    <crc32>E69964F1</crc32>
+    <parts>
+      <part id="1">
+        <!-- R&amp;D1 "MP2K neo" driver (mzm-mp2k-neo-technical-reference.md): MP2K data formats, but B6 ends a track, voice type 0x20 plays reversed and any non-zero loop word loops. The stock SelectSong table is empty; this table was found by scanning. This game also uses command C9 (random pitch per note, twisted-mp2k-c9-random-pitch.md), written as pitch bends. Mawaru is the Japanese WarioWare: Twisted! (per Will). -->
+        <program id="1" engine="MP2K" variant="neo-c9" table="0x0818BDF8" entries="3134"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Max Payne (U)</name>
+    <gamecode>BMEE</gamecode>
+    <rev>0</rev>
+    <crc32>296E1092</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Max Payne Advance (E) (M3)</name>
+    <gamecode>BMEP</gamecode>
+    <rev>0</rev>
+    <crc32>7D902B62</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Maya the Bee - Sweet Gold (E) (M5)</name>
+    <gamecode>BEEP</gamecode>
+    <rev>0</rev>
+    <crc32>A75778C7</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.03A (Jun 30 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Maya the Bee - The Great Adventure (E) (M5)</name>
+    <gamecode>ABVP</gamecode>
+    <rev>0</rev>
+    <crc32>A1764F3C</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 2.11 (Jan  4 2002) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mazes of Fate (U) (M5)</name>
+    <gamecode>BFQE</gamecode>
+    <rev>0</rev>
+    <crc32>0B725A08</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mech Platoon (E) (M5)</name>
+    <gamecode>AKGP</gamecode>
+    <rev>0</rev>
+    <crc32>4B3E0531</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080B0910" entries="157"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mech Platoon (U)</name>
+    <gamecode>AKGE</gamecode>
+    <rev>0</rev>
+    <crc32>769FDE96</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08088174" entries="157"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medabots - Metabee Version (E)</name>
+    <gamecode>A8BP</gamecode>
+    <rev>0</rev>
+    <crc32>50927F3E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medabots - Metabee Version (S)</name>
+    <gamecode>A8BS</gamecode>
+    <rev>0</rev>
+    <crc32>7E907EC8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medabots - Metabee Version (U)</name>
+    <gamecode>A8BE</gamecode>
+    <rev>0</rev>
+    <crc32>59F208FC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medabots - Rokusho Version (E)</name>
+    <gamecode>A9BP</gamecode>
+    <rev>0</rev>
+    <crc32>A519FEB5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medabots - Rokusho Version (S)</name>
+    <gamecode>A9BS</gamecode>
+    <rev>0</rev>
+    <crc32>046D86C4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medabots - Rokusho Version (U)</name>
+    <gamecode>A9BE</gamecode>
+    <rev>0</rev>
+    <crc32>E144DED2</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medabots AX - Metabee Version (E) (M5)</name>
+    <gamecode>AK8P</gamecode>
+    <rev>0</rev>
+    <crc32>5F1E5A48</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medabots AX - Metabee Version (U)</name>
+    <gamecode>AK8E</gamecode>
+    <rev>0</rev>
+    <crc32>03294511</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medabots AX - Rokusho Version (E) (M5)</name>
+    <gamecode>AK9P</gamecode>
+    <rev>0</rev>
+    <crc32>F5801BD8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medabots AX - Rokusho Version (U)</name>
+    <gamecode>AK9E</gamecode>
+    <rev>0</rev>
+    <crc32>92FDB8D6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medal of Honor - Infiltrator (J)</name>
+    <gamecode>BMHJ</gamecode>
+    <rev>0</rev>
+    <crc32>A054A4D0</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medal of Honor - Infiltrator (U) (M3)</name>
+    <gamecode>BMHE</gamecode>
+    <rev>0</rev>
+    <crc32>F23150A4</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medal of Honor - Underground (E) (M4) (Ubi Soft)</name>
+    <gamecode>AUGX</gamecode>
+    <rev>0</rev>
+    <crc32>9DB145B8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medal of Honor - Underground (E) (M4) (Zoo Digital)</name>
+    <gamecode>AUGP</gamecode>
+    <rev>0</rev>
+    <crc32>72B4CF20</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medal of Honor - Underground (U)</name>
+    <gamecode>AUGE</gamecode>
+    <rev>0</rev>
+    <crc32>6DFA0F50</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medarot 2 Core - Kabuto Version (J)</name>
+    <gamecode>A5KJ</gamecode>
+    <rev>0</rev>
+    <crc32>3FCAF2D0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medarot 2 Core - Kuwagata Version (J)</name>
+    <gamecode>A5QJ</gamecode>
+    <rev>0</rev>
+    <crc32>285FE485</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medarot G - Kabuto Version (J)</name>
+    <gamecode>AGHJ</gamecode>
+    <rev>0</rev>
+    <crc32>B107C73D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medarot G - Kuwagata Version (J)</name>
+    <gamecode>AGIJ</gamecode>
+    <rev>0</rev>
+    <crc32>14E3EBCC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medarot Navi - Kabuto Version (J)</name>
+    <gamecode>ANAJ</gamecode>
+    <rev>0</rev>
+    <crc32>15450B63</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Medarot Navi - Kuwagata Version (J)</name>
+    <gamecode>AVIJ</gamecode>
+    <rev>0</rev>
+    <crc32>E83D07D6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Meet the Robinsons (E) (M6)</name>
+    <gamecode>BRHP</gamecode>
+    <rev>0</rev>
+    <crc32>DF3E58D3</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0821EABC" entries="223"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Meet the Robinsons (U)</name>
+    <gamecode>BRHE</gamecode>
+    <rev>0</rev>
+    <crc32>3787C93C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081E4C64" entries="223"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman &amp; Bass (E)</name>
+    <gamecode>A6MP</gamecode>
+    <rev>0</rev>
+    <crc32>01B4D95E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806A4E8" entries="384"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman &amp; Bass (U)</name>
+    <gamecode>A6ME</gamecode>
+    <rev>0</rev>
+    <crc32>EEA68C2E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806A4F4" entries="384"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman - Battle Chip Challenge (E)</name>
+    <gamecode>A89P</gamecode>
+    <rev>0</rev>
+    <crc32>5B4631F9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08106DD0" entries="170"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman - Battle Chip Challenge (U)</name>
+    <gamecode>A89E</gamecode>
+    <rev>0</rev>
+    <crc32>26BE44FD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08106DD0" entries="170"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network (E)</name>
+    <gamecode>AREP</gamecode>
+    <rev>0</rev>
+    <crc32>1A7FB4FA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080A1268" entries="238"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network (U)</name>
+    <gamecode>AREE</gamecode>
+    <rev>0</rev>
+    <crc32>1D347971</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080A111C" entries="238"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 2 (E)</name>
+    <gamecode>AM2P</gamecode>
+    <rev>0</rev>
+    <crc32>66341F3B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080F3A00" entries="304"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 2 (U)</name>
+    <gamecode>AE2E</gamecode>
+    <rev>0</rev>
+    <crc32>6D961F82</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080F3898" entries="304"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 3 - Blue Version (E)</name>
+    <gamecode>A3XP</gamecode>
+    <rev>0</rev>
+    <crc32>1F036CBA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08148C6C" entries="330"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 3 - Blue Version (U)</name>
+    <gamecode>A3XE</gamecode>
+    <rev>0</rev>
+    <crc32>C0C780F9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08148C6C" entries="330"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 3 - White Version (E)</name>
+    <gamecode>A6BP</gamecode>
+    <rev>0</rev>
+    <crc32>23D0A981</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08148B6C" entries="330"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 3 - White Version (U)</name>
+    <gamecode>A6BE</gamecode>
+    <rev>0</rev>
+    <crc32>0BE4410A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08148B6C" entries="330"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 4 - Blue Moon (E)</name>
+    <gamecode>B4BP</gamecode>
+    <rev>0</rev>
+    <crc32>48758316</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155FEC" entries="457"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 4 - Blue Moon (U)</name>
+    <gamecode>B4BE</gamecode>
+    <rev>0</rev>
+    <crc32>758A46E9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0815600C" entries="457"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 4 - Red Sun (E)</name>
+    <gamecode>B4WP</gamecode>
+    <rev>0</rev>
+    <crc32>0CB136C2</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155FD8" entries="457"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 4 - Red Sun (U)</name>
+    <gamecode>B4WE</gamecode>
+    <rev>0</rev>
+    <crc32>2120695C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155FF8" entries="457"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 5 - Team Colonel (E)</name>
+    <gamecode>BRKP</gamecode>
+    <rev>0</rev>
+    <crc32>8FC8CF73</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155BF4" entries="372"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 5 - Team Colonel (U)</name>
+    <gamecode>BRKE</gamecode>
+    <rev>0</rev>
+    <crc32>A552F683</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155BF4" entries="372"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 5 - Team Protoman (E)</name>
+    <gamecode>BRBP</gamecode>
+    <rev>0</rev>
+    <crc32>79F45ED8</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155B0C" entries="372"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 5 - Team Protoman (U)</name>
+    <gamecode>BRBE</gamecode>
+    <rev>0</rev>
+    <crc32>A73E83A4</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08155B0C" entries="372"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 6 - Cybeast Falzar (E)</name>
+    <gamecode>BR6P</gamecode>
+    <rev>0</rev>
+    <crc32>13183967</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081583F8" entries="474"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 6 - Cybeast Falzar (U)</name>
+    <gamecode>BR6E</gamecode>
+    <rev>0</rev>
+    <crc32>DEE6F2A9</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081583F8" entries="474"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 6 - Cybeast Gregar (E)</name>
+    <gamecode>BR5P</gamecode>
+    <rev>0</rev>
+    <crc32>25C29EFB</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08159F48" entries="474"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Battle Network 6 - Cybeast Gregar (U)</name>
+    <gamecode>BR5E</gamecode>
+    <rev>0</rev>
+    <crc32>79452182</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08159F48" entries="474"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Zero (U)</name>
+    <gamecode>AZCE</gamecode>
+    <rev>0</rev>
+    <crc32>9707D2A1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080D2C04" entries="238"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Zero 2 (E)</name>
+    <gamecode>A62P</gamecode>
+    <rev>0</rev>
+    <crc32>29A14B59</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08100A24" entries="273"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Zero 2 (U)</name>
+    <gamecode>A62E</gamecode>
+    <rev>0</rev>
+    <crc32>CE1E37BB</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08100A24" entries="273"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Zero 3 (E)</name>
+    <gamecode>BZ3P</gamecode>
+    <rev>0</rev>
+    <crc32>B099577F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0810BF94" entries="336"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Zero 3 (U)</name>
+    <gamecode>BZ3E</gamecode>
+    <rev>0</rev>
+    <crc32>2784F3F2</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0810BFE8" entries="336"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Zero 4 (E)</name>
+    <gamecode>B4ZP</gamecode>
+    <rev>0</rev>
+    <crc32>B7F022B9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081388BC" entries="459"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Megaman Zero 4 (U)</name>
+    <gamecode>B4ZE</gamecode>
+    <rev>0</rev>
+    <crc32>7EE24793</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0813890C" entries="459"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Meine Liebe (J)</name>
+    <gamecode>AYMJ</gamecode>
+    <rev>0</rev>
+    <crc32>2785CB89</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0802214C" entries="68"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Meine Tierarztpraxis (G) (M2)</name>
+    <gamecode>BQVP</gamecode>
+    <rev>0</rev>
+    <crc32>13CE32E8</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x0879DCE8 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Meitantei Conan - Akatsuki no Monument (J)</name>
+    <gamecode>BQAJ</gamecode>
+    <rev>0</rev>
+    <crc32>C048B723</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08070750" entries="157"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Meitantei Conan - Nerai Wareta Tantei (J)</name>
+    <gamecode>AC4J</gamecode>
+    <rev>0</rev>
+    <crc32>5F9C7A4A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080C2200" entries="180"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Men in Black - The Series (E)</name>
+    <gamecode>AMIP</gamecode>
+    <rev>0</rev>
+    <crc32>56BA6858</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Men in Black - The Series (U)</name>
+    <gamecode>AMIE</gamecode>
+    <rev>0</rev>
+    <crc32>589810A5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mermaid Melody - Pichi Pichi Pitch (J)</name>
+    <gamecode>BMAJ</gamecode>
+    <rev>0</rev>
+    <crc32>63F72589</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mermaid Melody - Pichi Pichi Pitch - Pichi Pichi Party (J)</name>
+    <gamecode>BM8J</gamecode>
+    <rev>0</rev>
+    <crc32>F786FFA7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08051068" entries="396"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mermaid Melody - Pichi Pichi Pitch - Pichi Pichitto Live Start (J)</name>
+    <gamecode>B3MJ</gamecode>
+    <rev>0</rev>
+    <crc32>7A4FDEC3</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metal Max 2 Kai (J) (V1.0)</name>
+    <gamecode>A9TJ</gamecode>
+    <rev>0</rev>
+    <crc32>BC1FEAF0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080E4A14" entries="154"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metal Max 2 Kai (J) (V1.1)</name>
+    <gamecode>A9TJ</gamecode>
+    <rev>1</rev>
+    <crc32>66725A09</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08096608" entries="154"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metal Slug Advance (E)</name>
+    <gamecode>BSMP</gamecode>
+    <rev>0</rev>
+    <crc32>3806F4AE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080A3798" entries="151"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metal Slug Advance (J)</name>
+    <gamecode>BSMJ</gamecode>
+    <rev>0</rev>
+    <crc32>0CABA589</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080A3798" entries="151"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metal Slug Advance (U)</name>
+    <gamecode>BSME</gamecode>
+    <rev>0</rev>
+    <crc32>09980880</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080A3798" entries="151"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metalgun Slinger (J)</name>
+    <gamecode>AAPJ</gamecode>
+    <rev>0</rev>
+    <crc32>8DFB7A2F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805DBB8" entries="13"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metroid - Zero Mission (E) (M5)</name>
+    <gamecode>BMXP</gamecode>
+    <rev>0</rev>
+    <crc32>F1D92E63</crc32>
+    <parts>
+      <part id="1">
+        <!-- R&amp;D1 "MP2K neo" driver (mzm-mp2k-neo-technical-reference.md): MP2K data formats, but B6 ends a track, voice type 0x20 plays reversed and any non-zero loop word loops. The stock SelectSong table is empty; this table was found by scanning. -->
+        <program id="1" engine="MP2K" variant="neo" table="0x0808FF4C" entries="708"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metroid - Zero Mission (J)</name>
+    <gamecode>BMXJ</gamecode>
+    <rev>0</rev>
+    <crc32>44B79E2B</crc32>
+    <parts>
+      <part id="1">
+        <!-- R&amp;D1 "MP2K neo" driver (mzm-mp2k-neo-technical-reference.md): MP2K data formats, but B6 ends a track, voice type 0x20 plays reversed and any non-zero loop word loops. The stock SelectSong table is empty; this table was found by scanning. -->
+        <program id="1" engine="MP2K" variant="neo" table="0x0808F31C" entries="708"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metroid - Zero Mission (U)</name>
+    <gamecode>BMXE</gamecode>
+    <rev>0</rev>
+    <crc32>5C61A844</crc32>
+    <parts>
+      <part id="1">
+        <!-- R&amp;D1 "MP2K neo" driver (mzm-mp2k-neo-technical-reference.md): MP2K data formats, but B6 ends a track, voice type 0x20 plays reversed and any non-zero loop word loops. The stock SelectSong table is empty; this table was found by scanning. -->
+        <program id="1" engine="MP2K" variant="neo" table="0x0808F2C0" entries="708"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metroid Fusion (E) (M5)</name>
+    <gamecode>AMTP</gamecode>
+    <rev>0</rev>
+    <crc32>974E46AB</crc32>
+    <parts>
+      <part id="1">
+        <!-- R&amp;D1 "MP2K neo" driver (mzm-mp2k-neo-technical-reference.md): MP2K data formats, but B6 ends a track, voice type 0x20 plays reversed and any non-zero loop word loops. The stock SelectSong table is empty; this table was found by scanning. -->
+        <program id="1" engine="MP2K" variant="neo" table="0x080A9398" entries="745"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metroid Fusion (J)</name>
+    <gamecode>AMTJ</gamecode>
+    <rev>0</rev>
+    <crc32>817A7E9E</crc32>
+    <parts>
+      <part id="1">
+        <!-- R&amp;D1 "MP2K neo" driver (mzm-mp2k-neo-technical-reference.md): MP2K data formats, but B6 ends a track, voice type 0x20 plays reversed and any non-zero loop word loops. The stock SelectSong table is empty; this table was found by scanning. -->
+        <program id="1" engine="MP2K" variant="neo" table="0x080AB0A0" entries="745"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Metroid Fusion (U)</name>
+    <gamecode>AMTE</gamecode>
+    <rev>0</rev>
+    <crc32>6C75479C</crc32>
+    <parts>
+      <part id="1">
+        <!-- R&amp;D1 "MP2K neo" driver (mzm-mp2k-neo-technical-reference.md): MP2K data formats, but B6 ends a track, voice type 0x20 plays reversed and any non-zero loop word loops. The stock SelectSong table is empty; this table was found by scanning. -->
+        <program id="1" engine="MP2K" variant="neo" table="0x080A8D3C" entries="745"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mezase Koushien (J)</name>
+    <gamecode>BMKJ</gamecode>
+    <rev>0</rev>
+    <crc32>50E473A8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0804FC50" entries="59"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mickey no Pocket Resort (J)</name>
+    <gamecode>BM4J</gamecode>
+    <rev>0</rev>
+    <crc32>EDB264B8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0811E11C" entries="110"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mickey to Donald no Magical Quest 3 (J)</name>
+    <gamecode>BM3J</gamecode>
+    <rev>0</rev>
+    <crc32>32D851F7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0811EFE0" entries="204"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mickey to Minnie no Magical Quest 2 (J)</name>
+    <gamecode>A29J</gamecode>
+    <rev>0</rev>
+    <crc32>092A7D0A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080744A8" entries="284"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Micro Machines (E) (M5)</name>
+    <gamecode>AXZP</gamecode>
+    <rev>0</rev>
+    <crc32>9D102C82</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Midnight Club Street Racing (E) (M5)</name>
+    <gamecode>AMQP</gamecode>
+    <rev>0</rev>
+    <crc32>091230C6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Midnight Club Street Racing (U)</name>
+    <gamecode>AMQE</gamecode>
+    <rev>0</rev>
+    <crc32>911BE520</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Midway's Greatest Arcade Hits (U)</name>
+    <gamecode>AM3E</gamecode>
+    <rev>0</rev>
+    <crc32>C01C4D0A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08210DB0" entries="114"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mighty Beanz Pocket Puzzles (U)</name>
+    <gamecode>BMBE</gamecode>
+    <rev>0</rev>
+    <crc32>54DF36DA</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05 (Aug 13 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mijn Dierenpension (Nl) (M2)</name>
+    <gamecode>BQTX</gamecode>
+    <rev>0</rev>
+    <crc32>310EB2FE</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087FDA04 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mijn Dierenpraktijk (Nl) (M2)</name>
+    <gamecode>BQVX</gamecode>
+    <rev>0</rev>
+    <crc32>227A5430</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087B18CC -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mike Tyson's Boxing (E) (M5)</name>
+    <gamecode>AM9P</gamecode>
+    <rev>0</rev>
+    <crc32>B9566812</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 2.02C (Oct 24 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mike Tyson's Boxing (U) (M5)</name>
+    <gamecode>AM6E</gamecode>
+    <rev>0</rev>
+    <crc32>48109F8D</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 2.02C (Oct 24 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mineseeker Hentai (J) (Beta)</name>
+    <gamecode>Test</gamecode>
+    <rev>0</rev>
+    <crc32>095F81EB</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mini Moni - Mika no Happy Morning Chatty (J)</name>
+    <gamecode>AHCJ</gamecode>
+    <rev>0</rev>
+    <crc32>492CF823</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080FEFC0" entries="1096"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mini Moni - Onegai Ohoshi-sama! (J)</name>
+    <gamecode>AOHJ</gamecode>
+    <rev>0</rev>
+    <crc32>F11C35CC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080619B8" entries="254"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Minna de Puyo Puyo (J) (M2)</name>
+    <gamecode>APYJ</gamecode>
+    <rev>0</rev>
+    <crc32>857FB1EF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082C105C" entries="898"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Minna no Mahjong (J)</name>
+    <gamecode>BMJJ</gamecode>
+    <rev>0</rev>
+    <crc32>66B779B0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080125FC" entries="78"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Minna no Ouji-Sama (J)</name>
+    <gamecode>BMOJ</gamecode>
+    <rev>0</rev>
+    <crc32>19DC05E6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Minna no Soft Series - Happy Trump 20 (J)</name>
+    <gamecode>BTLJ</gamecode>
+    <rev>0</rev>
+    <crc32>D0EF2BC4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ALPHADREAM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Minna no Soft Series - Minna no Shogi (J)</name>
+    <gamecode>BSGJ</gamecode>
+    <rev>0</rev>
+    <crc32>08B62391</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081180BC" entries="391"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Minna no Soft Series - Numpla Advance (J)</name>
+    <gamecode>BUOJ</gamecode>
+    <rev>0</rev>
+    <crc32>044C6F68</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08034E58" entries="28"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Minna no Soft Series - Shanghai (J)</name>
+    <gamecode>BSHJ</gamecode>
+    <rev>0</rev>
+    <crc32>FEEFEDDC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0811B3B4" entries="25"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Minna no Soft Series - Tetris Advance (J)</name>
+    <gamecode>BTTJ</gamecode>
+    <rev>0</rev>
+    <crc32>67C92883</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08021418" entries="29"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Minna no Soft Series - Zooo (J)</name>
+    <gamecode>BMZJ</gamecode>
+    <rev>0</rev>
+    <crc32>72EB35E3</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081328FC" entries="194"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Minority Report - Everybody Runs (U)</name>
+    <gamecode>ARME</gamecode>
+    <rev>0</rev>
+    <crc32>3D56EAD6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="TORUS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Miracle! Panzou - 7-tsu no Hoshi no Uchuu Kaizoku (J)</name>
+    <gamecode>B3IJ</gamecode>
+    <rev>0</rev>
+    <crc32>3A87F78B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080C49F4" entries="70"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mission Impossible - Operation Surma (E) (M5)</name>
+    <gamecode>AIHP</gamecode>
+    <rev>0</rev>
+    <crc32>45DE1669</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mission Impossible - Operation Surma (U) (M3)</name>
+    <gamecode>AIHE</gamecode>
+    <rev>0</rev>
+    <crc32>F3DC4E3E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Miteluode - Lingdian Renwu (iQue)</name>
+    <gamecode>BMXC</gamecode>
+    <rev>0</rev>
+    <crc32>E951865C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08090BEC" entries="2"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Miteluode Ronghe (iQue)</name>
+    <gamecode>AMTC</gamecode>
+    <rev>0</rev>
+    <crc32>042E5B07</crc32>
+    <parts>
+      <part id="1">
+        <!-- R&amp;D1 "MP2K neo" driver (mzm-mp2k-neo-technical-reference.md): MP2K data formats, but B6 ends a track, voice type 0x20 plays reversed and any non-zero loop word loops. The stock SelectSong table is empty; this table was found by scanning. The Chinese (iQue) release of Metroid Fusion. -->
+        <program id="1" engine="MP2K" variant="neo" table="0x080AB0E4" entries="745"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>MLB SlugFest 2004 (U)</name>
+    <gamecode>A5ME</gamecode>
+    <rev>0</rev>
+    <crc32>A4E12D4B</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083F9318 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mobile Professional Baseball (J)</name>
+    <gamecode>AMBJ</gamecode>
+    <rev>0</rev>
+    <crc32>8DF8A0C0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082E0BD8" entries="109"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mobile Suit Gundam Seed - Battle Assault (U)</name>
+    <gamecode>BGNE</gamecode>
+    <rev>0</rev>
+    <crc32>180D1491</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mobile Suit Gundam Seed - Tomo to Kimi to Senjou de (J)</name>
+    <gamecode>BGNJ</gamecode>
+    <rev>0</rev>
+    <crc32>73BF384B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080744AC" entries="113"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Moero Jaleco Collection (J)</name>
+    <gamecode>BJCJ</gamecode>
+    <rev>0</rev>
+    <crc32>6DA36E82</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0822F2F4" entries="129"/>
+        <!-- Incomplete (per Will): m4a covers only the menu music; the NES games are emulated and use their own sound engines -->
+        <program id="2" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Momotaro Festival (J)</name>
+    <gamecode>AMMJ</gamecode>
+    <rev>1</rev>
+    <crc32>BF0523D1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080514D0" entries="147"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Momotarou Densetsu G - Gold Deck wo Tsukure! (J)</name>
+    <gamecode>BM2J</gamecode>
+    <rev>0</rev>
+    <crc32>5F3E184E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08105A38" entries="716"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monopoly (E) (M4)</name>
+    <gamecode>BUMP</gamecode>
+    <rev>0</rev>
+    <crc32>7B113397</crc32>
+    <parts>
+      <part id="1">
+        <!-- "Not enough RAM for sound mixer" string at 0x082AA5B0 -->
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monopoly (U)</name>
+    <gamecode>BUME</gamecode>
+    <rev>0</rev>
+    <crc32>B01CBC07</crc32>
+    <parts>
+      <part id="1">
+        <!-- "Not enough RAM for sound mixer" string at 0x08250B1C -->
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Bass Fishing (E)</name>
+    <gamecode>A4BP</gamecode>
+    <rev>0</rev>
+    <crc32>14DB186B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080318C0" entries="17"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Bass Fishing (U)</name>
+    <gamecode>A4BE</gamecode>
+    <rev>0</rev>
+    <crc32>3EDBA390</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080318D4" entries="17"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Farm Advance (J)</name>
+    <gamecode>AMFJ</gamecode>
+    <rev>0</rev>
+    <crc32>C140FF7A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082DAFBC" entries="227"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Farm Advance 2 (J)</name>
+    <gamecode>A2QJ</gamecode>
+    <rev>0</rev>
+    <crc32>1B14CF53</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081FA538" entries="235"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Force (E) (M5)</name>
+    <gamecode>AM8P</gamecode>
+    <rev>0</rev>
+    <crc32>137B0F9A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x086D86E4" entries="126"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Force (U)</name>
+    <gamecode>AM8E</gamecode>
+    <rev>0</rev>
+    <crc32>AD4691D9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x086BED40" entries="126"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Gate (J)</name>
+    <gamecode>ANFJ</gamecode>
+    <rev>0</rev>
+    <crc32>5B8AAA03</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08126CEC" entries="555"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Gate 2 - Dai Inaru Dungeon (J)</name>
+    <gamecode>A6GJ</gamecode>
+    <rev>0</rev>
+    <crc32>05AC7685</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082BA3D0" entries="619"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Guardians (J)</name>
+    <gamecode>AMNJ</gamecode>
+    <rev>0</rev>
+    <crc32>93815CDE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="BRAINSTORM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster House (E) (M4)</name>
+    <gamecode>BQ7X</gamecode>
+    <rev>0</rev>
+    <crc32>21C84334</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster House (E)</name>
+    <gamecode>BQ7P</gamecode>
+    <rev>0</rev>
+    <crc32>AA2C1837</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster House (U) (M2)</name>
+    <gamecode>BQ7E</gamecode>
+    <rev>0</rev>
+    <crc32>148B5072</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Jam - Maximum Destruction (E)</name>
+    <gamecode>AJAP</gamecode>
+    <rev>0</rev>
+    <crc32>C3AD7701</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x0867A590 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Jam - Maximum Destruction (U)</name>
+    <gamecode>AJAE</gamecode>
+    <rev>0</rev>
+    <crc32>43D9B9F1</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x0867A590 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Maker 4 Flash Card (J)</name>
+    <gamecode>AA4J</gamecode>
+    <rev>0</rev>
+    <crc32>5E2C90AE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080AF3D0" entries="133"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Maker 4 Kira Dice (J)</name>
+    <gamecode>AA5J</gamecode>
+    <rev>0</rev>
+    <crc32>F77E6ECF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080AF3D0" entries="133"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Rancher Advance (U)</name>
+    <gamecode>AMFE</gamecode>
+    <rev>0</rev>
+    <crc32>42CFA4B5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082E674C" entries="227"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Rancher Advance 2 (U)</name>
+    <gamecode>A2QE</gamecode>
+    <rev>0</rev>
+    <crc32>1D695B1B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08220668" entries="235"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Summoner (J)</name>
+    <gamecode>A3NJ</gamecode>
+    <rev>0</rev>
+    <crc32>F8A085E2</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082B0E5C" entries="97"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Truck Madness (U)</name>
+    <gamecode>BMTE</gamecode>
+    <rev>0</rev>
+    <crc32>DD872538</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.03A (Mar  5 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Trucks (U)</name>
+    <gamecode>BMCE</gamecode>
+    <rev>0</rev>
+    <crc32>4A72170A</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found; the sheet lists the Monster Trucks &amp; Quad Desert Fury pack as Nick Eastridge, so this is probably the same engine -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Trucks - Mayhem (E) (M5)</name>
+    <gamecode>BYMP</gamecode>
+    <rev>0</rev>
+    <crc32>31500381</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found; the sheet lists the Monster Trucks &amp; Quad Desert Fury pack as Nick Eastridge, so this is probably the same engine -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Trucks - Mayhem (U)</name>
+    <gamecode>BYME</gamecode>
+    <rev>0</rev>
+    <crc32>F47C5CF9</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found; the sheet lists the Monster Trucks &amp; Quad Desert Fury pack as Nick Eastridge, so this is probably the same engine -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monsters AG, Die (G)</name>
+    <gamecode>AMXD</gamecode>
+    <rev>0</rev>
+    <crc32>A23CB45F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monsters Inc. (E) (M3) (Dut-Spa)</name>
+    <gamecode>AMXX</gamecode>
+    <rev>0</rev>
+    <crc32>D13177E0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monsters Inc. (E) (M3) (Ita-Fre)</name>
+    <gamecode>AMXY</gamecode>
+    <rev>0</rev>
+    <crc32>D2C53AB8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monsters Inc. (J)</name>
+    <gamecode>AMXJ</gamecode>
+    <rev>0</rev>
+    <crc32>0DFFF34F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monsters Inc. (U)</name>
+    <gamecode>AMXE</gamecode>
+    <rev>0</rev>
+    <crc32>327834C9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Moorhen 3 - The Chicken Chase! (E) (M5)</name>
+    <gamecode>AU3P</gamecode>
+    <rev>0</rev>
+    <crc32>A16C10A8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SIMILIS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Morita Shougi Advance (J)</name>
+    <gamecode>AMSJ</gamecode>
+    <rev>0</rev>
+    <crc32>149E01B7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080E5DD8" entries="110"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Morning Adventure, The (S)</name>
+    <gamecode>BMNS</gamecode>
+    <rev>0</rev>
+    <crc32>B734EB4E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080C08A8" entries="53"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mortal Kombat - Deadly Alliance (E) (M5)</name>
+    <gamecode>AXDP</gamecode>
+    <rev>0</rev>
+    <crc32>FB291CCA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08C5CE48" entries="114"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mortal Kombat - Deadly Alliance (U) (M5)</name>
+    <gamecode>AXDE</gamecode>
+    <rev>0</rev>
+    <crc32>A29BA64F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08C5CD3C" entries="114"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mortal Kombat - Tournament Edition (U) (M5)</name>
+    <gamecode>AW4E</gamecode>
+    <rev>0</rev>
+    <crc32>968BE7BC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08D70014" entries="141"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mortal Kombat Advance (E)</name>
+    <gamecode>AM5P</gamecode>
+    <rev>0</rev>
+    <crc32>78B4B5C7</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v2.01b (Jun 22 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mortal Kombat Advance (U)</name>
+    <gamecode>AM5E</gamecode>
+    <rev>0</rev>
+    <crc32>BCDABB47</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v2.01b (Jun 22 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mother 1+2 (J)</name>
+    <gamecode>A2UJ</gamecode>
+    <rev>0</rev>
+    <crc32>0A44569C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" name="Mother 2" engine="MP2K" variant="m4a" table="0x0810B530" entries="451"/>
+        <program id="2" name="Mother" engine="MP2K" variant="m4a" table="0x08F71C34" entries="102"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mother 3 (J)</name>
+    <gamecode>A3UJ</gamecode>
+    <rev>0</rev>
+    <crc32>42AC9CB9</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08120E94" entries="1968"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Moto GP (Beta) (M7)</name>
+    <gamecode>????</gamecode>
+    <!-- the header has no game code (blank bytes) -->
+    <rev>0</rev>
+    <crc32>508BF8DC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="VISUALIMPACT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Moto GP (E) (M5)</name>
+    <gamecode>AM4P</gamecode>
+    <rev>0</rev>
+    <crc32>C6D17D0D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="VISUALIMPACT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Moto GP (J)</name>
+    <gamecode>AM4J</gamecode>
+    <rev>0</rev>
+    <crc32>4F6D7E49</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="VISUALIMPACT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Moto GP (U) (M5)</name>
+    <gamecode>AM4E</gamecode>
+    <rev>0</rev>
+    <crc32>8EE93EB8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="VISUALIMPACT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Moto Racer Advance (E) (M5)</name>
+    <gamecode>A9MP</gamecode>
+    <rev>0</rev>
+    <crc32>8CB19DA0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Moto Racer Advance (U) (M5)</name>
+    <gamecode>A9ME</gamecode>
+    <rev>0</rev>
+    <crc32>2FDBE7A8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Motocross Maniacs Advance (J)</name>
+    <gamecode>AMRJ</gamecode>
+    <rev>0</rev>
+    <crc32>043A3554</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x0838A31C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Motocross Maniacs Advance (U) (M2)</name>
+    <gamecode>AMRE</gamecode>
+    <rev>0</rev>
+    <crc32>0A0FAEF4</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x08321554 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mousetrap &amp; Simon &amp; Operation (U)</name>
+    <gamecode>B3OE</gamecode>
+    <rev>0</rev>
+    <crc32>20287753</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="COOKSEY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mr. Driller 2 (E)</name>
+    <gamecode>AD2P</gamecode>
+    <rev>0</rev>
+    <crc32>C0E9EEBE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08095890" entries="173"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mr. Driller 2 (J)</name>
+    <gamecode>AD2J</gamecode>
+    <rev>0</rev>
+    <crc32>5264C730</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809AA88" entries="168"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mr. Driller 2 (U)</name>
+    <gamecode>BR2E</gamecode>
+    <rev>0</rev>
+    <crc32>02F51696</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809599C" entries="173"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mr. Driller A - Fushigi na Pacteria (J)</name>
+    <gamecode>AD5J</gamecode>
+    <rev>0</rev>
+    <crc32>529F06A4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082116A4" entries="333"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mr. Incredible (J)</name>
+    <gamecode>BICJ</gamecode>
+    <rev>0</rev>
+    <crc32>73FA8B2A</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087EE27C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mr. Incredible Kyouteki Under Miner Toujyou (J)</name>
+    <gamecode>BIQJ</gamecode>
+    <rev>0</rev>
+    <crc32>667F54CA</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x086B8DB4 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mr. Nutz (E) (M5)</name>
+    <gamecode>AZRP</gamecode>
+    <rev>0</rev>
+    <crc32>7F21D693</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ms. Pac-Man - Maze Madness (E) (M5)</name>
+    <gamecode>BPCP</gamecode>
+    <rev>0</rev>
+    <crc32>6E03FD6A</crc32>
+    <parts>
+      <part id="1">
+        <!-- "Not enough RAM for sound mixer" string at 0x083D950C -->
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ms. Pac-Man - Maze Madness (U)</name>
+    <gamecode>BPCE</gamecode>
+    <rev>0</rev>
+    <crc32>DDE5DF02</crc32>
+    <parts>
+      <part id="1">
+        <!-- "Not enough RAM for sound mixer" string at 0x083D947C -->
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mucha Lucha! - Mascaritas of the Lost Code (U) (M3)</name>
+    <gamecode>BMLE</gamecode>
+    <rev>0</rev>
+    <crc32>03BBC0C9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mugen Kikou Zero Tours (J)</name>
+    <gamecode>AZTJ</gamecode>
+    <rev>0</rev>
+    <crc32>DE7C1AE8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082047FC" entries="138"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mugenborg (J)</name>
+    <gamecode>AG6J</gamecode>
+    <rev>0</rev>
+    <crc32>1C31BBEC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08128B04" entries="997"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mummy, The (E) (M5)</name>
+    <gamecode>AUMP</gamecode>
+    <rev>0</rev>
+    <crc32>B0F3799F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="UBISOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mummy, The (U) (M5)</name>
+    <gamecode>AUME</gamecode>
+    <rev>0</rev>
+    <crc32>55BF350B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="UBISOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Muppet Pinball Mayhem (E)</name>
+    <gamecode>AMWP</gamecode>
+    <rev>0</rev>
+    <crc32>8D5034D7</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083BF44C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Muppet Pinball Mayhem (U)</name>
+    <gamecode>AMWE</gamecode>
+    <rev>0</rev>
+    <crc32>58575F65</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083DE3E8 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Muppets, The - On with the Show! (U) (M6)</name>
+    <gamecode>AZME</gamecode>
+    <rev>0</rev>
+    <crc32>17CD149A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Muscular Ranking (J)</name>
+    <gamecode>AK4J</gamecode>
+    <rev>0</rev>
+    <crc32>94519D2A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08530E50" entries="167"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Mutsu Water Looper (J)</name>
+    <gamecode>AMUJ</gamecode>
+    <rev>0</rev>
+    <crc32>3A45A6D9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0802B43C" entries="426"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>MX 2K2 Ricky Carmichael (U)</name>
+    <gamecode>A2XE</gamecode>
+    <rev>0</rev>
+    <crc32>0BF1DC56</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083A9CE8 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>My Animal Centre in Africa (E) (M5)</name>
+    <gamecode>BFRP</gamecode>
+    <rev>0</rev>
+    <crc32>16C0E028</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>My Little Pony - Crystal Princess - The Runaway Rainbow (U)</name>
+    <gamecode>BL6E</gamecode>
+    <rev>0</rev>
+    <crc32>90DBD5EB</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>My Pet Hotel (E) (M2)</name>
+    <gamecode>BQTP</gamecode>
+    <rev>0</rev>
+    <crc32>78AD82FF</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087EDDD4 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar &amp; Shrek 2 (E)</name>
+    <gamecode>BXGP</gamecode>
+    <rev>0</rev>
+    <crc32>63BB643F</crc32>
+    <parts>
+      <part id="1" name="Menu">
+        <!-- Menu program at file 0x000000 (header SHREK 2/MADA); Sonix per the compatibility sheet -->
+        <program id="1" engine="SONIX" status="incomplete"/>
+      </part>
+      <part id="2" name="Madagascar">
+        <!-- Game at file 0x080000 (header MADAGASCAR BGZE); GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Shrek 2">
+        <!-- Game at file 0x890000 (header SHREK 2 BSEE); GAX Sound Engine 3.03A (Jun 30 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar &amp; Shrek 2 (U)</name>
+    <gamecode>BXGE</gamecode>
+    <rev>0</rev>
+    <crc32>39D68733</crc32>
+    <parts>
+      <part id="1" name="Menu">
+        <!-- Menu program at file 0x000000 (header SHREK 2/MADA); Sonix per the compatibility sheet -->
+        <program id="1" engine="SONIX" status="incomplete"/>
+      </part>
+      <part id="2" name="Madagascar">
+        <!-- Game at file 0x080000 (header MADAGASCAR BGZE); GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Shrek 2">
+        <!-- Game at file 0x890000 (header SHREK 2 BSEE); GAX Sound Engine 3.03A (Jun 30 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar - Operation Penguin &amp; Shrek 2 (E)</name>
+    <gamecode>BXHP</gamecode>
+    <rev>0</rev>
+    <crc32>3535B2BF</crc32>
+    <parts>
+      <part id="1" name="Menu">
+        <!-- Menu program at file 0x000000 (header SHREK 2-PENG); Sonix per the compatibility sheet -->
+        <program id="1" engine="SONIX" status="incomplete"/>
+      </part>
+      <part id="2" name="Madagascar - Operation Penguin">
+        <!-- Game at file 0x080000 (header PENGUINS BM7E); GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Shrek 2">
+        <!-- Game at file 0x890000 (header SHREK 2 BSEE); GAX Sound Engine 3.03A (Jun 30 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Madagascar - Operation Penguin &amp; Shrek 2 (U)</name>
+    <gamecode>BXHE</gamecode>
+    <rev>0</rev>
+    <crc32>18670538</crc32>
+    <parts>
+      <part id="1" name="Menu">
+        <!-- Menu program at file 0x000000 (header SHREK 2-PENG); Sonix per the compatibility sheet -->
+        <program id="1" engine="SONIX" status="incomplete"/>
+      </part>
+      <part id="2" name="Madagascar - Operation Penguin">
+        <!-- Game at file 0x080000 (header PENGUINS BM7E); GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Shrek 2">
+        <!-- Game at file 0x890000 (header SHREK 2 BSEE); GAX Sound Engine 3.03A (Jun 30 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster AG, Die &amp; Findet Nemo (G)</name>
+    <gamecode>BDZD</gamecode>
+    <rev>0</rev>
+    <crc32>4FD20E32</crc32>
+    <parts>
+      <part id="1" name="Die Monster AG">
+        <!-- Game and menu at file 0x000000 (header NEMO&amp;MONSGER); Natsume per the compatibility sheet -->
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+      <part id="2" name="Findet Nemo">
+        <!-- Game at file 0x400000 (header FINDET NEMO  AZID); GAX Sound Engine 3.02b (Feb 18 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Menu">
+        <!-- THQ MULTIGAME menu program (header at the "MULTIGAME" string minus 0xA0, near file 0xBEE000); per Will it plays sound samples when a game is picked. Sample format and location not analysed yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Trucks &amp; Quad Desert Fury (E)</name>
+    <gamecode>BWQP</gamecode>
+    <rev>0</rev>
+    <crc32>0DB22E8C</crc32>
+    <parts>
+      <!-- Both games are in one program (header TRUCKS&QUAD at file 0x000000); there are no separate game headers. -->
+      <part id="1" name="Monster Trucks">
+        <!-- Nick Eastridge per the compatibility sheet -->
+        <program id="1" engine="NICKEASTRIDGE" status="incomplete"/>
+      </part>
+      <part id="2" name="Quad Desert Fury">
+        <!-- Nick Eastridge per the compatibility sheet -->
+        <program id="1" engine="NICKEASTRIDGE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monster Trucks &amp; Quad Desert Fury (U)</name>
+    <gamecode>BWQE</gamecode>
+    <rev>0</rev>
+    <crc32>F9EC06A9</crc32>
+    <parts>
+      <!-- Both games are in one program (header TRUCKS/FURY at file 0x000000); there are no separate game headers. -->
+      <part id="1" name="Monster Trucks">
+        <!-- Nick Eastridge per the compatibility sheet -->
+        <program id="1" engine="NICKEASTRIDGE" status="incomplete"/>
+      </part>
+      <part id="2" name="Quad Desert Fury">
+        <!-- Nick Eastridge per the compatibility sheet -->
+        <program id="1" engine="NICKEASTRIDGE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monsters &amp; Co. &amp; Alla ricerca di Nemo (I) (M3)</name>
+    <gamecode>BDZI</gamecode>
+    <rev>0</rev>
+    <crc32>06715995</crc32>
+    <parts>
+      <part id="1" name="Monsters &amp; Co.">
+        <!-- Game and menu at file 0x000000 (header NEMO_MON_ITA); Natsume per the compatibility sheet -->
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+      <part id="2" name="Alla ricerca di Nemo">
+        <!-- Game at file 0x400000 (header FINDING NEMO AZIY); GAX Sound Engine 3.02b (Feb 18 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Menu">
+        <!-- THQ MULTIGAME menu program (header at the "MULTIGAME" string minus 0xA0, near file 0xBEE000); per Will it plays sound samples when a game is picked. Sample format and location not analysed yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monsters en Co. &amp; Finding Nemo (Nl) (M3)</name>
+    <gamecode>BDZH</gamecode>
+    <rev>0</rev>
+    <crc32>8F66CAD4</crc32>
+    <parts>
+      <part id="1" name="Monsters en Co.">
+        <!-- Game and menu at file 0x000000 (header MONSNEMO_DUT); Natsume per the compatibility sheet -->
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+      <part id="2" name="Finding Nemo">
+        <!-- Game at file 0x400000 (header FINDING NEMO AZIX); GAX Sound Engine 3.02b (Feb 18 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Menu">
+        <!-- THQ MULTIGAME menu program (header at the "MULTIGAME" string minus 0xA0, near file 0xBEE000); per Will it plays sound samples when a game is picked. Sample format and location not analysed yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monsters Inc. &amp; Finding Nemo (E)</name>
+    <gamecode>BDZP</gamecode>
+    <rev>0</rev>
+    <crc32>6CB47552</crc32>
+    <parts>
+      <part id="1" name="Monsters, Inc.">
+        <!-- Game and menu at file 0x000000 (header MONT_NEMO); Natsume per the compatibility sheet -->
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+      <part id="2" name="Finding Nemo">
+        <!-- Game at file 0x400000 (header FINDING NEMO AZIE); GAX Sound Engine 3.02b (Feb 18 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Menu">
+        <!-- THQ MULTIGAME menu program (header at the "MULTIGAME" string minus 0xA0, near file 0xBEE000); per Will it plays sound samples when a game is picked. Sample format and location not analysed yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monsters Inc. &amp; Finding Nemo (U)</name>
+    <gamecode>BDZE</gamecode>
+    <rev>0</rev>
+    <crc32>AD1C5818</crc32>
+    <parts>
+      <part id="1" name="Monsters, Inc.">
+        <!-- Game and menu at file 0x000000 (header MONT_NEMO); Natsume per the compatibility sheet -->
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+      <part id="2" name="Finding Nemo">
+        <!-- Game at file 0x400000 (header FINDING NEMO AZIE); GAX Sound Engine 3.02b (Feb 18 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Menu">
+        <!-- THQ MULTIGAME menu program (header at the "MULTIGAME" string minus 0xA0, near file 0xBEE000); per Will it plays sound samples when a game is picked. Sample format and location not analysed yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monstres et Cie &amp; Le Monde de Nemo (F) (M4)</name>
+    <gamecode>BDZF</gamecode>
+    <rev>0</rev>
+    <crc32>20298A03</crc32>
+    <parts>
+      <part id="1" name="Monstres et Cie">
+        <!-- Game and menu at file 0x000000 (header NEMO_MON_FRE); Natsume per the compatibility sheet -->
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+      <part id="2" name="Le Monde de Nemo">
+        <!-- Game at file 0x400000 (header FINDING NEMO AZIX); GAX Sound Engine 3.02b (Feb 18 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Menu">
+        <!-- THQ MULTIGAME menu program (header at the "MULTIGAME" string minus 0xA0, near file 0xBEE000); per Will it plays sound samples when a game is picked. Sample format and location not analysed yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Monstrous S.A. &amp; Buscando a Nemo (S) (M3)</name>
+    <gamecode>BDZS</gamecode>
+    <rev>0</rev>
+    <crc32>9FF018F9</crc32>
+    <parts>
+      <part id="1" name="Monstruos S.A.">
+        <!-- Game and menu at file 0x000000 (header NEMO_MON_SPA); Natsume per the compatibility sheet -->
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+      <part id="2" name="Buscando a Nemo">
+        <!-- Game at file 0x400000 (header FINDING NEMO AZIY); GAX Sound Engine 3.02b (Feb 18 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+      <part id="3" name="Menu">
+        <!-- THQ MULTIGAME menu program (header at the "MULTIGAME" string minus 0xA0, near file 0xBEE000); per Will it plays sound samples when a game is picked. Sample format and location not analysed yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+</roms>

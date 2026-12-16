@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GBA2MID ROM database, batch U (main folder, then Multi-Game Carts; no Classic NES Series titles start with U). Engines from GBA compatibility.xlsx (with Will's corrections); MP2K tables and multi-game parts found with tools/gbascan.py. Format: gba2mid-xml-format-spec.md v1. -->
+<roms version="1">
+  <rom>
+    <name>Uchu no Stellvia (J)</name>
+    <gamecode>BUVJ</gamecode>
+    <rev>0</rev>
+    <crc32>A00A4530</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0802F70C" entries="226"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Uchuu Daisakusen Chocovader - Uchuu kara no Shinryakusha (J)</name>
+    <gamecode>AUCJ</gamecode>
+    <rev>0</rev>
+    <crc32>5A211B60</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080664A0" entries="319"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ueki no Housoku (J)</name>
+    <gamecode>BUHJ</gamecode>
+    <rev>0</rev>
+    <crc32>ED368EF1</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0876BBAC" entries="178"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultimate Arcade Games (U)</name>
+    <gamecode>BUZE</gamecode>
+    <rev>0</rev>
+    <crc32>264F7A95</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NMOD" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultimate Beach Soccer (U)</name>
+    <gamecode>AVEE</gamecode>
+    <rev>0</rev>
+    <crc32>5D4D88C5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultimate Brain Games (U)</name>
+    <gamecode>ABUE</gamecode>
+    <rev>0</rev>
+    <crc32>B6C9F401</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SONIX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultimate Card Games (U)</name>
+    <gamecode>BUCE</gamecode>
+    <rev>0</rev>
+    <crc32>8A0831BD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SONIX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultimate Muscle - The Path of the Superhero (U)</name>
+    <gamecode>AK2E</gamecode>
+    <rev>0</rev>
+    <crc32>BB85AD55</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08E569B8" entries="346"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultimate Puzzle Games (U)</name>
+    <gamecode>BUAE</gamecode>
+    <rev>0</rev>
+    <crc32>A13F76A5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultimate Spider-Man (E) (M4)</name>
+    <gamecode>BULX</gamecode>
+    <rev>0</rev>
+    <crc32>61A74634</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultimate Spider-Man (E)</name>
+    <gamecode>BULP</gamecode>
+    <rev>0</rev>
+    <crc32>97E1727F</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultimate Spider-Man (U)</name>
+    <gamecode>BULE</gamecode>
+    <rev>0</rev>
+    <crc32>931E2C18</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultimate Winter Games (U)</name>
+    <gamecode>BUWE</gamecode>
+    <rev>0</rev>
+    <crc32>95988EE2</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ultra Keibitai - Monster Attack (J)</name>
+    <gamecode>BUTJ</gamecode>
+    <rev>0</rev>
+    <crc32>C03785C7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805E33C" entries="121"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Unfabulous (U)</name>
+    <gamecode>BU4E</gamecode>
+    <rev>0</rev>
+    <crc32>2547F3A1</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Unglaublichen, Die (G)</name>
+    <gamecode>BICD</gamecode>
+    <rev>0</rev>
+    <crc32>BDC06E57</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x087DDD0C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Uno &amp; Skip-Bo (E) (M5)</name>
+    <gamecode>BUQP</gamecode>
+    <rev>0</rev>
+    <crc32>E2018633</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Uno &amp; Skip-Bo (U)</name>
+    <gamecode>BUQE</gamecode>
+    <rev>0</rev>
+    <crc32>0E2AF604</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Uno 52 (E) (M5)</name>
+    <gamecode>BU5P</gamecode>
+    <rev>0</rev>
+    <crc32>315360D0</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Uno 52 (U)</name>
+    <gamecode>BU5E</gamecode>
+    <rev>0</rev>
+    <crc32>C659C6DB</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Uno Free Fall (E) (M5)</name>
+    <gamecode>BUIP</gamecode>
+    <rev>0</rev>
+    <crc32>414EA9F4</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Uno Free Fall (U)</name>
+    <gamecode>BUIE</gamecode>
+    <rev>0</rev>
+    <crc32>19FCC78E</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Urban Yeti! (U)</name>
+    <gamecode>AYIE</gamecode>
+    <rev>0</rev>
+    <crc32>4C53BA49</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083FF0D8 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Urbz, The - Sims in the City (J)</name>
+    <gamecode>BOCJ</gamecode>
+    <rev>0</rev>
+    <crc32>BBCCC2FD</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Date: 2003/09/01 06:51:01 $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Urbz, The - Sims in the City (U) (M6)</name>
+    <gamecode>BOCE</gamecode>
+    <rev>0</rev>
+    <crc32>8B3330BB</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Date: 2003/09/01 06:51:01 $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>UbiSoft Gamepack - Prince of Persia &amp; Tomb Raider - The Prophecy (E) (M5)</name>
+    <gamecode>B2QP</gamecode>
+    <rev>0</rev>
+    <crc32>2A3E1A8D</crc32>
+    <parts>
+      <part id="1" name="Tomb Raider - The Prophecy">
+        <!-- Ubi Soft engine per the compatibility sheet; game at file 0x000000 (header POP&amp;LARA) -->
+        <program id="1" engine="UBISOFT" status="incomplete"/>
+      </part>
+      <part id="2" name="Prince of Persia - The Sands of Time">
+        <!-- Game at file 0x800000 (header PRINCEPERSIA BPYP), relinked for that address; same table size as the single release -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x088AD2A8" entries="260"/>
+      </part>
+      <part id="3" name="Menu">
+        <!-- MULTIGAME menu program at file 0x7B0000 (the same menu code as the THQ multi-game carts); not analysed -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+</roms>

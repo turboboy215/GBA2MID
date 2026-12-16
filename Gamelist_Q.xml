@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GBA2MID ROM database, batch Q (main folder; no Multi-Game Carts or Classic NES Series titles start with Q). Engines from GBA compatibility.xlsx (with Will's corrections); MP2K tables and multi-game parts found with tools/gbascan.py. Format: gba2mid-xml-format-spec.md v1. -->
+<roms version="1">
+  <rom>
+    <name>Quad Desert Fury (U)</name>
+    <gamecode>BQDE</gamecode>
+    <rev>0</rev>
+    <crc32>95BE56E6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NICKEASTRIDGE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Qui Veut Gagner des Millions (F)</name>
+    <gamecode>A55F</gamecode>
+    <rev>0</rev>
+    <crc32>8F33BD3F</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Quiere ser Millonario (S)</name>
+    <gamecode>A55S</gamecode>
+    <rev>0</rev>
+    <crc32>43514D44</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+</roms>

@@ -1,0 +1,1310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GBA2MID ROM database, batch A + numeric titles (main folder, then Multi-Game Carts). Format: gba2mid-xml-format-spec.md v1. -->
+<roms version="1">
+  <rom>
+    <name>007 - Everything or Nothing (J)</name>
+    <gamecode>BJBJ</gamecode>
+    <rev>0</rev>
+    <crc32>CAF2E99F</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: player.c,v 1.4 2003/03/19 23:12:15 seb Exp $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>007 - Everything or Nothing (U) (M3)</name>
+    <gamecode>BJBE</gamecode>
+    <rev>0</rev>
+    <crc32>9D4F1E18</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: player.c,v 1.4 2003/03/19 23:12:15 seb Exp $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>007 - Nightfire (U) (M3)</name>
+    <gamecode>A7OE</gamecode>
+    <rev>0</rev>
+    <crc32>56C83C16</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MOD">
+          <mods>
+            <mod addr="0x0852676C"/>
+            <mod addr="0x0857CD84"/>
+            <mod addr="0x085A1428"/>
+            <mod addr="0x085ABB04"/>
+            <mod addr="0x085BB5CC"/>
+            <mod addr="0x085CBDD8"/>
+            <mod addr="0x085D93F8"/>
+            <mod addr="0x085E7C5C"/>
+            <mod addr="0x085FCCC0"/>
+            <mod addr="0x0860C710"/>
+          </mods>
+        </program>
+        <!-- sound effects are separate samples; locations not found yet -->
+        <program id="2" engine="PCM" status="incomplete"/>
+        <!-- Music only: the sound effects are not in this sound system (not identified), so the game is incomplete -->
+        <program id="3" name="Sound effects" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>4V4 Arashi Get the Goal (J)</name>
+    <gamecode>A4VJ</gamecode>
+    <rev>0</rev>
+    <crc32>CE987F90</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0840A9EC" entries="143"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ab durch die Hecke (G) (Beta)</name>
+    <gamecode>BH5D</gamecode>
+    <rev>0</rev>
+    <crc32>31E57A19</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ace Combat Advance (U)</name>
+    <gamecode>BAEE</gamecode>
+    <rev>0</rev>
+    <crc32>43F5E157</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08030318" entries="82"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ace Lightning (E)</name>
+    <gamecode>ALXP</gamecode>
+    <rev>0</rev>
+    <crc32>E94AAFC9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Acrobat Kid (J)</name>
+    <gamecode>AAOJ</gamecode>
+    <rev>0</rev>
+    <crc32>71720E98</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v2 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Action Man - Robot Atack (E) (M5)</name>
+    <gamecode>BACP</gamecode>
+    <rev>0</rev>
+    <crc32>D07214A2</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05 (Aug 13 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Activision Anthology (U)</name>
+    <gamecode>BAVE</gamecode>
+    <rev>0</rev>
+    <crc32>14A28D68</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance GT2 (J)</name>
+    <gamecode>A2GJ</gamecode>
+    <rev>0</rev>
+    <crc32>EDCB7D46</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08061F04" entries="68"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance GTA (J)</name>
+    <gamecode>AG7J</gamecode>
+    <rev>0</rev>
+    <crc32>FDC82E98</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0801D4D4" entries="53"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance Guardian Heroes (E) (M2)</name>
+    <gamecode>BGCP</gamecode>
+    <rev>0</rev>
+    <crc32>2487B85B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x084A2038" entries="420"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance Guardian Heroes (J)</name>
+    <gamecode>BAGJ</gamecode>
+    <rev>0</rev>
+    <crc32>1527CA8C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08490658" entries="420"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance Guardian Heroes (U)</name>
+    <gamecode>BGCE</gamecode>
+    <rev>0</rev>
+    <crc32>C501917F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x084908B0" entries="420"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance Rally (J)</name>
+    <gamecode>AR7J</gamecode>
+    <rev>0</rev>
+    <crc32>86ED2599</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809E558" entries="83"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance Wars (E) (M4)</name>
+    <gamecode>AWRP</gamecode>
+    <rev>0</rev>
+    <crc32>66FB29E9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081BA35C" entries="225"/>
+      </part>
+      <part id="2" name="Multiboot 1" type="multiboot" fileOfs="0x4D988C">
+        <!-- client header: GAMEBOYWARS -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02025B84" entries="21"/>
+      </part>
+      <part id="3" name="Multiboot 2" type="multiboot" fileOfs="0x5138FC">
+        <!-- client header: GAMEBOYWARS -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02025C10" entries="21"/>
+      </part>
+      <part id="4" name="Multiboot 3" type="multiboot" fileOfs="0x54DA08">
+        <!-- client header: GAMEBOYWARS -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02025A94" entries="21"/>
+      </part>
+      <part id="5" name="Multiboot 4" type="multiboot" fileOfs="0x5879C4">
+        <!-- client header: GAMEBOYWARS -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02025934" entries="21"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance Wars (U) (V1.0)</name>
+    <gamecode>AWRE</gamecode>
+    <rev>0</rev>
+    <crc32>DBEF116C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0814379C" entries="225"/>
+      </part>
+      <part id="2" name="Multiboot" type="multiboot" fileOfs="0x3BCEEC">
+        <!-- client header: GAMEBOYWARS -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02025C54" entries="21"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance Wars (U) (V1.1)</name>
+    <gamecode>AWRE</gamecode>
+    <rev>1</rev>
+    <crc32>26FD0FC9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08143800" entries="225"/>
+      </part>
+      <part id="2" name="Multiboot" type="multiboot" fileOfs="0x3BD0E0">
+        <!-- client header: GAMEBOYWARS -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02025C54" entries="21"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance Wars 2 - Black Hole Rising (E) (M5)</name>
+    <gamecode>AW2P</gamecode>
+    <rev>0</rev>
+    <crc32>5A09AAE6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082C5638" entries="505"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Advance Wars 2 - Black Hole Rising (U)</name>
+    <gamecode>AW2E</gamecode>
+    <rev>0</rev>
+    <crc32>5AD0E571</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0824238C" entries="505"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Adventure of Tokyo Disney Sea (J)</name>
+    <gamecode>ADEJ</gamecode>
+    <rev>0</rev>
+    <crc32>5781ACAF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0802B044" entries="147"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Adventures of Jimmy Neutron, The - Boy Genius - Attack of the Twonkies (U)</name>
+    <gamecode>BJYE</gamecode>
+    <rev>0</rev>
+    <crc32>D59D753B</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05 (Aug 13 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Adventures of Jimmy Neutron, The - Boy Genius - Jet Fusion (U)</name>
+    <gamecode>BJNE</gamecode>
+    <rev>0</rev>
+    <crc32>67756000</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Adventures of Jimmy Neutron, The - Boy Genius vs. Jimmy Negatron (U)</name>
+    <gamecode>AJXE</gamecode>
+    <rev>0</rev>
+    <crc32>D2CED674</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805FB0C" entries="136"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aero the Acro-Bat - Rascal Rival Revenge (Beta)</name>
+    <gamecode>XXXX</gamecode>
+    <rev>0</rev>
+    <crc32>6F3EA564</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v2 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aero the Acro-Bat - Rascal Rival Revenge (E)</name>
+    <gamecode>AAOP</gamecode>
+    <rev>0</rev>
+    <crc32>A7E98EBE</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v2 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aero the Acro-Bat - Rascal Rival Revenge (U)</name>
+    <gamecode>AAOE</gamecode>
+    <rev>0</rev>
+    <crc32>B47AC020</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v2 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Agassi Tennis Generation (E) (M5)</name>
+    <gamecode>ACEP</gamecode>
+    <rev>0</rev>
+    <crc32>90D759E2</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Agassi Tennis Generation (U)</name>
+    <gamecode>ACEE</gamecode>
+    <rev>0</rev>
+    <crc32>8BA179B8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Agent Hugo - Roborumble (E) (M11)</name>
+    <gamecode>BHQP</gamecode>
+    <rev>0</rev>
+    <crc32>83BC2D2C</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: player.c,v 1.4 2003/03/19 23:12:15 seb Exp $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aggressive Inline (E) (M3)</name>
+    <gamecode>AILP</gamecode>
+    <rev>0</rev>
+    <crc32>A2F6BCDE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aggressive Inline (U)</name>
+    <gamecode>AILE</gamecode>
+    <rev>0</rev>
+    <crc32>3A44FCD5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Airforce Delta II (J) (M4)</name>
+    <gamecode>AAKJ</gamecode>
+    <rev>0</rev>
+    <crc32>58A972DF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08090BA8" entries="134"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Airforce Delta Storm (U) (M4)</name>
+    <gamecode>AAKE</gamecode>
+    <rev>0</rev>
+    <crc32>EBF757B8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08090BAC" entries="134"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aka-chan Doubutsuen Sono (J)</name>
+    <gamecode>BAZJ</gamecode>
+    <rev>0</rev>
+    <crc32>B50CD166</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082E0A90" entries="62"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Akagi (J)</name>
+    <gamecode>BZWJ</gamecode>
+    <rev>0</rev>
+    <crc32>14EB6587</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080B25D4" entries="335"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Akumajou Dracula - Circle of the Moon (J)</name>
+    <gamecode>AAMJ</gamecode>
+    <rev>0</rev>
+    <crc32>F3E41D73</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08108A3C" entries="455"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aladdin (E) (M4)</name>
+    <gamecode>BADP</gamecode>
+    <rev>0</rev>
+    <crc32>594FBB7C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805CE34" entries="182"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aladdin (J)</name>
+    <gamecode>AJ6J</gamecode>
+    <rev>0</rev>
+    <crc32>587F1AEF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805CD28" entries="182"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aladdin (U) (M4)</name>
+    <gamecode>BADE</gamecode>
+    <rev>0</rev>
+    <crc32>40B383F6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805CE34" entries="182"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aleck Bordon Adventure - Tower &amp; Shaft Advance (J)</name>
+    <gamecode>BABJ</gamecode>
+    <rev>0</rev>
+    <crc32>E068728F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080605C8" entries="124"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Alex Ferguson's Player Manager 2002 (E) (M6)</name>
+    <gamecode>ATFP</gamecode>
+    <rev>0</rev>
+    <crc32>92F99295</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Alex Rider - Stormbreaker (E) (M4)</name>
+    <gamecode>BAWX</gamecode>
+    <rev>0</rev>
+    <crc32>25E8E2CD</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Alex Rider - Stormbreaker (U)</name>
+    <gamecode>BAWE</gamecode>
+    <rev>0</rev>
+    <crc32>CCA55DFD</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Alien Homonid (E) (M5)</name>
+    <gamecode>BAHP</gamecode>
+    <rev>0</rev>
+    <crc32>DFF47236</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Alienators - Evolution Continues (U)</name>
+    <gamecode>AEVE</gamecode>
+    <rev>0</rev>
+    <crc32>0D694CA4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>All-Star Baseball 2003 (U)</name>
+    <gamecode>AA3E</gamecode>
+    <rev>0</rev>
+    <crc32>E30691FE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SOFTCREATIONS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>All-Star Baseball 2004 (Beta-1)</name>
+    <gamecode>AA3E</gamecode>
+    <rev>0</rev>
+    <crc32>6AA9B41E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SOFTCREATIONS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>All-Star Baseball 2004 (Beta-2)</name>
+    <gamecode>ASNB</gamecode>
+    <rev>0</rev>
+    <crc32>D6106C26</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SOFTCREATIONS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>All-Star Baseball 2004 (U)</name>
+    <gamecode>AA7E</gamecode>
+    <rev>0</rev>
+    <crc32>60E2DB03</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="SOFTCREATIONS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>All-Star Sports Skateboarding (J)</name>
+    <gamecode>A4DJ</gamecode>
+    <rev>0</rev>
+    <crc32>5DF4A476</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka song table at 0x08BFADA4 (23 songs); runs on the m4a mixer -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Altered Beast - Guardian of the Realms (E) (M5)</name>
+    <gamecode>AARP</gamecode>
+    <rev>0</rev>
+    <crc32>654F7916</crc32>
+    <!-- Only 19 m4a songs: sound effects probably use a separate system (related to Tetris Worlds; not identified). -->
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081C9694" entries="22"/>
+        <!-- Music only: the sound effects are not in this sound system (not identified), so the game is incomplete -->
+        <program id="2" name="Sound effects" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Altered Beast - Guardian of the Realms (U)</name>
+    <gamecode>AARE</gamecode>
+    <rev>0</rev>
+    <crc32>C4955F69</crc32>
+    <!-- Only 19 m4a songs: sound effects probably use a separate system (related to Tetris Worlds; not identified). -->
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081C9290" entries="22"/>
+        <!-- Music only: the sound effects are not in this sound system (not identified), so the game is incomplete -->
+        <program id="2" name="Sound effects" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Amazing Virtual Sea-Monkeys, The (U)</name>
+    <gamecode>A7ME</gamecode>
+    <rev>0</rev>
+    <crc32>3484F139</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08112E40" entries="43"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>American Bass Challenge (U)</name>
+    <gamecode>AABE</gamecode>
+    <rev>0</rev>
+    <crc32>D76AD62D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0822E888" entries="53"/>
+      </part>
+      <part id="2" name="Multiboot" type="multiboot" fileOfs="0x2A1254">
+        <!-- client header: AMERICA_BASS -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02025EDC" entries="52"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>American Dragon - Jake Long - Rise of the Huntsclan! (U) (M5)</name>
+    <gamecode>BAPE</gamecode>
+    <rev>0</rev>
+    <crc32>698377D2</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>American Idol (U)</name>
+    <gamecode>BIDE</gamecode>
+    <rev>0</rev>
+    <crc32>F053FFBF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>American Tail, An - Fievel's Gold Rush (E) (M5)</name>
+    <gamecode>AFGP</gamecode>
+    <rev>0</rev>
+    <crc32>C8EA6D9E</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 2.02B (Oct 18 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>American Tail, An - Fievel's Gold Rush (U) (M2)</name>
+    <gamecode>AFGE</gamecode>
+    <rev>0</rev>
+    <crc32>2A882EA6</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 2.02B (Oct 18 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Angel Collection - Mezase! Gakuen no Fashion Leader (J)</name>
+    <gamecode>AFNJ</gamecode>
+    <rev>0</rev>
+    <crc32>DA6555D8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0807B090" entries="48"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Angel Collection 2 - Pichimo ni Narou (J)</name>
+    <gamecode>BECJ</gamecode>
+    <rev>0</rev>
+    <crc32>7B46D462</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08106BB8" entries="87"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Angelique (J)</name>
+    <gamecode>AAGJ</gamecode>
+    <rev>0</rev>
+    <crc32>C9D41F35</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NATSUME" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Animal Mania (J)</name>
+    <gamecode>AANJ</gamecode>
+    <rev>0</rev>
+    <crc32>89E6CD89</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08189B80" entries="183"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Animal Snap - Rescue Them 2 by 2 (E)</name>
+    <gamecode>AAQP</gamecode>
+    <rev>0</rev>
+    <crc32>25015475</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MOD">
+          <mods>
+            <mod addr="0x0813A194"/>
+            <mod addr="0x081536E2"/>
+            <mod addr="0x08170924"/>
+            <mod addr="0x0817DB1B"/>
+          </mods>
+        </program>
+        <!-- sound effects are separate samples; locations not found yet -->
+        <program id="2" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Animal Snap - Rescue Them 2 by 2 (U)</name>
+    <gamecode>AAQE</gamecode>
+    <rev>0</rev>
+    <crc32>7304DCA4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MOD">
+          <mods>
+            <mod addr="0x0813A374"/>
+            <mod addr="0x081538C2"/>
+            <mod addr="0x08170B04"/>
+            <mod addr="0x0817DCFB"/>
+          </mods>
+        </program>
+        <!-- sound effects are separate samples; locations not found yet -->
+        <program id="2" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Animaniacs - Lights, Camera, Action! (E) (M5)</name>
+    <gamecode>ANIP</gamecode>
+    <rev>0</rev>
+    <crc32>840D11C1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Animaru Yokochou Doki Doki - Kyushutsu Daisakusen no Maki (J)</name>
+    <gamecode>BAYJ</gamecode>
+    <rev>0</rev>
+    <crc32>D53C9438</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="KCEJ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Animaru Yokochou Doki Doki - Shinkyuu Shiken (J)</name>
+    <gamecode>BAXJ</gamecode>
+    <rev>0</rev>
+    <crc32>41B39214</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083845D0" entries="1330"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ant Bully, The (E) (M5)</name>
+    <gamecode>BUYP</gamecode>
+    <rev>0</rev>
+    <crc32>52DC386B</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ant Bully, The (U) (M2)</name>
+    <gamecode>BUYE</gamecode>
+    <rev>0</rev>
+    <crc32>8D51A101</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Antz - Extreme Racing (E) (M6)</name>
+    <gamecode>ANZP</gamecode>
+    <rev>0</rev>
+    <crc32>367927ED</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Antz - Extreme Racing (U)</name>
+    <gamecode>ANUE</gamecode>
+    <rev>0</rev>
+    <crc32>F4EFC5ED</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Aozoora to Nakamatachi - Yume no Bouken (J)</name>
+    <gamecode>AAZJ</gamecode>
+    <rev>0</rev>
+    <crc32>AD9AF125</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080513BC" entries="58"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Archer Maclean's 3D Pool (U)</name>
+    <gamecode>BPLE</gamecode>
+    <rev>0</rev>
+    <crc32>1EFBFA8A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MOD">
+          <mods>
+            <mod addr="0x080A2AB8"/>
+            <mod addr="0x080C657C"/>
+          </mods>
+        </program>
+        <!-- sound effects are separate samples; locations not found yet -->
+        <program id="2" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Archer Maclean's Super Dropzone (E)</name>
+    <gamecode>AZNP</gamecode>
+    <rev>0</rev>
+    <crc32>BAB43D5C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MOD">
+          <mods>
+            <mod addr="0x08238054"/>
+            <mod addr="0x08269AC3"/>
+          </mods>
+        </program>
+        <!-- sound effects are separate samples; locations not found yet -->
+        <program id="2" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Archer Maclean's Super Dropzone (U)</name>
+    <gamecode>AZNE</gamecode>
+    <rev>0</rev>
+    <crc32>2B4843FE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MOD">
+          <mods>
+            <mod addr="0x082380DC"/>
+            <mod addr="0x08269B4B"/>
+          </mods>
+        </program>
+        <!-- sound effects are separate samples; locations not found yet -->
+        <program id="2" engine="PCM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Arctic Tale (U)</name>
+    <gamecode>BB5E</gamecode>
+    <rev>0</rev>
+    <crc32>81397AC0</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Army Men - Operation Green (U) (M5)</name>
+    <gamecode>AMEE</gamecode>
+    <rev>0</rev>
+    <crc32>6D174E28</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081E07A4" entries="78"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Army Men - Turf Wars (U)</name>
+    <gamecode>AY3E</gamecode>
+    <rev>0</rev>
+    <crc32>65AC74CC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Army Men Advance (U) (M5)</name>
+    <gamecode>ASAE</gamecode>
+    <rev>0</rev>
+    <crc32>9A4A509F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083183E0" entries="214"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Around the World in 80 Days (E) (M6)</name>
+    <gamecode>B8DP</gamecode>
+    <rev>0</rev>
+    <crc32>2DD8CBD7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082E7084" entries="99"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Around the World in 80 Days (U)</name>
+    <gamecode>B8DE</gamecode>
+    <rev>0</rev>
+    <crc32>C2C22AF2</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082D4BD0" entries="99"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Arthur and the Invisibles (U) (M3)</name>
+    <gamecode>B2NE</gamecode>
+    <rev>0</rev>
+    <crc32>87C25055</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Arthur and the Minimoys (E) (M6)</name>
+    <gamecode>B2NP</gamecode>
+    <rev>0</rev>
+    <crc32>A4DAE90B</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Ashita no Joe - Makka ni Moeagare! (J)</name>
+    <gamecode>BAMJ</gamecode>
+    <rev>0</rev>
+    <crc32>69CDE456</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08BA7DA0" entries="331"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Asterix &amp; Obelix - Bash! Them All! (E) (M6)</name>
+    <gamecode>AOBP</gamecode>
+    <rev>0</rev>
+    <crc32>92360109</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="AJGONZALEZ" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Asterix &amp; Obelix - XXL (E) (M6)</name>
+    <gamecode>BLXP</gamecode>
+    <rev>0</rev>
+    <crc32>A9B1ECE5</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Astro Boy - Omega Factor (E) (M6)</name>
+    <gamecode>BTAP</gamecode>
+    <rev>0</rev>
+    <crc32>1E2E8937</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0861F3B8" entries="368"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Astro Boy - Omega Factor (U) (M6)</name>
+    <gamecode>BTAE</gamecode>
+    <rev>0</rev>
+    <crc32>E8619031</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0861F3B8" entries="368"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Astro Boy - Tetsuwan Atom (J)</name>
+    <gamecode>BTAJ</gamecode>
+    <rev>0</rev>
+    <crc32>E2D94B0D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0863BDC0" entries="368"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Atari Anniversary Advance (E)</name>
+    <gamecode>AAVP</gamecode>
+    <rev>0</rev>
+    <crc32>B9B89FDF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Atari Anniversary Advance (U)</name>
+    <gamecode>AAVE</gamecode>
+    <rev>0</rev>
+    <crc32>4505A638</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Atlantis - The Lost Empire (E) (M6)</name>
+    <gamecode>ATLX</gamecode>
+    <rev>0</rev>
+    <crc32>B3948DBC</crc32>
+    <!-- m4a holds only the music: sound effects are missing, probably the same separate SFX system as Altered Beast and Tetris Worlds (not identified). -->
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083D0850" entries="27"/>
+        <!-- Music only: the sound effects are not in this sound system (not identified), so the game is incomplete -->
+        <program id="2" name="Sound effects" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Atlantis - The Lost Empire (U)</name>
+    <gamecode>ATLE</gamecode>
+    <rev>0</rev>
+    <crc32>8BD224C5</crc32>
+    <!-- m4a holds only the music: sound effects are missing, probably the same separate SFX system as Altered Beast and Tetris Worlds (not identified). -->
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083B4F80" entries="27"/>
+        <!-- Music only: the sound effects are not in this sound system (not identified), so the game is incomplete -->
+        <program id="2" name="Sound effects" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Atomic Betty (U)</name>
+    <gamecode>BETE</gamecode>
+    <rev>0</rev>
+    <crc32>8919D82C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x087086FC" entries="71"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ATV - Quad Power Racing (E) (M5) (V1.1)</name>
+    <gamecode>AQRP</gamecode>
+    <rev>1</rev>
+    <crc32>4B4E8BC7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0833581C" entries="217"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ATV - Quad Power Racing (U)</name>
+    <gamecode>AQRE</gamecode>
+    <rev>0</rev>
+    <crc32>9C1A7DCB</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081D32B8" entries="217"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ATV - Thunder Ridge Riders (E) (M5)</name>
+    <gamecode>B3BP</gamecode>
+    <rev>0</rev>
+    <crc32>B1D2896F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NICKEASTRIDGE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>ATV - Thunder Ridge Riders (U)</name>
+    <gamecode>B3BE</gamecode>
+    <rev>0</rev>
+    <crc32>773E73C7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="NICKEASTRIDGE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Avatar - The Last Airbender - The Burning Earth (U)</name>
+    <gamecode>BBWE</gamecode>
+    <rev>0</rev>
+    <crc32>52D8D101</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Avatar - The Last Airbender (U)</name>
+    <gamecode>BQZE</gamecode>
+    <rev>0</rev>
+    <crc32>946787C0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Avatar - The Legend of Aang - The Burning Earth (E) (M2)</name>
+    <gamecode>BBWP</gamecode>
+    <rev>0</rev>
+    <crc32>EC5D6AFD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Avatar - The Legend of Aang (E) (M4)</name>
+    <gamecode>BQZP</gamecode>
+    <rev>0</rev>
+    <crc32>52FE8A62</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Azumanga Daioh Advance (J)</name>
+    <gamecode>AZAJ</gamecode>
+    <rev>0</rev>
+    <crc32>216704F6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08032054" entries="321"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Alla Ricerca di Nemo &amp; Gli Incredibili (E) (M2) (Ita-Spa)</name>
+    <gamecode>BINY</gamecode>
+    <rev>0</rev>
+    <crc32>9EA46982</crc32>
+    <parts>
+      <part id="1" name="Gli Incredibili">
+        <!-- Game at file 0x000000; MusyX register-pointer table at 0x087DE2E4. Menu program MULTIGAME at 0x7E8000 not analysed. -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+      <part id="2" name="Alla Ricerca di Nemo">
+        <!-- Game at file 0x800000 (header AZIE); GAX Sound Engine 3.02b (Feb 18 2003) string at 0x08FE68C8 -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Asterix &amp; Obelix - Bash! Them All! &amp; Asterix &amp; Obelix XXL (E) (M6)</name>
+    <gamecode>B2AP</gamecode>
+    <rev>0</rev>
+    <crc32>183A2207</crc32>
+    <parts>
+      <part id="1" name="Asterix &amp; Obelix - Bash! Them All!">
+        <!-- Game at file 0x000000: byte-identical to the standalone ROM except one 4 KiB block -->
+        <program id="1" engine="AJGONZALEZ" status="incomplete"/>
+      </part>
+      <part id="2" name="Asterix &amp; Obelix XXL">
+        <!-- Game at file 0x800000 (header BLXP); GBAMODPlay v3 data at file 0xEC2E60 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+</roms>

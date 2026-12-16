@@ -1,0 +1,2463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GBA2MID ROM database, batch D (main folder, then Multi-Game Carts; no Classic NES Series titles start with D). Engines from GBA compatibility.xlsx (with Will's corrections); MP2K tables and multiboot parts found with tools/gbascan.py. Format: gba2mid-xml-format-spec.md v1. -->
+<roms version="1">
+  <rom>
+    <name>Dai-Mahjong (J)</name>
+    <gamecode>AHMJ</gamecode>
+    <rev>0</rev>
+    <crc32>C6CCCA05</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0802D350" entries="140"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Daisenryaku (J)</name>
+    <gamecode>ADSJ</gamecode>
+    <rev>0</rev>
+    <crc32>3D644946</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x084631EC" entries="58"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Daisuki Teddy (J)</name>
+    <gamecode>ATDJ</gamecode>
+    <rev>0</rev>
+    <crc32>CBB8CDB8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08027538" entries="96"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dan Doh!! Tobase Shouri no Smile Shot (J)</name>
+    <gamecode>BDNJ</gamecode>
+    <rev>0</rev>
+    <crc32>0F4B50AE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805AAE4" entries="236"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dan Doh!! Xi (J)</name>
+    <gamecode>AXHJ</gamecode>
+    <rev>0</rev>
+    <crc32>E1D5CFF1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08051DB8" entries="161"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dancing Sword - Senkou (J)</name>
+    <gamecode>A9SJ</gamecode>
+    <rev>0</rev>
+    <crc32>E2316D47</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08645278" entries="127"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Danny Phantom - Dschungelstadt (G)</name>
+    <gamecode>BQYD</gamecode>
+    <rev>0</rev>
+    <crc32>2D59C1D5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080899E0" entries="140"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Danny Phantom - The Ultimate Enemy (E) (M3) (Fre-Dut)</name>
+    <gamecode>BUEP</gamecode>
+    <rev>0</rev>
+    <crc32>E1DE905F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0804A920" entries="128"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Danny Phantom - The Ultimate Enemy (E) (M3) (Ger-Spa)</name>
+    <gamecode>BUEX</gamecode>
+    <rev>0</rev>
+    <crc32>506780D1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0804A934" entries="128"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Danny Phantom - The Ultimate Enemy (U)</name>
+    <gamecode>BUEE</gamecode>
+    <rev>0</rev>
+    <crc32>1384ECEA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0804AA40" entries="128"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Danny Phantom - Urban Jungle (U)</name>
+    <gamecode>BQYE</gamecode>
+    <rev>0</rev>
+    <crc32>C22E7A2F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080898C4" entries="140"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Daredevil (E) (M4)</name>
+    <gamecode>AVLX</gamecode>
+    <rev>0</rev>
+    <crc32>41A9B849</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083FB800 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Daredevil (G)</name>
+    <gamecode>AVLD</gamecode>
+    <rev>0</rev>
+    <crc32>4BB9420E</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083FF970 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Daredevil (U)</name>
+    <gamecode>AVLE</gamecode>
+    <rev>0</rev>
+    <crc32>D438347E</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083FE0BC -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Darius R (J)</name>
+    <gamecode>A2DJ</gamecode>
+    <rev>0</rev>
+    <crc32>51BEEED7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0807370C" entries="116"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dark Arena (U)</name>
+    <gamecode>ADAE</gamecode>
+    <rev>0</rev>
+    <crc32>DE5DCDEE</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v2.01b (Jun 22 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dave Mirra Freestyle BMX 2 (E) (M5) (V1.0)</name>
+    <gamecode>AX2P</gamecode>
+    <rev>0</rev>
+    <crc32>69E89581</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x086EF140 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dave Mirra Freestyle BMX 2 (E) (M5) (V1.1)</name>
+    <gamecode>AX2P</gamecode>
+    <rev>1</rev>
+    <crc32>8E39FEE9</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x086EB9D4 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dave Mirra Freestyle BMX 2 (U)</name>
+    <gamecode>AX2E</gamecode>
+    <rev>0</rev>
+    <crc32>64B1E921</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x086EAB94 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dave Mirra Freestyle BMX 3 (U)</name>
+    <gamecode>AB3E</gamecode>
+    <rev>0</rev>
+    <crc32>8D8F26A5</crc32>
+    <parts>
+      <part id="1">
+        <!-- "Not enough RAM for sound mixer" string at 0x087DD270 -->
+        <program id="1" engine="RADRIVER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>David Beckham Soccer (E) (M5)</name>
+    <gamecode>ABQP</gamecode>
+    <rev>0</rev>
+    <crc32>E9A34F49</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>David Beckham Soccer (U)</name>
+    <gamecode>ABQE</gamecode>
+    <rev>0</rev>
+    <crc32>7E4DB1CC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="GBASS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Davis Cup (E) (M5)</name>
+    <gamecode>AD6P</gamecode>
+    <rev>0</rev>
+    <crc32>4C7375F4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MAPLAY1" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Davis Cup (U) (M5)</name>
+    <gamecode>AD6E</gamecode>
+    <rev>0</rev>
+    <crc32>82B4D89C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MAPLAY1" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dead to Rights (E) (M5)</name>
+    <gamecode>BDEP</gamecode>
+    <rev>0</rev>
+    <crc32>2994DE1D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="TORUS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dead to Rights (U)</name>
+    <gamecode>BDEE</gamecode>
+    <rev>0</rev>
+    <crc32>52C1826C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="TORUS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Deadly Skies (E) (M4)</name>
+    <gamecode>AAKP</gamecode>
+    <rev>0</rev>
+    <crc32>FE7C8402</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08090BC8" entries="134"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Deal or No Deal (U)</name>
+    <gamecode>BZNE</gamecode>
+    <rev>0</rev>
+    <crc32>B6C00EDB</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0813C7FC" entries="91"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Defender (E) (M5)</name>
+    <gamecode>A2FP</gamecode>
+    <rev>0</rev>
+    <crc32>3B86FDC4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0839EEEC" entries="901"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Defender (U)</name>
+    <gamecode>A2FE</gamecode>
+    <rev>0</rev>
+    <crc32>2E271C13</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0837A380" entries="901"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Defender of the Crown (E)</name>
+    <gamecode>ADHP</gamecode>
+    <rev>0</rev>
+    <crc32>6968959A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0838B3C4" entries="69"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Defender of the Crown (U)</name>
+    <gamecode>ADHE</gamecode>
+    <rev>0</rev>
+    <crc32>DE6698FE</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08387C80" entries="69"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>DemiKids - Dark Version (U)</name>
+    <gamecode>AC5E</gamecode>
+    <rev>0</rev>
+    <crc32>1BAB58BD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081519BC" entries="184"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>DemiKids - Light Version (U)</name>
+    <gamecode>AL4E</gamecode>
+    <rev>0</rev>
+    <crc32>DC4357C4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08153774" entries="184"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Demon Driver - Time to Burn Rubber! (E)</name>
+    <gamecode>A9AP</gamecode>
+    <rev>0</rev>
+    <crc32>1CC36766</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08053C58" entries="29"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Demon Driver - Time to Burn Rubber! (U)</name>
+    <gamecode>A9AE</gamecode>
+    <rev>0</rev>
+    <crc32>9374AF5E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08053BC0" entries="29"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Denki Blocks! (E) (M5)</name>
+    <gamecode>ADBP</gamecode>
+    <rev>0</rev>
+    <crc32>6144EC15</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083D6C8C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Denki Blocks! (J)</name>
+    <gamecode>ADBJ</gamecode>
+    <rev>0</rev>
+    <crc32>0053FD6A</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083ED980 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Denki Blocks! (U) (M2)</name>
+    <gamecode>ADBE</gamecode>
+    <rev>0</rev>
+    <crc32>E064107F</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083E1694 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Densetsu no Stafy (J)</name>
+    <gamecode>ASTJ</gamecode>
+    <rev>0</rev>
+    <crc32>FAE94C8B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0807704C" entries="118"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Densetsu no Stafy 2 (J)</name>
+    <gamecode>AVFJ</gamecode>
+    <rev>0</rev>
+    <crc32>EA73EB54</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0899DF2C" entries="133"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Densetsu no Stafy 3 (J) (V1.0)</name>
+    <gamecode>B3DJ</gamecode>
+    <rev>0</rev>
+    <crc32>FCAF1AA8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08BC52A4" entries="160"/>
+      </part>
+      <part id="2" name="Multiboot 1" type="multiboot" fileOfs="0x31A448">
+        <!-- client header: STAFY 3 -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201AEBC" entries="160"/>
+      </part>
+      <part id="3" name="Multiboot 2" type="multiboot" fileOfs="0x341E94">
+        <!-- client header: STAFY 3 -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201CC70" entries="160"/>
+      </part>
+      <part id="4" name="Multiboot 3" type="multiboot" fileOfs="0x36EAD0">
+        <!-- client header: STAFY 3 -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201A448" entries="160"/>
+      </part>
+      <part id="5" name="Multiboot 4" type="multiboot" fileOfs="0x39592C">
+        <!-- client header: STAFY 3 -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201CFD0" entries="160"/>
+      </part>
+      <part id="6" name="Multiboot 5" type="multiboot" fileOfs="0x3BED74">
+        <!-- client header: STAFY 3 -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201C478" entries="160"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Densetsu no Stafy 3 (J) (V1.1)</name>
+    <gamecode>B3DJ</gamecode>
+    <rev>1</rev>
+    <crc32>2D6E4C3B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08BC53C0" entries="160"/>
+      </part>
+      <part id="2" name="Multiboot 1" type="multiboot" fileOfs="0x31A504">
+        <!-- client header: STAFY 3 -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201AEBC" entries="160"/>
+      </part>
+      <part id="3" name="Multiboot 2" type="multiboot" fileOfs="0x341F50">
+        <!-- client header: STAFY 3 -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201CC70" entries="160"/>
+      </part>
+      <part id="4" name="Multiboot 3" type="multiboot" fileOfs="0x36EB8C">
+        <!-- client header: STAFY 3 -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201A448" entries="160"/>
+      </part>
+      <part id="5" name="Multiboot 4" type="multiboot" fileOfs="0x3959E8">
+        <!-- client header: STAFY 3 -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201CFD0" entries="160"/>
+      </part>
+      <part id="6" name="Multiboot 5" type="multiboot" fileOfs="0x3BEE30">
+        <!-- client header: STAFY 3 -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0201C478" entries="160"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Derby Stallion Advance (J)</name>
+    <gamecode>A8PJ</gamecode>
+    <rev>0</rev>
+    <crc32>9746EF12</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08352CC0" entries="57"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Desert Strike Advance (U)</name>
+    <gamecode>ADIE</gamecode>
+    <rev>0</rev>
+    <crc32>CC1C1405</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08009834" entries="160"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Deutschland sucht den Superstar (G)</name>
+    <gamecode>BIDD</gamecode>
+    <rev>0</rev>
+    <crc32>51F50F7D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dexter's Laboratory - Chess Challenge (E) (M4)</name>
+    <gamecode>ADXP</gamecode>
+    <rev>0</rev>
+    <crc32>F5436F5D</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dexter's Laboratory - Chess Challenge (U)</name>
+    <gamecode>ADXE</gamecode>
+    <rev>0</rev>
+    <crc32>AE61322E</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dexter's Laboratory - Deesaster Strikes! (E) (M5)</name>
+    <gamecode>ADLP</gamecode>
+    <rev>0</rev>
+    <crc32>3E8012BF</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v2.01b (Jun 22 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dexter's Laboratory - Deesaster Strikes! (U) (M5) (V1.0)</name>
+    <gamecode>ADLE</gamecode>
+    <rev>0</rev>
+    <crc32>E948D412</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v2.01b (Jun 22 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dexter's Laboratory - Deesaster Strikes! (U) (M5) (V1.1)</name>
+    <gamecode>ADLE</gamecode>
+    <rev>1</rev>
+    <crc32>6BF168E6</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v2.01b (Jun 22 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Diadroids World (J)</name>
+    <gamecode>ADDJ</gamecode>
+    <rev>0</rev>
+    <crc32>A2D6CEA6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0832B434" entries="64"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Diddy Kong Pilot (Beta)</name>
+    <gamecode>RARE</gamecode>
+    <rev>0</rev>
+    <crc32>057DC388</crc32>
+    <parts>
+      <part id="1">
+        <!-- RARE driver ("AUDIO ERROR, midi_command table exceeded" at 0x0802FBBF) -->
+        <program id="1" engine="RARE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>DiGi Charat - DigiCommunication (J)</name>
+    <gamecode>A3OJ</gamecode>
+    <rev>0</rev>
+    <crc32>A1288427</crc32>
+    <parts>
+      <part id="1">
+        <!-- SCM3LT per the compatibility sheet (by M2; spelled SC3LM in the engine list) -->
+        <program id="1" engine="SCM3LT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>DiGi Communication 2 in 1 Datou! Black Gemagema Dan (J)</name>
+    <gamecode>BDKJ</gamecode>
+    <rev>0</rev>
+    <crc32>1372E829</crc32>
+    <parts>
+      <part id="1">
+        <!-- SCM3LT per the compatibility sheet (by M2; spelled SC3LM in the engine list) -->
+        <program id="1" engine="SCM3LT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Digimon - Battle Spirit (E) (M5)</name>
+    <gamecode>A8SP</gamecode>
+    <rev>0</rev>
+    <crc32>EA5FC3DA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083ADB6C" entries="91"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Digimon - Battle Spirit (U)</name>
+    <gamecode>A8SE</gamecode>
+    <rev>0</rev>
+    <crc32>CEEF2008</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0837FC20" entries="91"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Digimon - Battle Spirit 2 (E) (M5)</name>
+    <gamecode>BDSP</gamecode>
+    <rev>0</rev>
+    <crc32>00C906A3</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0836C64C" entries="102"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Digimon - Battle Spirit 2 (U) (M5)</name>
+    <gamecode>BDSE</gamecode>
+    <rev>0</rev>
+    <crc32>C4C246EF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0836C64C" entries="102"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Digimon Racing (E) (M5)</name>
+    <gamecode>BDGP</gamecode>
+    <rev>0</rev>
+    <crc32>4F1B0157</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Date: 2003/09/01 06:51:01 $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Digimon Racing (J)</name>
+    <gamecode>BDJJ</gamecode>
+    <rev>0</rev>
+    <crc32>C50468A8</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Date: 2003/09/01 06:51:01 $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Digimon Racing (U) (M5)</name>
+    <gamecode>BDGE</gamecode>
+    <rev>0</rev>
+    <crc32>DADD4C10</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Date: 2003/09/01 06:51:01 $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dinotopia - The Timestone Pirates (U) (M6)</name>
+    <gamecode>AD3E</gamecode>
+    <rev>0</rev>
+    <crc32>755A8DBA</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x08764E00 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Princesas (S)</name>
+    <gamecode>AQDS</gamecode>
+    <rev>0</rev>
+    <crc32>425785C8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08136904" entries="341"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Princess (U)</name>
+    <gamecode>AQPE</gamecode>
+    <rev>0</rev>
+    <crc32>4A2B9E0B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08136F6C" entries="341"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Princess - Royal Adventure (E) (M3)</name>
+    <gamecode>BQNP</gamecode>
+    <rev>0</rev>
+    <crc32>92C695CC</crc32>
+    <parts>
+      <part id="1">
+        <!-- AAS (Apex Audio System) per the compatibility sheet; needs more verification -->
+        <program id="1" engine="AAS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Princess - Royal Adventure (U)</name>
+    <gamecode>BQNE</gamecode>
+    <rev>0</rev>
+    <crc32>C6AD2251</crc32>
+    <parts>
+      <part id="1">
+        <!-- AAS (Apex Audio System) per the compatibility sheet; needs more verification -->
+        <program id="1" engine="AAS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Princesse (F)</name>
+    <gamecode>AQPF</gamecode>
+    <rev>0</rev>
+    <crc32>3944BD7E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0813668C" entries="341"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Principesse (I)</name>
+    <gamecode>AQPI</gamecode>
+    <rev>0</rev>
+    <crc32>481E668E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081363EC" entries="341"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Prinzessinnen (G)</name>
+    <gamecode>AQPD</gamecode>
+    <rev>0</rev>
+    <crc32>E21B4285</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x081365DC" entries="341"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - American Football (U)</name>
+    <gamecode>A3DE</gamecode>
+    <rev>0</rev>
+    <crc32>01413DB1</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Basketball (E) (M5)</name>
+    <gamecode>A2AP</gamecode>
+    <rev>0</rev>
+    <crc32>D6D89F81</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Basketball (J)</name>
+    <gamecode>A2AJ</gamecode>
+    <rev>0</rev>
+    <crc32>3911B4B6</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x088AA4D0 (29 entries, scanned), probably not the music -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Basketball (U)</name>
+    <gamecode>A2AE</gamecode>
+    <rev>0</rev>
+    <crc32>80EC6CF0</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0880D564 (4 entries, scanned), probably not the music -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Football (E) (M5)</name>
+    <gamecode>A6DP</gamecode>
+    <rev>0</rev>
+    <crc32>33F73199</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Football (J)</name>
+    <gamecode>A3DJ</gamecode>
+    <rev>0</rev>
+    <crc32>B92E9057</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Motocross (E) (M5)</name>
+    <gamecode>AOMP</gamecode>
+    <rev>0</rev>
+    <crc32>72DCB4F4</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0811BF44 (20 entries, scanned), probably not the music -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Motocross (J)</name>
+    <gamecode>AOMJ</gamecode>
+    <rev>0</rev>
+    <crc32>1A62D76F</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0810D670 (20 entries, scanned), probably not the music -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Motocross (U)</name>
+    <gamecode>AOME</gamecode>
+    <rev>0</rev>
+    <crc32>A771AD79</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0810DA84 (20 entries, scanned), probably not the music -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Skateboarding (E) (M5)</name>
+    <gamecode>A4DP</gamecode>
+    <rev>0</rev>
+    <crc32>10C05C7B</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Skateboarding (U)</name>
+    <gamecode>A4DE</gamecode>
+    <rev>0</rev>
+    <crc32>37FFD837</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Snowboarding (E) (M5)</name>
+    <gamecode>A5DP</gamecode>
+    <rev>0</rev>
+    <crc32>77B7FCCE</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Snowboarding (J)</name>
+    <gamecode>A5DJ</gamecode>
+    <rev>0</rev>
+    <crc32>BDC23A47</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x08C259E0 (4 entries, scanned), probably not the music -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Snowboarding (U)</name>
+    <gamecode>A5DE</gamecode>
+    <rev>0</rev>
+    <crc32>4733693C</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x08C2D858 (4 entries, scanned), probably not the music -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Soccer (J)</name>
+    <gamecode>A6DJ</gamecode>
+    <rev>0</rev>
+    <crc32>680957E7</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Sports - Soccer (U)</name>
+    <gamecode>A6DE</gamecode>
+    <rev>0</rev>
+    <crc32>2F1316D2</crc32>
+    <parts>
+      <part id="1">
+        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney's Party (U) (M5)</name>
+    <gamecode>BD8E</gamecode>
+    <rev>0</rev>
+    <crc32>6BB63774</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0814AA64" entries="110"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dogz (E) (M4)</name>
+    <gamecode>B82Y</gamecode>
+    <rev>0</rev>
+    <crc32>2216FBD6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080FE384" entries="103"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dogz (E)</name>
+    <gamecode>B82P</gamecode>
+    <rev>0</rev>
+    <crc32>AA8DEA30</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080843A4" entries="103"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dogz (F)</name>
+    <gamecode>B82X</gamecode>
+    <rev>0</rev>
+    <crc32>10AC14F9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080845A4" entries="103"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dogz (U)</name>
+    <gamecode>B82E</gamecode>
+    <rev>0</rev>
+    <crc32>124F27C0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080843A4" entries="103"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dogz - Fashion (E)</name>
+    <gamecode>BFEP</gamecode>
+    <rev>0</rev>
+    <crc32>5236473D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08050E50" entries="63"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dogz - Fashion (U)</name>
+    <gamecode>BFEE</gamecode>
+    <rev>0</rev>
+    <crc32>63BD3463</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08050C5C" entries="63"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dogz 2 (E) (M4)</name>
+    <gamecode>BIMX</gamecode>
+    <rev>0</rev>
+    <crc32>41CE1EED</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08128E64" entries="103"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dogz 2 (E)</name>
+    <gamecode>BIMP</gamecode>
+    <rev>0</rev>
+    <crc32>28163523</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809CA08" entries="103"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dogz 2 (U)</name>
+    <gamecode>BIME</gamecode>
+    <rev>0</rev>
+    <crc32>0E2ACA9E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0809CA08" entries="103"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dokapon Monster Hunter (E) (M3)</name>
+    <gamecode>ADQP</gamecode>
+    <rev>0</rev>
+    <crc32>654DF50E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0856B9A0" entries="105"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dokapon Monster Hunter (U)</name>
+    <gamecode>ADQE</gamecode>
+    <rev>0</rev>
+    <crc32>5617E407</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x084B6A30" entries="105"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dokapon Q Monster Hunter (J)</name>
+    <gamecode>ADQJ</gamecode>
+    <rev>0</rev>
+    <crc32>45B3EDC4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x084A9560" entries="105"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Doki-doki Cooking Series 1 - Komugi-chan no Happy Cake (J)</name>
+    <gamecode>A56J</gamecode>
+    <rev>0</rev>
+    <crc32>FE198026</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0805A470" entries="48"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dokodemo Taikyoku Yakuman Advance (J)</name>
+    <gamecode>AYAJ</gamecode>
+    <rev>0</rev>
+    <crc32>C2424EDD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08270B40" entries="330"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Domo-kun no Fushigi Terebi (J)</name>
+    <gamecode>ADOJ</gamecode>
+    <rev>0</rev>
+    <crc32>E743C611</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080DB104" entries="999"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Don-chan Puzzle - Hanabi de Don (J)</name>
+    <gamecode>BDAJ</gamecode>
+    <rev>0</rev>
+    <crc32>500922E8</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083C1FFC" entries="67"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donald Duck Advance (E) (M5)</name>
+    <gamecode>ADKP</gamecode>
+    <rev>0</rev>
+    <crc32>4C086A5E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08046BF0" entries="53"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donald Duck Advance (J)</name>
+    <gamecode>AADJ</gamecode>
+    <rev>0</rev>
+    <crc32>0195DE8F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08046C1C" entries="53"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donald Duck Advance (U)</name>
+    <gamecode>ADKE</gamecode>
+    <rev>0</rev>
+    <crc32>936DAAB2</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08046DFC" entries="53"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donkey Kong - King of Swing (E) (M5)</name>
+    <gamecode>BBKP</gamecode>
+    <rev>0</rev>
+    <crc32>F93B73D9</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x089FFF54" entries="169"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donkey Kong - King of Swing (U) (Kiosk Demo)</name>
+    <gamecode>BWGE</gamecode>
+    <rev>0</rev>
+    <crc32>049626D1</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x086EF3DC" entries="169"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donkey Kong - King of Swing (U)</name>
+    <gamecode>BBKE</gamecode>
+    <rev>0</rev>
+    <crc32>D610B239</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x086ECFB0" entries="169"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donkey Kong Country (E) (M5)</name>
+    <gamecode>A5NP</gamecode>
+    <rev>0</rev>
+    <crc32>41D277FE</crc32>
+    <parts>
+      <part id="1">
+        <!-- RARE driver ("AUDIO ERROR, midi_command table exceeded" at 0x08033BC7) -->
+        <program id="1" engine="RARE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donkey Kong Country (U)</name>
+    <gamecode>A5NE</gamecode>
+    <rev>0</rev>
+    <crc32>12F7A968</crc32>
+    <parts>
+      <part id="1">
+        <!-- RARE driver ("AUDIO ERROR, midi_command table exceeded" at 0x080331AF) -->
+        <program id="1" engine="RARE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donkey Kong Country 2 (E) (M5)</name>
+    <gamecode>B2DP</gamecode>
+    <rev>0</rev>
+    <crc32>AEF11223</crc32>
+    <parts>
+      <part id="1">
+        <!-- RARE driver ("AUDIO ERROR, midi_command table exceeded" at 0x0803421B) -->
+        <program id="1" engine="RARE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donkey Kong Country 2 (U)</name>
+    <gamecode>B2DE</gamecode>
+    <rev>0</rev>
+    <crc32>11417FC1</crc32>
+    <parts>
+      <part id="1">
+        <!-- RARE driver ("AUDIO ERROR, midi_command table exceeded" at 0x080339CB) -->
+        <program id="1" engine="RARE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donkey Kong Country 3 (E) (M5)</name>
+    <gamecode>BDQP</gamecode>
+    <rev>0</rev>
+    <crc32>708A6168</crc32>
+    <parts>
+      <part id="1">
+        <!-- RARE driver ("AUDIO ERROR, midi_command table exceeded" at 0x080B0F77) -->
+        <program id="1" engine="RARE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Donkey Kong Country 3 (U)</name>
+    <gamecode>BDQE</gamecode>
+    <rev>0</rev>
+    <crc32>FE03E5AF</crc32>
+    <parts>
+      <part id="1">
+        <!-- RARE driver ("AUDIO ERROR, midi_command table exceeded" at 0x080AFDBF) -->
+        <program id="1" engine="RARE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Doom (U)</name>
+    <gamecode>ADME</gamecode>
+    <rev>0</rev>
+    <crc32>58C641B3</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="QUICKTHUNDER" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Doom II (E)</name>
+    <gamecode>A9DP</gamecode>
+    <rev>0</rev>
+    <crc32>60CD3207</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="TORUS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Doom II (U)</name>
+    <gamecode>A9DE</gamecode>
+    <rev>0</rev>
+    <crc32>C885D9E9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="TORUS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dora the Explorer - Super Spies (U)</name>
+    <gamecode>BERE</gamecode>
+    <rev>0</rev>
+    <crc32>650FDFDB</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083C60A0 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dora the Explorer - Super Star Adventures! (E) (M3)</name>
+    <gamecode>BDOP</gamecode>
+    <rev>0</rev>
+    <crc32>528BCA02</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806BF64" entries="9"/>
+        <!-- Music only: the sound effects are not in this sound system (not identified), so the game is incomplete -->
+        <program id="2" name="Sound effects" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dora the Explorer - Super Star Adventures! (U)</name>
+    <gamecode>BDOE</gamecode>
+    <rev>0</rev>
+    <crc32>2CEE050F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0806BA74" entries="9"/>
+        <!-- Music only: the sound effects are not in this sound system (not identified), so the game is incomplete -->
+        <program id="2" name="Sound effects" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dora the Explorer - The Search for Pirate Pig's Treasure (U)</name>
+    <gamecode>AERE</gamecode>
+    <rev>0</rev>
+    <crc32>9439541C</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083339A8 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dora's World Adventure! (U)</name>
+    <gamecode>BXPE</gamecode>
+    <rev>0</rev>
+    <crc32>7B311C5C</crc32>
+    <parts>
+      <part id="1">
+        <!-- $Id: Krawall $Id: version.h 8 2005-04-21 12:24:45Z seb $ -->
+        <program id="1" engine="KRAWALL" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Doraemon Dokodemo Walkathon (J)</name>
+    <gamecode>ADPJ</gamecode>
+    <rev>0</rev>
+    <crc32>E28AFEBC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08054554" entries="101"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Doraemon Midori no Wakusei (J)</name>
+    <gamecode>ADRJ</gamecode>
+    <rev>0</rev>
+    <crc32>95565762</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="BRAINSTORM" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Double Dragon Advance (J)</name>
+    <gamecode>BDDJ</gamecode>
+    <rev>0</rev>
+    <crc32>A3330E8F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082B6E1C" entries="190"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Double Dragon Advance (U)</name>
+    <gamecode>BDDE</gamecode>
+    <rev>0</rev>
+    <crc32>764FAFB5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082B6488" entries="190"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Doubutsujima no Chobi Gurumi (J)</name>
+    <gamecode>A8DJ</gamecode>
+    <rev>0</rev>
+    <crc32>C764CC7E</crc32>
+    <parts>
+      <part id="1">
+        <!-- Studio Cliche per the compatibility sheet (marked uncertain there) -->
+        <program id="1" engine="CLICHE" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Doubutsujima no Chobi Gurumi 2 - Tamachan Monogatari (J)</name>
+    <gamecode>BDCJ</gamecode>
+    <rev>0</rev>
+    <crc32>16347E33</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08072E50" entries="101"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Downforce (U) (M5)</name>
+    <gamecode>ADWE</gamecode>
+    <rev>0</rev>
+    <crc32>296D87C1</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine v2.01b (Jun 22 2001) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Downtown - Nekketsu Monogatari EX (J)</name>
+    <gamecode>BDTJ</gamecode>
+    <rev>0</rev>
+    <crc32>32E9A0BD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x082DEAAC" entries="223"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dr. Mario &amp; Panel de Pon (J)</name>
+    <gamecode>BZPJ</gamecode>
+    <rev>0</rev>
+    <crc32>129BF78F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08034238" entries="102"/>
+        <program id="2" engine="MP2K" variant="m4a" table="0x081CD874" entries="115"/>
+        <program id="3" engine="MP2K" variant="m4a" table="0x085531AC" entries="128"/>
+      </part>
+      <part id="2" name="Multiboot 1" type="multiboot" fileOfs="0x3C0000">
+        <!-- client header: GC-GBA Probe -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02024844" entries="107"/>
+      </part>
+      <part id="3" name="Multiboot 2" type="multiboot" fileOfs="0x4824A8">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02026DD0" entries="122"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dr. Mario &amp; Puzzle League (E) (M5)</name>
+    <gamecode>BZPP</gamecode>
+    <rev>0</rev>
+    <crc32>FB7A7567</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08012BE4" entries="102"/>
+        <program id="2" engine="MP2K" variant="m4a" table="0x0832243C" entries="115"/>
+        <program id="3" engine="MP2K" variant="m4a" table="0x087154D4" entries="128"/>
+      </part>
+      <part id="2" name="Multiboot 1" type="multiboot" fileOfs="0x223C4C">
+        <!-- client header: GC-GBA Probe -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0202434C" entries="107"/>
+      </part>
+      <part id="3" name="Multiboot 2" type="multiboot" fileOfs="0x2566B8">
+        <!-- client header: GC-GBA Probe -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02024420" entries="107"/>
+      </part>
+      <part id="4" name="Multiboot 3" type="multiboot" fileOfs="0x2891F8">
+        <!-- client header: GC-GBA Probe -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x020242F4" entries="107"/>
+      </part>
+      <part id="5" name="Multiboot 4" type="multiboot" fileOfs="0x2BBC0C">
+        <!-- client header: GC-GBA Probe -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02023C80" entries="107"/>
+      </part>
+      <part id="6" name="Multiboot 5" type="multiboot" fileOfs="0x2EDFAC">
+        <!-- client header: GC-GBA Probe -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02024174" entries="107"/>
+      </part>
+      <part id="7" name="Multiboot 6" type="multiboot" fileOfs="0x48D700">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02026D94" entries="122"/>
+      </part>
+      <part id="8" name="Multiboot 7" type="multiboot" fileOfs="0x4B9BCC">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0202721C" entries="122"/>
+      </part>
+      <part id="9" name="Multiboot 8" type="multiboot" fileOfs="0x4E6520">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0202720C" entries="122"/>
+      </part>
+      <part id="10" name="Multiboot 9" type="multiboot" fileOfs="0x512E64">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x020272AC" entries="122"/>
+      </part>
+      <part id="11" name="Multiboot 10" type="multiboot" fileOfs="0x53F848">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02027220" entries="122"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dr. Mario &amp; Puzzle League (U)</name>
+    <gamecode>BZPE</gamecode>
+    <rev>0</rev>
+    <crc32>4C2B7349</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0800CC74" entries="102"/>
+        <program id="2" engine="MP2K" variant="m4a" table="0x0817AE94" entries="115"/>
+        <program id="3" engine="MP2K" variant="m4a" table="0x0863B6A4" entries="128"/>
+      </part>
+      <part id="2" name="Multiboot 1" type="multiboot" fileOfs="0x14689C">
+        <!-- client header: GC-GBA Probe -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x020242DC" entries="107"/>
+      </part>
+      <part id="3" name="Multiboot 2" type="multiboot" fileOfs="0x4822F4">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02026D9C" entries="122"/>
+      </part>
+      <part id="4" name="Multiboot 3" type="multiboot" fileOfs="0x4AE7C8">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x020279D0" entries="122"/>
+      </part>
+      <part id="5" name="Multiboot 4" type="multiboot" fileOfs="0x4DB8D0">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x020271D8" entries="122"/>
+      </part>
+      <part id="6" name="Multiboot 5" type="multiboot" fileOfs="0x5081E0">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x02027100" entries="122"/>
+      </part>
+      <part id="7" name="Multiboot 6" type="multiboot" fileOfs="0x534A18">
+        <!-- client header: DR MARIO -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x020270D0" entries="122"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dr. Muto (E) (M5)</name>
+    <gamecode>A6TP</gamecode>
+    <rev>0</rev>
+    <crc32>14D28717</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dr. Sudoku (E)</name>
+    <gamecode>BUOP</gamecode>
+    <rev>0</rev>
+    <crc32>E9848D13</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080350F0" entries="28"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dr. Sudoku (U)</name>
+    <gamecode>BUOE</gamecode>
+    <rev>0</rev>
+    <crc32>FC003E2B</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0803501C" entries="28"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball - Advanced Adventure (E) (M5)</name>
+    <gamecode>BDVP</gamecode>
+    <rev>0</rev>
+    <crc32>6C135820</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08BA480C" entries="970"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball - Advanced Adventure (J)</name>
+    <gamecode>BDVJ</gamecode>
+    <rev>0</rev>
+    <crc32>8A06337A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08A9C324" entries="970"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball - Advanced Adventure (K)</name>
+    <gamecode>BDVK</gamecode>
+    <rev>0</rev>
+    <crc32>4E2CC84D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08AB8DF4" entries="970"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball - Advanced Adventure (U)</name>
+    <gamecode>BDVE</gamecode>
+    <rev>0</rev>
+    <crc32>7D7306DF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08A69068" entries="970"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball GT - Transformation (U)</name>
+    <gamecode>BT4E</gamecode>
+    <rev>0</rev>
+    <crc32>AD964A91</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - Bukuu Tougeki (J)</name>
+    <gamecode>AZJJ</gamecode>
+    <rev>0</rev>
+    <crc32>6C0F0B86</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0808C4A4" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - Bukuu Tougeki (K)</name>
+    <gamecode>AZJK</gamecode>
+    <rev>0</rev>
+    <crc32>E4893DD7</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080A24C8" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - Buu's Fury (U)</name>
+    <gamecode>BG3E</gamecode>
+    <rev>0</rev>
+    <crc32>01C1707F</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - Supersonic Warriors (E) (M5)</name>
+    <gamecode>AZJP</gamecode>
+    <rev>0</rev>
+    <crc32>B4D9572C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080F8124" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - Supersonic Warriors (U)</name>
+    <gamecode>AZJE</gamecode>
+    <rev>0</rev>
+    <crc32>9A857A70</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080F5490" entries="800"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - Taiketsu (E) (M5)</name>
+    <gamecode>BDBP</gamecode>
+    <rev>0</rev>
+    <crc32>D0E79665</crc32>
+    <parts>
+      <part id="1">
+        <!-- Engine Software per the compatibility sheet (marked uncertain there) -->
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - Taiketsu (U)</name>
+    <gamecode>BDBE</gamecode>
+    <rev>0</rev>
+    <crc32>64EC07E7</crc32>
+    <parts>
+      <part id="1">
+        <!-- Engine Software per the compatibility sheet (marked uncertain there) -->
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - The Collectible Card Game (U)</name>
+    <gamecode>ADZE</gamecode>
+    <rev>0</rev>
+    <crc32>F6124D7F</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - The Legacy of Goku (E) (M5)</name>
+    <gamecode>ALGP</gamecode>
+    <rev>0</rev>
+    <crc32>CA6E149C</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - The Legacy of Goku (U)</name>
+    <gamecode>ALGE</gamecode>
+    <rev>0</rev>
+    <crc32>D47CCFF4</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - The Legacy of Goku II (E) (M5)</name>
+    <gamecode>ALFP</gamecode>
+    <rev>0</rev>
+    <crc32>20684433</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - The Legacy of Goku II (U)</name>
+    <gamecode>ALFE</gamecode>
+    <rev>0</rev>
+    <crc32>204142E1</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z - The Legacy of Goku II - International (J)</name>
+    <gamecode>ALFJ</gamecode>
+    <rev>0</rev>
+    <crc32>B3297D59</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Drive (J)</name>
+    <gamecode>A5GJ</gamecode>
+    <rev>0</rev>
+    <crc32>E5A571AD</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08153230" entries="92"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Quest Characters - Torneko no Daibouken 2 Advance (J)</name>
+    <gamecode>AT2J</gamecode>
+    <rev>0</rev>
+    <crc32>2B077791</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08070504" entries="302"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Quest Characters - Torneko no Daibouken 3 Advance - Fushigi no Dungeon (J)</name>
+    <gamecode>BD3J</gamecode>
+    <rev>0</rev>
+    <crc32>C891B2A0</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08D0525C" entries="566"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Quest Monsters - Caravan Heart (J)</name>
+    <gamecode>A9HJ</gamecode>
+    <rev>0</rev>
+    <crc32>3C24ABCC</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x080FA5FC" entries="211"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Tales - Dragon Adventures (U)</name>
+    <gamecode>BD9E</gamecode>
+    <rev>0</rev>
+    <crc32>8AF23450</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x083BE388 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon's Rock (E) (M5)</name>
+    <gamecode>BJDP</gamecode>
+    <rev>0</rev>
+    <crc32>F0CA6D70</crc32>
+    <parts>
+      <part id="1">
+        <!-- MusyX register-pointer table at 0x08367F5C -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Drake and Josh (U) (M2)</name>
+    <gamecode>AJYE</gamecode>
+    <rev>0</rev>
+    <crc32>63A4422E</crc32>
+    <parts>
+      <part id="1">
+        <!-- GAX Sound Engine 3.05A (Aug 16 2004) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Drill Dozer (U)</name>
+    <gamecode>V49E</gamecode>
+    <rev>0</rev>
+    <crc32>E60EC183</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x085079B8" entries="387"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Driv3r (E) (M5)</name>
+    <gamecode>B3RP</gamecode>
+    <rev>0</rev>
+    <crc32>B617B354</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Driv3r (U)</name>
+    <gamecode>B3RE</gamecode>
+    <rev>0</rev>
+    <crc32>6C66CFBE</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Driven (E) (M5)</name>
+    <gamecode>ADVP</gamecode>
+    <rev>0</rev>
+    <crc32>95F2C572</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08027F44" entries="57"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Driven (U) (M5)</name>
+    <gamecode>ADVE</gamecode>
+    <rev>0</rev>
+    <crc32>F2068738</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08027F44" entries="57"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Driver 2 Advance (E) (M5)</name>
+    <gamecode>ADUP</gamecode>
+    <rev>0</rev>
+    <crc32>69EE551C</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Driver 2 Advance (U)</name>
+    <gamecode>ADUE</gamecode>
+    <rev>0</rev>
+    <crc32>BBE2A163</crc32>
+    <parts>
+      <part id="1">
+        <!-- no known sound engine signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Droopy's Tennis Open (E) (M6) (Beta)</name>
+    <gamecode>AD7P</gamecode>
+    <rev>0</rev>
+    <crc32>212BBEC5</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0802D6B0" entries="44"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Droopy's Tennis Open (E) (M6)</name>
+    <gamecode>AD7P</gamecode>
+    <rev>0</rev>
+    <crc32>F14B65EF</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0802D6CC" entries="44"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dual Blades (J)</name>
+    <gamecode>AB9J</gamecode>
+    <rev>0</rev>
+    <crc32>522F1F51</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x083120D0" entries="112"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dual Blades (U)</name>
+    <gamecode>AB9E</gamecode>
+    <rev>0</rev>
+    <crc32>AFF3A0C6</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08315030" entries="112"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duel Masters (J)</name>
+    <gamecode>AA9J</gamecode>
+    <rev>0</rev>
+    <crc32>0D32851A</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x08322A00" entries="135"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duel Masters - Kaijudo Showdown (E) (M5)</name>
+    <gamecode>BD6P</gamecode>
+    <rev>0</rev>
+    <crc32>52E0AA95</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duel Masters - Kaijudo Showdown (U)</name>
+    <gamecode>BD6E</gamecode>
+    <rev>0</rev>
+    <crc32>804E5DE2</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duel Masters - Sempai Legends (E) (M5)</name>
+    <gamecode>AA9P</gamecode>
+    <rev>0</rev>
+    <crc32>2FFF9BA9</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duel Masters - Sempai Legends (U)</name>
+    <gamecode>AA9E</gamecode>
+    <rev>0</rev>
+    <crc32>1CE344CA</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duel Masters - Shadow of the Code (E) (M5)</name>
+    <gamecode>BDUP</gamecode>
+    <rev>0</rev>
+    <crc32>9D429F3E</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duel Masters - Shadow of the Code (U)</name>
+    <gamecode>BDUE</gamecode>
+    <rev>0</rev>
+    <crc32>94D9053D</crc32>
+    <parts>
+      <part id="1">
+        <!-- GBAMODPlay v3 -->
+        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duel Masters 2 (J)</name>
+    <gamecode>BD2J</gamecode>
+    <rev>0</rev>
+    <crc32>4A7DE98E</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x087530A8" entries="89"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duel Masters 2 - Kirifuda Shoubu Version (J)</name>
+    <gamecode>BD5J</gamecode>
+    <rev>0</rev>
+    <crc32>4D6A5E1D</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0876E238" entries="89"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duel Masters 3 (J)</name>
+    <gamecode>BDUJ</gamecode>
+    <rev>0</rev>
+    <crc32>D65E3E03</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="MP2K" variant="m4a" table="0x0873FC44" entries="77"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duke Nukem Advance (E) (M4)</name>
+    <gamecode>AD9P</gamecode>
+    <rev>0</rev>
+    <crc32>DC7DAB56</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="TORUS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Duke Nukem Advance (U)</name>
+    <gamecode>AD9E</gamecode>
+    <rev>0</rev>
+    <crc32>06570282</crc32>
+    <parts>
+      <part id="1">
+        <program id="1" engine="TORUS" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dynasty Warriors Advance (E) (M5)</name>
+    <gamecode>B36P</gamecode>
+    <rev>0</rev>
+    <crc32>74CDB37A</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08BAE8A8" entries="236"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dynasty Warriors Advance (U)</name>
+    <gamecode>B36E</gamecode>
+    <rev>0</rev>
+    <crc32>AD5A2A4E</crc32>
+    <parts>
+      <part id="1">
+        <!-- song table found by scanning (no stock SelectSong code) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08907E84" entries="236"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Princesas &amp; Lizzie McGuire (S)</name>
+    <gamecode>BLDS</gamecode>
+    <rev>0</rev>
+    <crc32>57F886B0</crc32>
+    <parts>
+      <part id="1" name="Disney Princesas">
+        <!-- Game at file 0x000000 (header LIZ_PRIN_SPA) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08136904" entries="341"/>
+      </part>
+      <part id="2" name="Lizzie McGuire">
+        <!-- Game at file 0x800000 (header LIZZIEMCGUIR BLMP); sound engine unknown per the compatibility sheet, no known signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Princess &amp; Brother Bear (E) (M8)</name>
+    <gamecode>BWBP</gamecode>
+    <rev>0</rev>
+    <crc32>34355326</crc32>
+    <parts>
+      <part id="1" name="Disney Princess">
+        <!-- Game at file 0x000000 (header BB_&amp;_DP_ENG_). Menu program MULTIGAME at 0x7F0000 not analysed. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08136F6C" entries="341"/>
+      </part>
+      <part id="2" name="Brother Bear">
+        <!-- Game at file 0x800000 (header BROTHER BEAR BBRX); GAX Sound Engine 3.03A (Jun 30 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Princess &amp; Lizzie McGuire (E)</name>
+    <gamecode>BLDP</gamecode>
+    <rev>0</rev>
+    <crc32>99C96067</crc32>
+    <parts>
+      <part id="1" name="Disney Princess">
+        <!-- Game at file 0x000000 (header LIZ_PRIN_ENG) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08136F6C" entries="341"/>
+      </part>
+      <part id="2" name="Lizzie McGuire">
+        <!-- Game at file 0x800000 (header LIZZIEMCGUIR BLMP); sound engine unknown per the compatibility sheet, no known signature found -->
+        <program id="1" engine="UNKNOWN" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Princesse &amp; Frere des Ours (F) (M8)</name>
+    <gamecode>BWBF</gamecode>
+    <rev>0</rev>
+    <crc32>22C54AE1</crc32>
+    <parts>
+      <part id="1" name="Disney Princesse">
+        <!-- Game at file 0x000000 (header BB_&amp;_DP_FRE_). Menu program MULTIGAME at 0x7F0000 not analysed. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0813668C" entries="341"/>
+      </part>
+      <part id="2" name="Frere des Ours">
+        <!-- Game at file 0x800000 (header BROTHER BEAR BBRX); GAX Sound Engine 3.03A (Jun 30 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney Principesse &amp; Koda, Fratello Orso (I) (M8)</name>
+    <gamecode>BWBI</gamecode>
+    <rev>0</rev>
+    <crc32>458DEDB1</crc32>
+    <parts>
+      <part id="1" name="Disney Principesse">
+        <!-- Game at file 0x000000 (header BB_&amp;_DP_ITAL). Menu program MULTIGAME at 0x7F0000 not analysed. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081363EC" entries="341"/>
+      </part>
+      <part id="2" name="Koda, Fratello Orso">
+        <!-- Game at file 0x800000 (header BROTHER BEAR BBRX); GAX Sound Engine 3.03A (Jun 30 2003) -->
+        <program id="1" engine="GAX" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Disney's Sports Pack - Football &amp; Skateboarding (E) (M5)</name>
+    <gamecode>BFBP</gamecode>
+    <rev>0</rev>
+    <crc32>C8CDB4ED</crc32>
+    <parts>
+      <!-- Menu program at file 0x000000 (header DISNEY FB SB) links m4a but has no song table; not analysed. -->
+      <part id="1" name="Disney Sports - Skateboarding">
+        <!-- Game at file 0x010000 (header DS-SKATE-E A4DP); KCE Osaka driver per the compatibility sheet (see konami-mp2k-check.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+      <part id="2" name="Disney Sports - Football">
+        <!-- Game at file 0x1000000 (header DS_SOCCER_E A6DP); KCE Osaka driver per the compatibility sheet (see konami-mp2k-check.md) -->
+        <program id="1" engine="KCEO" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dora the Explorer - Double Pack (U)</name>
+    <gamecode>B2EE</gamecode>
+    <rev>0</rev>
+    <crc32>1F9D002E</crc32>
+    <parts>
+      <part id="1" name="Dora the Explorer - The Search for Pirate Pig's Treasure">
+        <!-- Game at file 0x000000 (header DORA DBL PAK): nearly identical to the standalone (U) ROM; MusyX register-pointer table at 0x083339A8 -->
+        <program id="1" engine="MUSYX" status="incomplete"/>
+      </part>
+      <part id="2" name="Dora the Explorer - Super Star Adventures!">
+        <!-- Game at file 0x400000 (header DORA SPR STR BDOE), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0846BC50" entries="9"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Double Pack - Sonic Advance &amp; Chu Chu Rocket (J) (M5)</name>
+    <gamecode>BW3J</gamecode>
+    <rev>0</rev>
+    <crc32>21EF5165</crc32>
+    <parts>
+      <part id="1" name="Menu">
+        <!-- Menu program at file 0x000000 (header 2IN1_ADV_CHU) with its own m4a song table. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x080104F0" entries="30"/>
+      </part>
+      <part id="2" name="ChuChu Rocket!">
+        <!-- Game at file 0x200000 (header CHUCHUROCKET ACRJ), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x082291AC" entries="83"/>
+      </part>
+      <part id="3" name="Sonic Advance">
+        <!-- Game at file 0x800000 (header SONICADVANCE ASOJ), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08EDD768" entries="308"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Double Pack - Sonic Battle &amp; Sonic Advance (J) (M6)</name>
+    <gamecode>BW4J</gamecode>
+    <rev>0</rev>
+    <crc32>31D712D3</crc32>
+    <parts>
+      <part id="1" name="Menu">
+        <!-- Menu program at file 0x000000 (header 2IN1_ADV_BTL) with its own m4a song table. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08011144" entries="30"/>
+      </part>
+      <part id="2" name="Sonic Advance">
+        <!-- Game at file 0x800000 (header SONICADVANCE ASOJ), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08EDD768" entries="308"/>
+      </part>
+      <part id="3" name="Sonic Battle">
+        <!-- Game at file 0x1000000 (header SONICBATTLE BSBJ), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x09BF8388" entries="833"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Double Pack - Sonic Pinball Party &amp; Sonic Battle (J) (M6)</name>
+    <gamecode>BW6J</gamecode>
+    <rev>0</rev>
+    <crc32>0DFAA3F2</crc32>
+    <parts>
+      <part id="1" name="Menu">
+        <!-- Menu program at file 0x000000 (header 2IN1_BTL_PIN) with its own m4a song table. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x08011314" entries="30"/>
+      </part>
+      <part id="2" name="Sonic Pinball Party">
+        <!-- Game at file 0x060000 (header SONICPINBALL A86J), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0815A164" entries="200"/>
+      </part>
+      <part id="3" name="Sonic Battle">
+        <!-- Game at file 0x1000000 (header SONICBATTLE BSBJ), relinked for that address. -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x09BF8388" entries="833"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z Gamepack - Buu's Fury &amp; GT - Transformation (U)</name>
+    <gamecode>BUFE</gamecode>
+    <rev>0</rev>
+    <crc32>280587F2</crc32>
+    <parts>
+      <!-- Menu program at file 0x000000 (header BUUGTCOLLECT); no sound engine found. -->
+      <part id="1" name="Dragon Ball Z - Buu's Fury">
+        <!-- Game at file 0x030000 (blank header); Webfoot Technologies per the compatibility sheet -->
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+      <part id="2" name="Dragon Ball GT - Transformation">
+        <!-- Game at file 0x800000 (blank header); Webfoot Technologies per the compatibility sheet -->
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+  <rom>
+    <name>Dragon Ball Z Gamepack - The Legacy of Goku I &amp; II (U)</name>
+    <gamecode>BLFE</gamecode>
+    <rev>0</rev>
+    <crc32>ACE78C4F</crc32>
+    <parts>
+      <!-- Menu program at file 0x000000 (header DBZLEGACY1&2); no sound engine found. -->
+      <part id="1" name="Dragon Ball Z - The Legacy of Goku">
+        <!-- Game at file 0x040000 (header DBZ LGCYGOKU ALGE); Webfoot Technologies per the compatibility sheet -->
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+      <part id="2" name="Dragon Ball Z - The Legacy of Goku II">
+        <!-- Game at file 0x800000 (blank header); Webfoot Technologies per the compatibility sheet -->
+        <program id="1" engine="WEBFOOT" status="incomplete"/>
+      </part>
+    </parts>
+  </rom>
+</roms>

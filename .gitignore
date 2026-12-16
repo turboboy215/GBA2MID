@@ -1,0 +1,47 @@
+## Visual Studio build output and user files (from GitHub's VisualStudio.gitignore)
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww]in32/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.lib
+*.exp
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.VC.db
+*.VC.opendb
+ipch/
+
+## Python caches
+__pycache__/
+*.pyc
+
+## ROMs and converter output: never commit these
+*.gba
+*.agb
+*.bin
+*.zip
+*.7z
+*.mid
+*.sf2
+*.wav
+*.mod
+
+## Old working copy of the list
+Gamelist_old.xml

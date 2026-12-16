@@ -46,3 +46,4 @@ __pycache__/
 ## Working copies of the list (the program only reads Gamelist.xml)
 Gamelist_old.xml
 Gamelist_?.xml
+multi-cart-engine-versions.md

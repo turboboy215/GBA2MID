@@ -26,7 +26,7 @@ static const char* engineNames[ENGINE_COUNT] =
 static int engine_is_specified(EngineID engine)
 {
 	return engine == ENGINE_MP2K || engine == ENGINE_MOD ||
-		engine == ENGINE_PCM || engine == ENGINE_MVDK;
+		engine == ENGINE_PCM || engine == ENGINE_MVDK || engine == ENGINE_KCEO || engine == ENGINE_SMF;
 }
 
 static const char* mp2kVariantNames[] = { "m4a", "neo", "neo-c9", "bitgen", "sennen" };
@@ -676,6 +676,103 @@ static int parse_mvdk(const struct xml_node* node, GLProgram* program, int lenie
 		number_attribute(node, "instruments", 1, lenient, &program->instruments, NULL);
 }
 
+static int parse_smf(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name",
+		"table", "entries", "banks", "numBanks", NULL };
+
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "SMF programs have no child elements; ignored");
+	if (program->variant != NULL)
+	{
+		load_warning(node, "unknown SMF variant \"%s\"; program skipped", program->variant);
+		if (program->skip == SKIP_NONE)
+			program->skip = SKIP_BAD_VARIANT;
+	}
+	if (!number_attribute(node, "table", 1, lenient, &program->table, NULL) ||
+		!number_attribute(node, "entries", 1, lenient, &program->entries, NULL) ||
+		!number_attribute(node, "banks", 1, lenient, &program->banks, NULL) ||
+		!number_attribute(node, "numBanks", 1, lenient, &program->numBanks, NULL))
+		return 0;
+	if (!lenient && (program->entries == 0 || program->numBanks == 0 || program->numBanks > 256))
+	{
+		load_error(node, "entries must be at least 1 and numBanks 1-256");
+		return 0;
+	}
+	return 1;
+}
+
+static int parse_kceo(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name",
+		"table", "entries", "banks", "numBanks", "samples", "waves",
+		"sceneLists", "sceneSizes", "sceneSamples", NULL };
+	const char* list;
+
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "KCEO programs have no child elements; ignored");
+
+	if (program->variant != NULL)
+	{
+		if (strcmp(program->variant, "late") == 0)
+			program->kceoLate = 1;
+		else
+		{
+			load_warning(node, "unknown KCEO variant \"%s\"; program skipped", program->variant);
+			if (program->skip == SKIP_NONE)
+				program->skip = SKIP_BAD_VARIANT;
+		}
+	}
+
+	if (!number_attribute(node, "table", 1, lenient, &program->table, NULL) ||
+		!number_attribute(node, "entries", 1, lenient, &program->entries, NULL) ||
+		!number_attribute(node, "banks", 1, lenient, &program->banks, NULL) ||
+		!number_attribute(node, "numBanks", 1, lenient, &program->numBanks, NULL) ||
+		!number_attribute(node, "samples", 1, lenient, &program->sampleBase, NULL) ||
+		!number_attribute(node, "waves", 0, lenient, &program->waves, NULL) ||
+		!number_attribute(node, "sceneLists", 0, lenient, &program->sceneLists, NULL) ||
+		!number_attribute(node, "sceneSizes", 0, lenient, &program->sceneSizes, NULL))
+		return 0;
+
+	/*sceneSamples: one address for each song's sample set, separated by spaces*/
+	list = xml_node_attribute(node, "sceneSamples");
+	if (list != NULL)
+	{
+		char word[32];
+		int n;
+		while (*list != '\0')
+		{
+			while (*list == ' ' || *list == '\t' || *list == '\n' || *list == '\r' || *list == ',')
+				list++;
+			if (*list == '\0')
+				break;
+			for (n = 0; *list != '\0' && *list != ' ' && *list != '\t' && *list != '\n' && *list != '\r' && *list != ','; list++)
+				if (n < (int)sizeof(word) - 1)
+					word[n++] = *list;
+			word[n] = '\0';
+			if (program->numSceneSamples >= 16 || !parse_number(word, &program->sceneSamples[program->numSceneSamples]))
+			{
+				load_error(node, "sceneSamples must be at most 16 numbers separated by spaces");
+				return 0;
+			}
+			program->numSceneSamples++;
+		}
+		if (program->sceneLists == 0 || program->sceneSizes == 0)
+		{
+			load_error(node, "sceneSamples needs sceneLists and sceneSizes");
+			return 0;
+		}
+	}
+	if (!lenient && (program->entries == 0 || program->numBanks == 0 || program->numBanks > 8))
+	{
+		load_error(node, "entries must be at least 1 and numBanks 1-8");
+		return 0;
+	}
+	return 1;
+}
+
 /* ------------------------------------------------------------------------- */
 /* <program>, <unpack>, <part>, <rom>                                        */
 /* ------------------------------------------------------------------------- */
@@ -745,6 +842,8 @@ static int parse_program(const struct xml_node* node, GLProgram* program, int le
 	case ENGINE_MOD:	return parse_mod(node, program, lenient);
 	case ENGINE_PCM:	return parse_pcm(node, program, lenient);
 	case ENGINE_MVDK:	return parse_mvdk(node, program, lenient);
+	case ENGINE_KCEO:	return parse_kceo(node, program, lenient);
+	case ENGINE_SMF:	return parse_smf(node, program, lenient);
 	default:			return 1;
 	}
 }
@@ -1415,6 +1514,33 @@ static int check_program(const GLRom* rom, const GLPart* part, const GLProgram* 
 		ok &= check_range(rom, part, regions, count, program->line, "instruments", program->instruments, 0x13C);
 		break;
 
+	case ENGINE_SMF:
+		ok &= check_range(rom, part, regions, count, program->line, "song table", program->table,
+			program->entries * 20);
+		ok &= check_range(rom, part, regions, count, program->line, "instrument banks", program->banks,
+			program->numBanks * 4);
+		break;
+
+	case ENGINE_KCEO:
+		ok &= check_range(rom, part, regions, count, program->line, "song table", program->table,
+			program->entries * 32);
+		ok &= check_range(rom, part, regions, count, program->line, "sample banks", program->banks,
+			program->numBanks * 4);
+		ok &= check_range(rom, part, regions, count, program->line, "samples", program->sampleBase, 16);
+		if (program->waves != 0)
+			ok &= check_range(rom, part, regions, count, program->line, "waves", program->waves, 256);
+		if (program->numSceneSamples > 0)
+		{
+			uint32_t i;
+			ok &= check_range(rom, part, regions, count, program->line, "scene sample lists", program->sceneLists,
+				program->numSceneSamples * 4);
+			ok &= check_range(rom, part, regions, count, program->line, "scene sample list sizes", program->sceneSizes,
+				program->numSceneSamples * 4);
+			for (i = 0; i < program->numSceneSamples; i++)
+				ok &= check_range(rom, part, regions, count, program->line, "scene samples", program->sceneSamples[i], 16);
+		}
+		break;
+
 	default:
 		break;
 	}
@@ -1735,6 +1861,23 @@ void gamelist_print_rom(const GLRom* rom)
 			case ENGINE_MVDK:
 				printf(", songs 0x%08lX, SFX 0x%08lX, instruments 0x%08lX\n", (unsigned long)program->songTable,
 					(unsigned long)program->sfxTable, (unsigned long)program->instruments);
+				break;
+
+			case ENGINE_SMF:
+				printf(", song table 0x%08lX, %lu entries, %lu instrument bank(s) at 0x%08lX\n",
+					(unsigned long)program->table, (unsigned long)program->entries, (unsigned long)program->numBanks,
+					(unsigned long)program->banks);
+				break;
+
+			case ENGINE_KCEO:
+				printf(", song table 0x%08lX, %lu entries, %lu sample bank(s) at 0x%08lX, samples 0x%08lX",
+					(unsigned long)program->table, (unsigned long)program->entries, (unsigned long)program->numBanks,
+					(unsigned long)program->banks, (unsigned long)program->sampleBase);
+				if (program->waves != 0)
+					printf(", waves 0x%08lX", (unsigned long)program->waves);
+				if (program->numSceneSamples > 0)
+					printf(", %lu song sample sets", (unsigned long)program->numSceneSamples);
+				printf("\n");
 				break;
 
 			default:

@@ -20,6 +20,8 @@ static unsigned long addrSize;		/*size of the multiboot image*/
 /*Engine modules*/
 #include "MP2K.h"
 #include "MOD.h"
+#include "KCEO.h"
+#include "SMF.h"
 
 /*Open an output file for writing. A path over Windows' 260-character limit (long game names
   used twice, as folder and SoundFont name) is retried as an extended-length \\?\ path*/
@@ -62,6 +64,8 @@ static const EngineProc engineProcs[ENGINE_COUNT] =
 {
 	[ENGINE_MP2K] = MP2KProc,
 	[ENGINE_MOD] = MODProc,
+	[ENGINE_KCEO] = KCEOProc,
+	[ENGINE_SMF] = SMFProc,
 };
 
 static int ConvertMultiboot(ConvContext* ctx, EngineProc proc);

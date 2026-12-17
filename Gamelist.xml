@@ -624,7 +624,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka song table at 0x08BFADA4 (23 songs); runs on the m4a mixer -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08BFADA4" entries="23" banks="0x08BFB1B8" numBanks="3" samples="0x08BFB688" waves="0x083B7C22"/>
       </part>
     </parts>
   </rom>
@@ -1886,7 +1886,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver (per the compatibility sheet); the m4a song table is empty, as in ESPN Great Outdoor Games - Bass Tournament (see konami-mp2k-check.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08033494" entries="12" banks="0x080336E0" numBanks="2" samples="0x080599E0" waves="0x08030984"/>
       </part>
     </parts>
   </rom>
@@ -6196,7 +6196,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08B11DD4" entries="21" banks="0x08B121CC" numBanks="3" samples="0x08B126D0" waves="0x081C732C"/>
       </part>
     </parts>
   </rom>
@@ -6208,7 +6208,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08AD0BD4" entries="27" banks="0x08AD1098" numBanks="3" samples="0x08AD1554" waves="0x08163BC8"/>
       </part>
     </parts>
   </rom>
@@ -6220,7 +6220,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x088AA4D0 (29 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x0897449C" entries="27" banks="0x08974960" numBanks="3" samples="0x08974E1C" waves="0x08154874"/>
       </part>
     </parts>
   </rom>
@@ -6232,7 +6232,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0880D564 (4 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x088D4C50" entries="27" banks="0x088D5114" numBanks="3" samples="0x088D55D0" waves="0x0815C564"/>
       </part>
     </parts>
   </rom>
@@ -6244,7 +6244,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08C087A0" entries="21" banks="0x08C08C94" numBanks="3" samples="0x08C091D0" waves="0x081228F0"/>
       </part>
     </parts>
   </rom>
@@ -6256,7 +6256,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08B2E624" entries="21" banks="0x08B2EA1C" numBanks="3" samples="0x08B2EF20" waves="0x081EC334"/>
       </part>
     </parts>
   </rom>
@@ -6268,7 +6268,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0811BF44 (20 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08659840" entries="13" banks="0x08659AF8" numBanks="3" samples="0x081B3CA4"/>
       </part>
     </parts>
   </rom>
@@ -6280,7 +6280,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0810D670 (20 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08627460" entries="13" banks="0x08627718" numBanks="3" samples="0x08158AA8"/>
       </part>
     </parts>
   </rom>
@@ -6292,7 +6292,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0810DA84 (20 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08627B78" entries="13" banks="0x08627E30" numBanks="3" samples="0x081591C0"/>
       </part>
     </parts>
   </rom>
@@ -6304,7 +6304,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08C25FC8" entries="23" banks="0x08C263DC" numBanks="3" samples="0x08C268AC" waves="0x083C52A2"/>
       </part>
     </parts>
   </rom>
@@ -6316,7 +6316,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08B196D8" entries="23" banks="0x08B19AEC" numBanks="3" samples="0x08B19FBC" waves="0x083A8B92"/>
       </part>
     </parts>
   </rom>
@@ -6328,7 +6328,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08CE5DB4" entries="17" banks="0x08CE6188" numBanks="2" samples="0x08CE663C" waves="0x080B82D4"/>
       </part>
     </parts>
   </rom>
@@ -6340,7 +6340,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x08C259E0 (4 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08C406F4" entries="17" banks="0x08C40AC8" numBanks="2" samples="0x08C40F7C" waves="0x080C7688"/>
       </part>
     </parts>
   </rom>
@@ -6352,7 +6352,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x08C2D858 (4 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08C4AB38" entries="17" banks="0x08C4AF0C" numBanks="2" samples="0x08C4B3C0" waves="0x080C7FB4"/>
       </part>
     </parts>
   </rom>
@@ -6364,7 +6364,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08B69200" entries="21" banks="0x08B696F4" numBanks="3" samples="0x08B69C30" waves="0x0811AED4"/>
       </part>
     </parts>
   </rom>
@@ -6376,7 +6376,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08B2D21C" entries="21" banks="0x08B2D710" numBanks="3" samples="0x08B2DC4C" waves="0x0811ABFC"/>
       </part>
     </parts>
   </rom>
@@ -7941,7 +7941,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08027F3C" entries="20" banks="0x080282A0" numBanks="3" samples="0x0802B288" waves="0x08025EB8"/>
       </part>
     </parts>
   </rom>
@@ -7953,7 +7953,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x0802854C" entries="20" banks="0x080288B0" numBanks="3" samples="0x0802B898" waves="0x0802642C"/>
       </part>
     </parts>
   </rom>
@@ -7965,7 +7965,8 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" name="Event music" engine="KCEO" table="0x082F7D00" entries="11" banks="0x082F8630" numBanks="2" samples="0x08277084" sceneLists="0x082F8410" sceneSizes="0x082F8494" sceneSamples="0x081C0CC8 0x081C58B0 0x081C9B28 0x082399D4 0x080FEFA4 0x081708A8 0x08272FB8 0x080E4DF4 0x081E1370 0x08137350 0x08093994"/>
+        <program id="2" name="Menu music" engine="KCEO" table="0x082F7E8C" entries="17" banks="0x082F8630" numBanks="2" samples="0x08277084"/>
       </part>
     </parts>
   </rom>
@@ -7977,7 +7978,8 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" name="Event music" engine="KCEO" table="0x082FDCE0" entries="11" banks="0x082FE610" numBanks="2" samples="0x0827D064" sceneLists="0x082FE3F0" sceneSizes="0x082FE474" sceneSamples="0x081C5268 0x081C9E50 0x081CE0C8 0x0823F678 0x08101AB8 0x08174A98 0x08278F98 0x080E65E8 0x081E6C68 0x0813B20C 0x08094DD8"/>
+        <program id="2" name="Menu music" engine="KCEO" table="0x082FDE6C" entries="17" banks="0x082FE610" numBanks="2" samples="0x0827D064"/>
       </part>
     </parts>
   </rom>
@@ -8108,7 +8110,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x0803B1A8" entries="20" banks="0x0803B50C" numBanks="3" samples="0x0803E924" waves="0x080371CC"/>
       </part>
     </parts>
   </rom>
@@ -12459,7 +12461,8 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" name="Event music" engine="KCEO" table="0x082F7F0C" entries="11" banks="0x082F883C" numBanks="2" samples="0x08277290" sceneLists="0x082F861C" sceneSizes="0x082F86A0" sceneSamples="0x081C0AC0 0x081C56A8 0x081C9920 0x08239F48 0x080FE5E4 0x08170844 0x082731C4 0x080E4410 0x081E1B8C 0x08137448 0x08093444"/>
+        <program id="2" name="Menu music" engine="KCEO" table="0x082F8098" entries="17" banks="0x082F883C" numBanks="2" samples="0x08277290"/>
       </part>
     </parts>
   </rom>
@@ -12739,7 +12742,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x082832A8 (8 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08280A68" entries="9" banks="0x08281604" numBanks="4" samples="0x082AC2F8" waves="0x08065718"/>
       </part>
     </parts>
   </rom>
@@ -12751,7 +12754,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08504210" entries="20" banks="0x08504CA0" numBanks="4" samples="0x085054C4" waves="0x080948C4"/>
       </part>
     </parts>
   </rom>
@@ -12878,7 +12881,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x082F8818" entries="29" banks="0x082F8F1C" numBanks="2" samples="0x0830A184" waves="0x0806293C"/>
       </part>
     </parts>
   </rom>
@@ -12890,7 +12893,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x0817FA9C" entries="27" banks="0x08180264" numBanks="2" samples="0x08189DA0" waves="0x080E6940"/>
       </part>
     </parts>
   </rom>
@@ -12912,8 +12915,8 @@
     <crc32>31B1A586</crc32>
     <parts>
       <part id="1">
-        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x081D8114 (111 entries), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <!-- Konami sound driver code is linked, but the music is m4a: 1-track songs that play long looped music samples (title music checked in an emulator) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x081D8114" entries="111"/>
       </part>
     </parts>
   </rom>
@@ -12924,8 +12927,8 @@
     <crc32>AEE73FE7</crc32>
     <parts>
       <part id="1">
-        <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0822CAAC (29 entries), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <!-- Konami sound driver code is linked, but the music is m4a: 1-track songs that play long looped music samples (title music checked in an emulator) -->
+        <program id="1" engine="MP2K" variant="m4a" table="0x0822CAAC" entries="29"/>
       </part>
     </parts>
   </rom>
@@ -13040,7 +13043,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0829199C (8 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x0828F344" entries="9" banks="0x0828FF08" numBanks="4" samples="0x082BC5A8" waves="0x08065E1C"/>
       </part>
     </parts>
   </rom>
@@ -13052,7 +13055,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x0850835C" entries="20" banks="0x08508E98" numBanks="4" samples="0x08509740" waves="0x08094BAC"/>
       </part>
     </parts>
   </rom>
@@ -16065,7 +16068,7 @@
     <crc32>87A0EEA0</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="SMF" status="incomplete"/>
+        <program id="1" engine="SMF" table="0x083FF588" entries="1342" banks="0x083F8D88" numBanks="16"/>
       </part>
     </parts>
   </rom>
@@ -22100,7 +22103,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x086E848C (122 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x0855AB08" entries="127" banks="0x0855C298" numBanks="2" samples="0x08728E34" waves="0x08107F50"/>
       </part>
     </parts>
   </rom>
@@ -22112,7 +22115,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x086E848C (122 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x0855AB08" entries="127" banks="0x0855C298" numBanks="2" samples="0x08728E34" waves="0x08107F50"/>
       </part>
     </parts>
   </rom>
@@ -22124,7 +22127,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x086CBEE8 (89 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08511844" entries="164" banks="0x085131D0" numBanks="3" samples="0x086F0794" waves="0x080CE5D0"/>
       </part>
     </parts>
   </rom>
@@ -22136,7 +22139,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0865880C (180 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x084E6394" entries="117" banks="0x084E77C8" numBanks="2" samples="0x086F8F64" waves="0x080F255C"/>
       </part>
     </parts>
   </rom>
@@ -22148,7 +22151,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x0865A1A4 (180 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x084E7DB4" entries="117" banks="0x084E91E8" numBanks="2" samples="0x086FA8FC" waves="0x080F3D10"/>
       </part>
     </parts>
   </rom>
@@ -22160,7 +22163,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x086D4DA4 (122 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x0855CCE4" entries="109" banks="0x0855E2A0" numBanks="2" samples="0x08722DA8" waves="0x080FBD34"/>
       </part>
     </parts>
   </rom>
@@ -22172,7 +22175,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x086DB038 (108 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" variant="late" table="0x08553BDC" entries="129" banks="0x08555784" numBanks="2" samples="0x08743744" waves="0x0811AFEC"/>
       </part>
     </parts>
   </rom>
@@ -22308,7 +22311,7 @@
     <parts>
       <part id="1">
         <!-- KCE Osaka driver per the compatibility sheet: m4a is linked only as the mixer, the music uses Konami's own sequencer (see konami-mp2k-check.md and kceo-driver-technical-reference.md); m4a-looking song table found at 0x085B3374 (89 entries, scanned), probably not the music -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x083BC304" entries="112" banks="0x083BD464" numBanks="2" samples="0x085D316C" waves="0x0808D580"/>
       </part>
     </parts>
   </rom>
@@ -23126,7 +23129,7 @@
     <crc32>349D7025</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="SMF" status="incomplete"/>
+        <program id="1" engine="SMF" table="0x08A9B078" entries="722" banks="0x08A9A36C" numBanks="106"/>
       </part>
     </parts>
   </rom>
@@ -23137,7 +23140,7 @@
     <crc32>A6CD88E1</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="SMF" status="incomplete"/>
+        <program id="1" engine="SMF" table="0x08A9B048" entries="722" banks="0x08A9A33C" numBanks="106"/>
       </part>
     </parts>
   </rom>
@@ -30758,7 +30761,7 @@
     <crc32>78A4D2D4</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="SMF" status="incomplete"/>
+        <program id="1" engine="SMF" table="0x08419350" entries="1342" banks="0x08412B50" numBanks="16"/>
       </part>
     </parts>
   </rom>
@@ -30848,7 +30851,7 @@
     <crc32>500CA178</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="SMF" status="incomplete"/>
+        <program id="1" engine="SMF" table="0x0840BB10" entries="1342" banks="0x08405310" numBanks="16"/>
       </part>
     </parts>
   </rom>
@@ -30859,7 +30862,7 @@
     <crc32>785D8B8C</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="SMF" status="incomplete"/>
+        <program id="1" engine="SMF" table="0x083FA3D4" entries="1342" banks="0x083F3BD4" numBanks="16"/>
       </part>
     </parts>
   </rom>
@@ -32736,11 +32739,11 @@
       <!-- Menu program at file 0x000000 (header DISNEY FB SB) links m4a but has no song table; not analysed. -->
       <part id="1" name="Disney Sports - Skateboarding">
         <!-- Game at file 0x010000 (header DS-SKATE-E A4DP); KCE Osaka driver per the compatibility sheet (see konami-mp2k-check.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x08C35AC0" entries="23" banks="0x08C35ED4" numBanks="3" samples="0x08C363A4" waves="0x083D4D9A"/>
       </part>
       <part id="2" name="Disney Sports - Football">
         <!-- Game at file 0x1000000 (header DS_SOCCER_E A6DP); KCE Osaka driver per the compatibility sheet (see konami-mp2k-check.md) -->
-        <program id="1" engine="KCEO" status="incomplete"/>
+        <program id="1" engine="KCEO" table="0x09C08D94" entries="21" banks="0x09C09288" numBanks="3" samples="0x09C097C4" waves="0x09122EE4"/>
       </part>
     </parts>
   </rom>

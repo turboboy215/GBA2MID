@@ -21,6 +21,12 @@
     <ClInclude Include="pch.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="KCEO.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SMF.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
     <ClInclude Include="MOD.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -38,6 +44,12 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="KCEO.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SMF.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="MOD.c">
       <Filter>Source Files</Filter>
     </ClCompile>

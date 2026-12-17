@@ -158,6 +158,8 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="framework.h" />
+    <ClInclude Include="KCEO.h" />
+    <ClInclude Include="SMF.h" />
     <ClInclude Include="MOD.h" />
     <ClInclude Include="MP2K.h" />
     <ClInclude Include="MP2KSF2.h" />
@@ -166,6 +168,8 @@
     <ClInclude Include="Shared.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="KCEO.c" />
+    <ClCompile Include="SMF.c" />
     <ClCompile Include="MOD.c" />
     <ClCompile Include="MP2K.c" />
     <ClCompile Include="MP2KSF2.c" />

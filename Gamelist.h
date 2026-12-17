@@ -129,6 +129,20 @@ typedef struct
 	uint32_t songTable;
 	uint32_t sfxTable;
 	uint32_t instruments;
+
+	/*engine="KCEO" (song table in table/entries, as for MP2K)*/
+	uint32_t banks;			/*sample bank table: numBanks pointers, then the bank-0 tune table*/
+	uint32_t numBanks;
+	uint32_t sampleBase;	/*sample offsets in the banks are from here*/
+	uint32_t waves;			/*PSG wave patterns (16 x 16 bytes); 0 if not given*/
+	int kceoLate;			/*variant="late": F5/F6 have no arguments*/
+	/*older KCEO games load one sample set per song: sceneLists/sceneSizes are tables of
+	  numSceneSamples pointers to sample-offset lists and their sizes in bytes, sceneSamples
+	  where each set is in the ROM (the offsets count from there)*/
+	uint32_t sceneLists;
+	uint32_t sceneSizes;
+	uint32_t numSceneSamples;
+	uint32_t sceneSamples[16];
 } GLProgram;
 
 typedef struct

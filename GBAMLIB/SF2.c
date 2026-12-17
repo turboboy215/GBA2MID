@@ -78,7 +78,8 @@ int SF2AddSample(SF2File* sf, const char* name, const int16_t* data, uint32_t le
 	int rootKey, int correction, uint32_t loopStart, uint32_t loopEnd)
 {
 	SampleHdr* h;
-	size_t need = sf->dataLen + length + 46;
+	uint32_t stored = length < 48 ? 48 : length;	/*the spec's minimum: shorter samples are padded with silence (FluidSynth rejects them and can crash)*/
+	size_t need = sf->dataLen + stored + 46;
 
 	if (length == 0 || !GROW(sf->smp, sf->numSmp, sf->capSmp))
 		return -1;
@@ -98,7 +99,7 @@ int SF2AddSample(SF2File* sf, const char* name, const int16_t* data, uint32_t le
 	h = &sf->smp[sf->numSmp];
 	CopyName(h->name, name);
 	h->start = (uint32_t)sf->dataLen;
-	h->end = h->start + length;
+	h->end = h->start + stored;
 	if (loopEnd > length)
 		loopEnd = length;
 	if (loopStart >= loopEnd)
@@ -110,7 +111,7 @@ int SF2AddSample(SF2File* sf, const char* name, const int16_t* data, uint32_t le
 	h->correction = (int8_t)(correction < -99 ? -99 : correction > 99 ? 99 : correction);
 
 	memcpy(&sf->data[sf->dataLen], data, length * sizeof(int16_t));
-	memset(&sf->data[sf->dataLen + length], 0, 46 * sizeof(int16_t));	/*46 zero points after each sample*/
+	memset(&sf->data[sf->dataLen + length], 0, (stored - length + 46) * sizeof(int16_t));	/*46 zero points after each sample*/
 	sf->dataLen = need;
 	return (int)sf->numSmp++;
 }

@@ -32736,7 +32736,10 @@
     <rev>0</rev>
     <crc32>C8CDB4ED</crc32>
     <parts>
-      <!-- Menu program at file 0x000000 (header DISNEY FB SB) links m4a but has no song table; not analysed. -->
+      <part id="3" name="Menu">
+        <!-- Menu program at file 0x000000 (header DISNEY FB SB): links the m4a mixer but has no song table; its sounds are bare samples (e.g. 0x080041DC) started on m4a channels directly (seen in an emulator), not converted yet -->
+        <program id="1" engine="PCM" status="incomplete"/>
+      </part>
       <part id="1" name="Disney Sports - Skateboarding">
         <!-- Game at file 0x010000 (header DS-SKATE-E A4DP); KCE Osaka driver per the compatibility sheet (see konami-mp2k-check.md) -->
         <program id="1" engine="KCEO" table="0x08C35AC0" entries="23" banks="0x08C35ED4" numBanks="3" samples="0x08C363A4" waves="0x083D4D9A"/>

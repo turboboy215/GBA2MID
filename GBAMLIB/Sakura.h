@@ -1,0 +1,38 @@
+/*Nintendo (Sakura Momoko no UkiUki Carnival)*/
+#ifndef SAKURA_H
+#define SAKURA_H
+
+#include "Shared.h"
+
+#define SAKURA_VER_UKIUKI		1	/*Sakura Momoko no UkiUki Carnival*/
+
+enum SakuraEventTypes
+{
+	SAKURA_EVENT_UNKNOWN0 = 0,
+	SAKURA_EVENT_NOTE,
+	SAKURA_EVENT_VELOCITY,
+	SAKURA_EVENT_LEN_SHORT,
+	SAKURA_EVENT_LEN_LONG,
+	SAKURA_EVENT_WAIT_SHORT,
+	SAKURA_EVENT_WAIT_LONG,
+	SAKURA_EVENT_NOP,
+	SAKURA_EVENT_TEMPO,
+	SAKURA_EVENT_PROGRAM,
+	SAKURA_EVENT_BANK,
+	SAKURA_EVENT_PAN,
+	SAKURA_EVENT_BEND,
+	SAKURA_EVENT_VOL,
+	SAKURA_EVENT_LOOP_START,
+	SAKURA_EVENT_LOOP_END,
+	SAKURA_EVENT_END,
+};
+
+unsigned int SAKURA_NOTE_MIN;
+unsigned int SAKURA_NOTE_MAX;
+unsigned int SAKURA_NOTE_LEN_MIN;
+unsigned int SAKURA_NOTE_LEN_MAX;
+
+/*Function prototypes*/
+int SakuraProc(const ConvContext* ctx);
+
+#endif

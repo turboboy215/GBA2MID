@@ -26,7 +26,8 @@ static const char* engineNames[ENGINE_COUNT] =
 static int engine_is_specified(EngineID engine)
 {
 	return engine == ENGINE_MP2K || engine == ENGINE_MOD ||
-		engine == ENGINE_PCM || engine == ENGINE_MVDK || engine == ENGINE_KCEO || engine == ENGINE_SMF;
+		engine == ENGINE_PCM || engine == ENGINE_MVDK || engine == ENGINE_KCEO || engine == ENGINE_SMF ||
+		engine == ENGINE_SMA || engine == ENGINE_POLARIUM || engine == ENGINE_SAKURA;
 }
 
 static const char* mp2kVariantNames[] = { "m4a", "neo", "neo-c9", "bitgen", "sennen" };
@@ -703,6 +704,78 @@ static int parse_smf(const struct xml_node* node, GLProgram* program, int lenien
 	return 1;
 }
 
+static int parse_sma(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name", "table", NULL };
+
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "SMA programs have no child elements; ignored");
+	program->smaVersion = 2;
+	if (program->variant != NULL)
+	{
+		if (strcmp(program->variant, "sma2") == 0)
+			program->smaVersion = 1;
+		else
+		{
+			load_warning(node, "unknown SMA variant \"%s\"; program skipped", program->variant);
+			if (program->skip == SKIP_NONE)
+				program->skip = SKIP_BAD_VARIANT;
+		}
+	}
+	return number_attribute(node, "table", 1, lenient, &program->table, NULL);
+}
+
+static int parse_polarium(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name", "table", "songs", "entries", NULL };
+
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "POLARIUM programs have no child elements; ignored");
+	program->polariumVersion = 1;
+	if (program->variant != NULL)
+	{
+		if (strcmp(program->variant, "digidrive") == 0)
+			program->polariumVersion = 2;
+		else
+		{
+			load_warning(node, "unknown POLARIUM variant \"%s\"; program skipped", program->variant);
+			if (program->skip == SKIP_NONE)
+				program->skip = SKIP_BAD_VARIANT;
+		}
+	}
+	return number_attribute(node, "table", 1, lenient, &program->table, NULL) &&
+		number_attribute(node, "songs", 1, lenient, &program->songTable, NULL) &&
+		number_attribute(node, "entries", 1, lenient, &program->entries, NULL);
+}
+
+static int parse_sakura(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name", "table", "entries",
+		"instruments", "drumInsts", "drumKits", "envelopes", "samples", "numSamples", "waves", "noise", NULL };
+
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "SAKURA programs have no child elements; ignored");
+	if (program->variant != NULL)
+	{
+		load_warning(node, "unknown SAKURA variant \"%s\"; program skipped", program->variant);
+		if (program->skip == SKIP_NONE)
+			program->skip = SKIP_BAD_VARIANT;
+	}
+	return number_attribute(node, "table", 1, lenient, &program->table, NULL) &&
+		number_attribute(node, "entries", 1, lenient, &program->entries, NULL) &&
+		number_attribute(node, "instruments", 1, lenient, &program->instruments, NULL) &&
+		number_attribute(node, "drumInsts", 1, lenient, &program->drumInsts, NULL) &&
+		number_attribute(node, "drumKits", 1, lenient, &program->drumKits, NULL) &&
+		number_attribute(node, "envelopes", 1, lenient, &program->volEnvs, NULL) &&
+		number_attribute(node, "samples", 1, lenient, &program->sampleBase, NULL) &&
+		number_attribute(node, "numSamples", 1, lenient, &program->numSamples2, NULL) &&
+		number_attribute(node, "waves", 1, lenient, &program->waves, NULL) &&
+		number_attribute(node, "noise", 1, lenient, &program->noiseTable, NULL);
+}
+
 static int parse_kceo(const struct xml_node* node, GLProgram* program, int lenient)
 {
 	static const char* const known[] = { "id", "engine", "variant", "name",
@@ -844,6 +917,9 @@ static int parse_program(const struct xml_node* node, GLProgram* program, int le
 	case ENGINE_MVDK:	return parse_mvdk(node, program, lenient);
 	case ENGINE_KCEO:	return parse_kceo(node, program, lenient);
 	case ENGINE_SMF:	return parse_smf(node, program, lenient);
+	case ENGINE_SMA:	return parse_sma(node, program, lenient);
+	case ENGINE_POLARIUM:	return parse_polarium(node, program, lenient);
+	case ENGINE_SAKURA:	return parse_sakura(node, program, lenient);
 	default:			return 1;
 	}
 }
@@ -1521,6 +1597,29 @@ static int check_program(const GLRom* rom, const GLPart* part, const GLProgram* 
 			program->numBanks * 4);
 		break;
 
+	case ENGINE_SMA:
+		ok &= check_range(rom, part, regions, count, program->line, "sound configuration", program->table, 28);
+		break;
+
+	case ENGINE_POLARIUM:
+		ok &= check_range(rom, part, regions, count, program->line, "event handlers", program->table, 44);
+		ok &= check_range(rom, part, regions, count, program->line, "song table", program->songTable,
+			program->entries * 16);
+		break;
+
+	case ENGINE_SAKURA:
+		ok &= check_range(rom, part, regions, count, program->line, "song table", program->table,
+			program->entries * 52 + 8);
+		ok &= check_range(rom, part, regions, count, program->line, "instrument banks", program->instruments, 12 * 512);
+		ok &= check_range(rom, part, regions, count, program->line, "drum instruments", program->drumInsts, 96);
+		ok &= check_range(rom, part, regions, count, program->line, "drum kits", program->drumKits, 24);
+		ok &= check_range(rom, part, regions, count, program->line, "envelopes", program->volEnvs, 4);
+		ok &= check_range(rom, part, regions, count, program->line, "samples", program->sampleBase,
+			program->numSamples2 * 4);
+		ok &= check_range(rom, part, regions, count, program->line, "waves", program->waves, 16);
+		ok &= check_range(rom, part, regions, count, program->line, "noise", program->noiseTable, 36);
+		break;
+
 	case ENGINE_KCEO:
 		ok &= check_range(rom, part, regions, count, program->line, "song table", program->table,
 			program->entries * 32);
@@ -1867,6 +1966,24 @@ void gamelist_print_rom(const GLRom* rom)
 				printf(", song table 0x%08lX, %lu entries, %lu instrument bank(s) at 0x%08lX\n",
 					(unsigned long)program->table, (unsigned long)program->entries, (unsigned long)program->numBanks,
 					(unsigned long)program->banks);
+				break;
+
+			case ENGINE_SMA:
+				printf(", sound configuration 0x%08lX%s\n", (unsigned long)program->table,
+					program->smaVersion == 1 ? " (SMA2 build)" : "");
+				break;
+
+			case ENGINE_POLARIUM:
+				printf(", event handlers 0x%08lX, song table 0x%08lX, %lu entries%s\n", (unsigned long)program->table,
+					(unsigned long)program->songTable, (unsigned long)program->entries,
+					program->polariumVersion == 2 ? " (Digidrive build)" : "");
+				break;
+
+			case ENGINE_SAKURA:
+				printf(", song table 0x%08lX, %lu entries, instruments 0x%08lX, %lu samples at 0x%08lX\n",
+					(unsigned long)program->table, (unsigned long)program->entries,
+					(unsigned long)program->instruments, (unsigned long)program->numSamples2,
+					(unsigned long)program->sampleBase);
 				break;
 
 			case ENGINE_KCEO:

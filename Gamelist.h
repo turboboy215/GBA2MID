@@ -143,6 +143,22 @@ typedef struct
 	uint32_t sceneSizes;
 	uint32_t numSceneSamples;
 	uint32_t sceneSamples[16];
+
+	/*engine="SMA" (Nintendo R&D2: Super Mario Advance 2-4, A Link to the Past): table = the sound
+	  configuration passed to the driver's init*/
+	int smaVersion;		/*1: variant="sma2" (the SMA2 driver build); 2: the later builds*/
+
+	/*engine="POLARIUM" (Polarium Advance, Tsuukin Hitofude, Digidrive): table = the event-handler table
+	  (the instrument tables follow it), songTable/entries = the song table ("songs")*/
+	int polariumVersion;	/*1: Polarium build; 2: variant="digidrive"*/
+
+	/*engine="SAKURA" (Sakura Momoko no UkiUki Carnival): table/entries = the song table, instruments =
+	  the instrument banks, sampleBase ("samples") = the sample pointers, waves = the PSG waves*/
+	uint32_t drumInsts;		/*drum instruments (12 per set)*/
+	uint32_t drumKits;		/*drum kits (6 octaves x {kind, bank, program, -})*/
+	uint32_t volEnvs;		/*volume envelopes (u32 each)*/
+	uint32_t noiseTable;	/*noise register values (36)*/
+	uint32_t numSamples2;	/*sample pointers ("numSamples")*/
 } GLProgram;
 
 typedef struct

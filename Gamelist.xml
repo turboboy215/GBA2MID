@@ -2375,7 +2375,7 @@
     <parts>
       <part id="1">
         <!-- Polarium/Digidrive event-list driver: handler table at 0x0808C038 -->
-        <program id="1" engine="POLARIUM" status="incomplete"/>
+        <program id="1" engine="POLARIUM" variant="digidrive" table="0x0808C038" songs="0x08A7D0E8" entries="353"/>
       </part>
     </parts>
   </rom>
@@ -4081,8 +4081,12 @@
     <rev>0</rev>
     <crc32>D97D4156</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario World">
+        <program id="1" engine="SMA" variant="sma2" table="0x081A5800"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xAD0C0">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA2 build, no echo) and sound data -->
+        <program id="1" engine="SMA" variant="sma2" table="0x02022378"/>
       </part>
     </parts>
   </rom>
@@ -14900,8 +14904,8 @@
     <crc32>5A164321</crc32>
     <parts>
       <part id="1">
-        <!-- A Link to the Past uses the Nintendo (NintSND) driver; the sheet notes Four Swords may use standard MP2K, and an m4a song table is present -->
-        <program id="1" engine="SMA" status="incomplete"/>
+        <!-- A Link to the Past uses Nintendo's SMA driver (sound configuration in table); Four Swords uses the m4a driver (program 2) -->
+        <program id="1" engine="SMA" table="0x081F986C"/>
         <program id="2" engine="MP2K" variant="m4a" table="0x0843F8AC" entries="545"/>
       </part>
     </parts>
@@ -14913,8 +14917,8 @@
     <crc32>8E91CD13</crc32>
     <parts>
       <part id="1">
-        <!-- A Link to the Past uses the Nintendo (NintSND) driver; the sheet notes Four Swords may use standard MP2K, and an m4a song table is present -->
-        <program id="1" engine="SMA" status="incomplete"/>
+        <!-- A Link to the Past uses Nintendo's SMA driver (sound configuration in table); Four Swords uses the m4a driver (program 2) -->
+        <program id="1" engine="SMA" table="0x08198C30"/>
         <program id="2" engine="MP2K" variant="m4a" table="0x083C3BBC" entries="545"/>
       </part>
     </parts>
@@ -14926,8 +14930,8 @@
     <crc32>81E42BEE</crc32>
     <parts>
       <part id="1">
-        <!-- A Link to the Past uses the Nintendo (NintSND) driver; the sheet notes Four Swords may use standard MP2K, and an m4a song table is present -->
-        <program id="1" engine="SMA" status="incomplete"/>
+        <!-- A Link to the Past uses Nintendo's SMA driver (sound configuration in table); Four Swords uses the m4a driver (program 2) -->
+        <program id="1" engine="SMA" table="0x0819761C"/>
         <program id="2" engine="MP2K" variant="m4a" table="0x083E7A54" entries="545"/>
       </part>
     </parts>
@@ -16675,7 +16679,7 @@
     <parts>
       <part id="1">
         <!-- Nintendo Software Technology XM-style driver (mvdk_technical_reference.md). Each address is the table's count word; U and J were found by matching the E tables -->
-        <program id="1" engine="MVDK" status="incomplete" songTable="0x08DDD85C" sfxTable="0x08B92E20" instruments="0x08F035BC"/>
+        <program id="1" engine="MVDK" songTable="0x08DDD85C" sfxTable="0x08B92E20" instruments="0x08F035BC"/>
       </part>
     </parts>
   </rom>
@@ -16687,7 +16691,7 @@
     <parts>
       <part id="1">
         <!-- Nintendo Software Technology XM-style driver (mvdk_technical_reference.md). Each address is the table's count word; U and J were found by matching the E tables -->
-        <program id="1" engine="MVDK" status="incomplete" songTable="0x08D8CBA0" sfxTable="0x08B42164" instruments="0x08ED1924"/>
+        <program id="1" engine="MVDK" songTable="0x08D8CBA0" sfxTable="0x08B42164" instruments="0x08ED1924"/>
       </part>
     </parts>
   </rom>
@@ -16699,7 +16703,7 @@
     <parts>
       <part id="1">
         <!-- Nintendo Software Technology XM-style driver (mvdk_technical_reference.md). Each address is the table's count word; U and J were found by matching the E tables -->
-        <program id="1" engine="MVDK" status="incomplete" songTable="0x08D7B10C" sfxTable="0x08B3A4DC" instruments="0x08EBFE90"/>
+        <program id="1" engine="MVDK" songTable="0x08D7B10C" sfxTable="0x08B3A4DC" instruments="0x08EBFE90"/>
       </part>
     </parts>
   </rom>
@@ -21975,7 +21979,7 @@
     <parts>
       <part id="1">
         <!-- Polarium/Digidrive event-list driver: handler table at 0x081EBEAC -->
-        <program id="1" engine="POLARIUM" status="incomplete"/>
+        <program id="1" engine="POLARIUM" table="0x081EBEAC" songs="0x083996B8" entries="63"/>
       </part>
     </parts>
   </rom>
@@ -21987,7 +21991,7 @@
     <parts>
       <part id="1">
         <!-- Polarium/Digidrive event-list driver: handler table at 0x081115DC -->
-        <program id="1" engine="POLARIUM" status="incomplete"/>
+        <program id="1" engine="POLARIUM" table="0x081115DC" songs="0x082BEC34" entries="63"/>
       </part>
     </parts>
   </rom>
@@ -23860,7 +23864,7 @@
     <parts>
       <part id="1">
         <!-- Nintendo non-standard driver (see Research/Disassembly Audio/GBA/Nintendo/Sakura Momoko no Ukiuki Carnival) -->
-        <program id="1" engine="SAKURA" status="incomplete"/>
+        <program id="1" engine="SAKURA" table="0x0803AFA8" entries="200" instruments="0x08038F50" drumInsts="0x0803A750" drumKits="0x0803AB90" envelopes="0x0803AA50" samples="0x0803AC38" numSamples="212" waves="0x0803AF88" noise="0x08038C1C"/>
       </part>
     </parts>
   </rom>
@@ -27697,8 +27701,12 @@
     <rev>0</rev>
     <crc32>901CE373</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario World">
+        <program id="1" engine="SMA" variant="sma2" table="0x08164D14"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xAC504">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA2 build, no echo) and sound data -->
+        <program id="1" engine="SMA" variant="sma2" table="0x020224B8"/>
       </part>
     </parts>
   </rom>
@@ -27708,8 +27716,12 @@
     <rev>0</rev>
     <crc32>FCFEF343</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario World">
+        <program id="1" engine="SMA" variant="sma2" table="0x081B3EE4"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xAD9C8">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA2 build, no echo) and sound data -->
+        <program id="1" engine="SMA" variant="sma2" table="0x020223E4"/>
       </part>
     </parts>
   </rom>
@@ -27719,8 +27731,12 @@
     <rev>0</rev>
     <crc32>5206880A</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario World">
+        <program id="1" engine="SMA" variant="sma2" table="0x08177044"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xACDD0">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA2 build, no echo) and sound data -->
+        <program id="1" engine="SMA" variant="sma2" table="0x02022418"/>
       </part>
     </parts>
   </rom>
@@ -27730,8 +27746,12 @@
     <rev>0</rev>
     <crc32>639E9D3B</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Yoshi&apos;s Island">
+        <program id="1" engine="SMA" table="0x083A7810"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0x13F8CC">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA2 build, no echo) and sound data -->
+        <program id="1" engine="SMA" variant="sma2" table="0x02022404"/>
       </part>
     </parts>
   </rom>
@@ -27741,8 +27761,12 @@
     <rev>0</rev>
     <crc32>26321120</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Yoshi&apos;s Island">
+        <program id="1" engine="SMA" table="0x08305694"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0x13CA6C">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA2 build, no echo) and sound data -->
+        <program id="1" engine="SMA" variant="sma2" table="0x02022494"/>
       </part>
     </parts>
   </rom>
@@ -27752,8 +27776,12 @@
     <rev>0</rev>
     <crc32>40A48276</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Yoshi&apos;s Island">
+        <program id="1" engine="SMA" table="0x083077C4"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0x13CD44">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA2 build, no echo) and sound data -->
+        <program id="1" engine="SMA" variant="sma2" table="0x02022414"/>
       </part>
     </parts>
   </rom>
@@ -27763,8 +27791,12 @@
     <rev>0</rev>
     <crc32>F3C87306</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario Bros. 3">
+        <program id="1" engine="SMA" table="0x082637E8"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xF4778">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA4 build, no echo) and sound data -->
+        <program id="1" engine="SMA" table="0x0202270C"/>
       </part>
     </parts>
   </rom>
@@ -27774,8 +27806,12 @@
     <rev>1</rev>
     <crc32>5A676424</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario Bros. 3">
+        <program id="1" engine="SMA" table="0x08263290"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xF5E30">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA4 build, no echo) and sound data -->
+        <program id="1" engine="SMA" table="0x02022514"/>
       </part>
     </parts>
   </rom>
@@ -27785,8 +27821,12 @@
     <rev>2</rev>
     <crc32>7B1A4C22</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario Bros. 3">
+        <program id="1" engine="SMA" table="0x0826391C"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xF63DC">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA4 build, no echo) and sound data -->
+        <program id="1" engine="SMA" table="0x02022514"/>
       </part>
     </parts>
   </rom>
@@ -27796,8 +27836,12 @@
     <rev>0</rev>
     <crc32>37141F32</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario Bros. 3">
+        <program id="1" engine="SMA" table="0x083084BC"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xF9E10">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA4 build, no echo) and sound data -->
+        <program id="1" engine="SMA" table="0x0202246C"/>
       </part>
     </parts>
   </rom>
@@ -27807,8 +27851,12 @@
     <rev>1</rev>
     <crc32>8D84ACFC</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario Bros. 3">
+        <program id="1" engine="SMA" table="0x08308AB8"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xFA378">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA4 build, no echo) and sound data -->
+        <program id="1" engine="SMA" table="0x0202246C"/>
       </part>
     </parts>
   </rom>
@@ -27818,8 +27866,12 @@
     <rev>0</rev>
     <crc32>A44BA79F</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario Bros. 3">
+        <program id="1" engine="SMA" table="0x082630C0"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xF60FC">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA4 build, no echo) and sound data -->
+        <program id="1" engine="SMA" table="0x0202247C"/>
       </part>
     </parts>
   </rom>
@@ -27829,8 +27881,12 @@
     <rev>1</rev>
     <crc32>88DAB27F</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Super Mario Bros. 3">
+        <program id="1" engine="SMA" table="0x08263C8C"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0xF691C">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA4 build, no echo) and sound data -->
+        <program id="1" engine="SMA" table="0x0202247C"/>
       </part>
     </parts>
   </rom>
@@ -29957,7 +30013,7 @@
     <parts>
       <part id="1">
         <!-- Japanese release of Polarium Advance: Polarium/Digidrive event-list driver, handler table at 0x08121758 -->
-        <program id="1" engine="POLARIUM" status="incomplete"/>
+        <program id="1" engine="POLARIUM" table="0x08121758" songs="0x082C831C" entries="63"/>
       </part>
     </parts>
   </rom>
@@ -31578,8 +31634,12 @@
     <rev>0</rev>
     <crc32>9C32A829</crc32>
     <parts>
-      <part id="1">
-        <program id="1" engine="SMA" status="incomplete"/>
+      <part id="1" name="Yoshi&apos;s Island">
+        <program id="1" engine="SMA" table="0x08309904"/>
+      </part>
+      <part id="2" name="Mario Bros. (multiboot)" type="multiboot" fileOfs="0x13D760">
+        <!-- the Mario Bros. link-play image sent to other GBAs: its own copy of the driver (SMA2 build, no echo) and sound data -->
+        <program id="1" engine="SMA" variant="sma2" table="0x02022324"/>
       </part>
     </parts>
   </rom>

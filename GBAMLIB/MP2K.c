@@ -1,4 +1,4 @@
-/*AGB MediaPlayer 2000 (M4A) (Nintendo/Smash)*/
+/*AGB MediaPlayer2000 (M4A) (Nintendo/Smash)*/
 #include "pch.h"
 #include <stdlib.h>
 #include <stdio.h>

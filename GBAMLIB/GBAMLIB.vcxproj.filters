@@ -24,6 +24,18 @@
     <ClInclude Include="KCEO.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="NintSMA.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Polarium.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Sakura.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MVSDK.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
     <ClInclude Include="SMF.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -45,6 +57,18 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="KCEO.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="NintSMA.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Polarium.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Sakura.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MVSDK.c">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="SMF.c">

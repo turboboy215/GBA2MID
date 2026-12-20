@@ -44,6 +44,7 @@ typedef enum
 	PCM_S8,
 	PCM_U8,
 	PCM_ADPCM,
+	PCM_M4A,			/*addr is an m4a WaveData header {type, rate*1024, loop start, size}; len and rate come from it*/
 	PCM_FORMAT_NONE = -1
 } PCMFormat;
 
@@ -159,6 +160,14 @@ typedef struct
 	uint32_t volEnvs;		/*volume envelopes (u32 each)*/
 	uint32_t noiseTable;	/*noise register values (36)*/
 	uint32_t numSamples2;	/*sample pointers ("numSamples")*/
+
+	/*engine="MUSYX" (Factor 5): table = the sound project (its header starts 20 00 00 00)*/
+
+	/*engine="ALPHADREAM" (Hamtaro, Mario & Luigi, Happy Trump 20): table/entries = the song table,
+	  sfxTable/sfxEntries = the sound effect table, instruments = the instrument table, sampleBase
+	  ("samples")/numSamples2 ("numSamples") = the sample table*/
+	int alphaDrmVersion;	/*1: variant="htrr" (rev A); 2: variant="hthhg" (rev B); 3: the Mario & Luigi build (rev C)*/
+	uint32_t sfxEntries;
 } GLProgram;
 
 typedef struct

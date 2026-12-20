@@ -30,10 +30,19 @@
     <ClInclude Include="Polarium.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="AlphaDrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MusyX.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
     <ClInclude Include="Sakura.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="MVSDK.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PCM.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="SMF.h">
@@ -65,10 +74,19 @@
     <ClCompile Include="Polarium.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="AlphaDrm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MusyX.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="Sakura.c">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="MVSDK.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PCM.c">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="SMF.c">

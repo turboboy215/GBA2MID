@@ -157,12 +157,15 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="AlphaDrm.h" />
+    <ClInclude Include="MusyX.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="KCEO.h" />
     <ClInclude Include="NintSMA.h" />
     <ClInclude Include="Polarium.h" />
     <ClInclude Include="Sakura.h" />
     <ClInclude Include="MVSDK.h" />
+    <ClInclude Include="PCM.h" />
     <ClInclude Include="SMF.h" />
     <ClInclude Include="MOD.h" />
     <ClInclude Include="MP2K.h" />
@@ -172,11 +175,14 @@
     <ClInclude Include="Shared.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="AlphaDrm.c" />
+    <ClCompile Include="MusyX.c" />
     <ClCompile Include="KCEO.c" />
     <ClCompile Include="NintSMA.c" />
     <ClCompile Include="Polarium.c" />
     <ClCompile Include="Sakura.c" />
     <ClCompile Include="MVSDK.c" />
+    <ClCompile Include="PCM.c" />
     <ClCompile Include="SMF.c" />
     <ClCompile Include="MOD.c" />
     <ClCompile Include="MP2K.c" />

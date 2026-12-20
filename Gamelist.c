@@ -27,7 +27,7 @@ static int engine_is_specified(EngineID engine)
 {
 	return engine == ENGINE_MP2K || engine == ENGINE_MOD ||
 		engine == ENGINE_PCM || engine == ENGINE_MVDK || engine == ENGINE_KCEO || engine == ENGINE_SMF ||
-		engine == ENGINE_SMA || engine == ENGINE_POLARIUM || engine == ENGINE_SAKURA;
+		engine == ENGINE_SMA || engine == ENGINE_POLARIUM || engine == ENGINE_SAKURA || engine == ENGINE_ALPHADREAM || engine == ENGINE_MUSYX;
 }
 
 static const char* mp2kVariantNames[] = { "m4a", "neo", "neo-c9", "bitgen", "sennen" };
@@ -578,6 +578,7 @@ static int parse_pcm(const struct xml_node* node, GLProgram* program, int lenien
 		const char* format;
 		int hasStart;
 		int hasEnd;
+		int isM4A;
 		GLSample* sample;
 
 		if (strcmp(xml_node_tag(child), "sample") != 0)
@@ -596,9 +597,11 @@ static int parse_pcm(const struct xml_node* node, GLProgram* program, int lenien
 		sample->line = xml_node_line(child);
 		sample->format = PCM_FORMAT_NONE;
 
+		format = xml_node_attribute(child, "format");
+		isM4A = format != NULL && strcmp(format, "m4a") == 0;		/*len and rate come from the header*/
 		if (!number_attribute(child, "addr", 1, lenient, &sample->addr, NULL) ||
-			!number_attribute(child, "len", 1, lenient, &sample->len, NULL) ||
-			!number_attribute(child, "rate", 1, lenient, &sample->rate, NULL) ||
+			!number_attribute(child, "len", !isM4A, lenient, &sample->len, NULL) ||
+			!number_attribute(child, "rate", !isM4A, lenient, &sample->rate, NULL) ||
 			!number_attribute(child, "blockSize", 0, lenient, &sample->blockSize, &sample->hasBlockSize) ||
 			!number_attribute(child, "loopStart", 0, lenient, &sample->loopStart, &hasStart) ||
 			!number_attribute(child, "loopEnd", 0, lenient, &sample->loopEnd, &hasEnd) ||
@@ -606,7 +609,6 @@ static int parse_pcm(const struct xml_node* node, GLProgram* program, int lenien
 			!string_attribute(child, "name", &sample->name))
 			return 0;
 
-		format = xml_node_attribute(child, "format");
 		if (format == NULL)
 		{
 			if (!lenient)
@@ -621,9 +623,11 @@ static int parse_pcm(const struct xml_node* node, GLProgram* program, int lenien
 			sample->format = PCM_U8;
 		else if (strcmp(format, "adpcm") == 0)
 			sample->format = PCM_ADPCM;
+		else if (strcmp(format, "m4a") == 0)
+			sample->format = PCM_M4A;
 		else
 		{
-			load_error(child, "unknown format=\"%s\" (s8, u8 or adpcm)", format);
+			load_error(child, "unknown format=\"%s\" (s8, u8, adpcm or m4a)", format);
 			return 0;
 		}
 
@@ -776,6 +780,53 @@ static int parse_sakura(const struct xml_node* node, GLProgram* program, int len
 		number_attribute(node, "noise", 1, lenient, &program->noiseTable, NULL);
 }
 
+static int parse_alphadream(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name", "table", "entries",
+		"sfxTable", "sfxEntries", "instruments", "samples", "numSamples", NULL };
+
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "ALPHADREAM programs have no child elements; ignored");
+	program->alphaDrmVersion = 3;
+	if (program->variant != NULL)
+	{
+		if (strcmp(program->variant, "htrr") == 0)
+			program->alphaDrmVersion = 1;
+		else if (strcmp(program->variant, "hthhg") == 0)
+			program->alphaDrmVersion = 2;
+		else
+		{
+			load_warning(node, "unknown ALPHADREAM variant \"%s\"; program skipped", program->variant);
+			if (program->skip == SKIP_NONE)
+				program->skip = SKIP_BAD_VARIANT;
+		}
+	}
+	return number_attribute(node, "table", 1, lenient, &program->table, NULL) &&
+		number_attribute(node, "entries", 1, lenient, &program->entries, NULL) &&
+		number_attribute(node, "sfxTable", 0, lenient, &program->sfxTable, NULL) &&
+		number_attribute(node, "sfxEntries", 0, lenient, &program->sfxEntries, NULL) &&
+		number_attribute(node, "instruments", 1, lenient, &program->instruments, NULL) &&
+		number_attribute(node, "samples", 1, lenient, &program->sampleBase, NULL) &&
+		number_attribute(node, "numSamples", 1, lenient, &program->numSamples2, NULL);
+}
+
+static int parse_musyx(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name", "table", NULL };
+
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "MUSYX programs have no child elements; ignored");
+	if (program->variant != NULL)
+	{
+		load_warning(node, "unknown MUSYX variant \"%s\"; program skipped", program->variant);
+		if (program->skip == SKIP_NONE)
+			program->skip = SKIP_BAD_VARIANT;
+	}
+	return number_attribute(node, "table", 1, lenient, &program->table, NULL);
+}
+
 static int parse_kceo(const struct xml_node* node, GLProgram* program, int lenient)
 {
 	static const char* const known[] = { "id", "engine", "variant", "name",
@@ -920,6 +971,8 @@ static int parse_program(const struct xml_node* node, GLProgram* program, int le
 	case ENGINE_SMA:	return parse_sma(node, program, lenient);
 	case ENGINE_POLARIUM:	return parse_polarium(node, program, lenient);
 	case ENGINE_SAKURA:	return parse_sakura(node, program, lenient);
+	case ENGINE_ALPHADREAM:	return parse_alphadream(node, program, lenient);
+	case ENGINE_MUSYX:	return parse_musyx(node, program, lenient);
 	default:			return 1;
 	}
 }
@@ -1581,7 +1634,7 @@ static int check_program(const GLRom* rom, const GLPart* part, const GLProgram* 
 	case ENGINE_PCM:
 		for (i = 0; i < program->numSamples; i++)
 			ok &= check_range(rom, part, regions, count, program->samples[i].line, "sample",
-				program->samples[i].addr, program->samples[i].len);
+				program->samples[i].addr, program->samples[i].format == PCM_M4A ? 16 : program->samples[i].len);
 		break;
 
 	case ENGINE_MVDK:
@@ -1618,6 +1671,21 @@ static int check_program(const GLRom* rom, const GLPart* part, const GLProgram* 
 			program->numSamples2 * 4);
 		ok &= check_range(rom, part, regions, count, program->line, "waves", program->waves, 16);
 		ok &= check_range(rom, part, regions, count, program->line, "noise", program->noiseTable, 36);
+		break;
+
+	case ENGINE_ALPHADREAM:
+		ok &= check_range(rom, part, regions, count, program->line, "song table", program->table,
+			program->entries * 4);
+		if (program->sfxEntries > 0)
+			ok &= check_range(rom, part, regions, count, program->line, "sfx table", program->sfxTable,
+				program->sfxEntries * 4);
+		ok &= check_range(rom, part, regions, count, program->line, "instruments", program->instruments, 4);
+		ok &= check_range(rom, part, regions, count, program->line, "samples", program->sampleBase,
+			program->numSamples2 * 4);
+		break;
+
+	case ENGINE_MUSYX:
+		ok &= check_range(rom, part, regions, count, program->line, "project", program->table, 0x24);
 		break;
 
 	case ENGINE_KCEO:
@@ -1942,7 +2010,7 @@ void gamelist_print_rom(const GLRom* rom)
 				for (j = 0; j < program->numSamples; j++)
 				{
 					const GLSample* sample = &program->samples[j];
-					static const char* formats[] = { "s8", "u8", "adpcm" };
+					static const char* formats[] = { "s8", "u8", "adpcm", "m4a" };
 
 					printf("      Sample 0x%08lX, 0x%lX bytes, %lu Hz, %s",
 						(unsigned long)sample->addr, (unsigned long)sample->len, (unsigned long)sample->rate,
@@ -1984,6 +2052,18 @@ void gamelist_print_rom(const GLRom* rom)
 					(unsigned long)program->table, (unsigned long)program->entries,
 					(unsigned long)program->instruments, (unsigned long)program->numSamples2,
 					(unsigned long)program->sampleBase);
+				break;
+
+			case ENGINE_ALPHADREAM:
+				printf(", song table 0x%08lX, %lu entries, SFX table 0x%08lX, %lu entries, instruments 0x%08lX, %lu samples at 0x%08lX%s\n",
+					(unsigned long)program->table, (unsigned long)program->entries, (unsigned long)program->sfxTable,
+					(unsigned long)program->sfxEntries, (unsigned long)program->instruments,
+					(unsigned long)program->numSamples2, (unsigned long)program->sampleBase,
+					program->alphaDrmVersion == 1 ? " (rev A)" : program->alphaDrmVersion == 2 ? " (rev B)" : "");
+				break;
+
+			case ENGINE_MUSYX:
+				printf(", project 0x%08lX\n", (unsigned long)program->table);
 				break;
 
 			case ENGINE_KCEO:

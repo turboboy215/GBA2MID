@@ -24,8 +24,11 @@ static unsigned long addrSize;		/*size of the multiboot image*/
 #include "SMF.h"
 #include "NintSMA.h"
 #include "Polarium.h"
+#include "AlphaDrm.h"
+#include "MusyX.h"
 #include "Sakura.h"
 #include "MVSDK.h"
+#include "PCM.h"
 
 /*Open an output file for writing. A path over Windows' 260-character limit (long game names
   used twice, as folder and SoundFont name) is retried as an extended-length \\?\ path*/
@@ -72,8 +75,11 @@ static const EngineProc engineProcs[ENGINE_COUNT] =
 	[ENGINE_SMF] = SMFProc,
 	[ENGINE_SMA] = NintSMAProc,
 	[ENGINE_POLARIUM] = PolariumProc,
+	[ENGINE_ALPHADREAM] = AlphaDrmProc,
+	[ENGINE_MUSYX] = MusyXProc,
 	[ENGINE_SAKURA] = SakuraProc,
 	[ENGINE_MVDK] = MVSDKProc,
+	[ENGINE_PCM] = PCMProc,
 };
 
 static int ConvertMultiboot(ConvContext* ctx, EngineProc proc);

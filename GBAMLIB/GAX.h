@@ -1,3 +1,4 @@
+/*GAX (Shin'en)*/
 /*Shin'en GAX Sound Engine (v1.99 - 3.05A): Iridion 3D/II, Jazz Jackrabbit, Finding Nemo, Shark Tale...*/
 #ifndef GAX_H
 #define GAX_H

@@ -1,3 +1,4 @@
+/*GAX (Shin'en)*/
 /*Shin'en GAX Sound Engine (v1.99d - 3.05A)
 
   Songs are found by their structure (no table): GAX 3 songs by their 0xC8-byte header, GAX 2

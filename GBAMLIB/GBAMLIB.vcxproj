@@ -162,6 +162,7 @@
     <ClInclude Include="GAX.h" />
     <ClInclude Include="ARMCPU.h" />
     <ClInclude Include="KHStream.h" />
+    <ClInclude Include="Krawall.h" />
     <ClInclude Include="MusyX.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="KCEO.h" />
@@ -184,6 +185,7 @@
     <ClCompile Include="GAX.c" />
     <ClCompile Include="ARMCPU.c" />
     <ClCompile Include="KHStream.c" />
+    <ClCompile Include="Krawall.c" />
     <ClCompile Include="MusyX.c" />
     <ClCompile Include="KCEO.c" />
     <ClCompile Include="NintSMA.c" />

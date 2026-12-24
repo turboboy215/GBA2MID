@@ -2204,6 +2204,35 @@ static int DumpSamples(unsigned long smpTab, const char* dir)
 	return n;
 }
 
+/*A wave table with no song that uses it (an engine left in a game with its samples, but no music):
+  {0, 0}, then at least 8 {pointer, length} entries, each wave right after the one before it*/
+static unsigned long FindLoneWaveTable(void)
+{
+	unsigned long o, best = 0;
+	int bestN = 0;
+	for (o = (regStart + 3) & ~3UL; o + 16 <= regEnd; o += 4)
+	{
+		int n = 0;
+		unsigned long k = o + 8;
+		if (U32(o) != 0 || U32(o + 4) != 0)
+			continue;
+		while (Ok(k, 16) && IsPtr(U32(k)) && U32(k + 4) > 0 && U32(k + 4) < 0x100000 &&
+			(!IsPtr(U32(k + 8)) || U32(k + 8) == U32(k) + U32(k + 4)) && Ok(Off(U32(k)), U32(k + 4)))
+		{
+			n++;
+			if (!IsPtr(U32(k + 8)))
+				break;
+			k += 8;
+		}
+		if (n > bestN)
+		{
+			bestN = n;
+			best = o;
+		}
+	}
+	return bestN >= 8 ? best : 0;
+}
+
 int GAXProc(const ConvContext* ctx)
 {
 	GaxSong banks[16];
@@ -2238,7 +2267,15 @@ int GAXProc(const ConvContext* ctx)
 	numBanks = FindFxBanks(banks, 16);
 	printf("%d song(s), %d effect bank(s)\n", numSongs, numBanks);
 	if (numSongs == 0)
-		return 0;
+	{
+		unsigned long t = FindLoneWaveTable();
+		if (t == 0)
+			return 0;
+		snprintf(path, sizeof(path), "%s/samples", ctx->outPath);
+		smps = DumpSamples(t, path);
+		printf("No songs; wave table at 0x%08lX: %d sample(s)\n", OfsToPtr(t), smps);
+		return smps > 0 ? 1 : 0;
+	}
 
 	renders = (RenderEntry*)calloc(GAX_MAX_RENDERS, sizeof(RenderEntry));
 	if (renders == NULL)

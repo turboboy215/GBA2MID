@@ -27,7 +27,7 @@ static int engine_is_specified(EngineID engine)
 {
 	return engine == ENGINE_MP2K || engine == ENGINE_MOD ||
 		engine == ENGINE_PCM || engine == ENGINE_MVDK || engine == ENGINE_KCEO || engine == ENGINE_SMF ||
-		engine == ENGINE_SMA || engine == ENGINE_POLARIUM || engine == ENGINE_SAKURA || engine == ENGINE_ALPHADREAM || engine == ENGINE_MUSYX || engine == ENGINE_RARE || engine == ENGINE_GAX || engine == ENGINE_KHSTREAM;
+		engine == ENGINE_SMA || engine == ENGINE_POLARIUM || engine == ENGINE_SAKURA || engine == ENGINE_ALPHADREAM || engine == ENGINE_MUSYX || engine == ENGINE_RARE || engine == ENGINE_GAX || engine == ENGINE_KHSTREAM || engine == ENGINE_KRAWALL;
 }
 
 static const char* mp2kVariantNames[] = { "m4a", "neo", "neo-c9", "bitgen", "sennen" };
@@ -871,6 +871,24 @@ static int parse_gax(const struct xml_node* node, GLProgram* program, int lenien
 	return 1;
 }
 
+static int parse_krawall(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name", NULL };
+
+	(void)lenient;
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "KRAWALL programs have no child elements; ignored");
+	if (program->variant != NULL)
+	{
+		load_warning(node, "unknown KRAWALL variant \"%s\"; program skipped", program->variant);
+		if (program->skip == SKIP_NONE)
+			program->skip = SKIP_BAD_VARIANT;
+	}
+	/*modules, samples and instruments are found by their structure in the part*/
+	return 1;
+}
+
 static int parse_khstream(const struct xml_node* node, GLProgram* program, int lenient)
 {
 	static const char* const known[] = { "id", "engine", "variant", "name", "table", "decoder", "rate", NULL };
@@ -1032,6 +1050,7 @@ static int parse_program(const struct xml_node* node, GLProgram* program, int le
 	case ENGINE_RARE:	return parse_rare(node, program, lenient);
 	case ENGINE_GAX:	return parse_gax(node, program, lenient);
 	case ENGINE_KHSTREAM:	return parse_khstream(node, program, lenient);
+	case ENGINE_KRAWALL:	return parse_krawall(node, program, lenient);
 	default:			return 1;
 	}
 }
@@ -2135,6 +2154,10 @@ void gamelist_print_rom(const GLRom* rom)
 
 			case ENGINE_GAX:
 				printf(", songs found by scanning\n");
+				break;
+
+			case ENGINE_KRAWALL:
+				printf(", modules found by scanning\n");
 				break;
 
 			case ENGINE_KHSTREAM:

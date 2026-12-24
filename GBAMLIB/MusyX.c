@@ -70,6 +70,8 @@ static int numObjs, numFx, numSongs, numSmps, numAdsr;
 
 /*objects used per kind*/
 static unsigned char objUsed[KIND_COUNT][MX_MAX_OBJS];
+/*-songsf2: the object behind each preset of the current song: [kind][drum map][program], obj + 1*/
+static int songPreset[KIND_COUNT][2][128];
 
 static int Ok(unsigned long ofs, unsigned long n)
 {
@@ -986,9 +988,19 @@ static void NoteOn(MxTrack* t, unsigned long time, unsigned long end, int key, i
 	if (len == 0 || obj >= numObjs || key > 127)
 		return;
 	kind = ObjKind(obj, t->songTrk);
-	bank = kind * 4 + (obj >> 7);
-	prog = obj & 127;
-	objUsed[kind][obj] = 1;
+	if (sf2PerSong)
+	{
+		/*the song's own program number; the drum map gets the next bank*/
+		bank = kind * 4 + (t->songTrk == 9);
+		prog = t->program & 127;
+		songPreset[kind][t->songTrk == 9][prog] = obj + 1;
+	}
+	else
+	{
+		bank = kind * 4 + (obj >> 7);
+		prog = obj & 127;
+		objUsed[kind][obj] = 1;
+	}
 	if (bank != t->bank || prog != t->prog)
 	{
 		AddShort(t->trk, time, 1, 0xB0 | t->midi, 0, bank);
@@ -1636,7 +1648,7 @@ static int AddObjectZones(SF2File* sf, int obj, int kind)
 	return written;
 }
 
-static int WriteSoundFont(const char* outPath, int* numPresets)
+static int WriteSoundFont(const char* outPath, const char* fileBase, int perSong, int* numPresets)
 {
 	static const char* const kindName[KIND_COUNT] = { "Obj", "Square", "Wave", "Noise" };
 	char sfName[512], sf2Path[1100], name[32];
@@ -1645,7 +1657,9 @@ static int WriteSoundFont(const char* outPath, int* numPresets)
 	int k, o, inst, ok;
 
 	len = strlen(outPath);
-	if (len == 0 || len >= sizeof(sfName))
+	if (fileBase != NULL)
+		snprintf(sfName, sizeof(sfName), "%s", fileBase);
+	else if (len == 0 || len >= sizeof(sfName))
 		snprintf(sfName, sizeof(sfName), "soundfont");
 	else
 	{
@@ -1658,7 +1672,28 @@ static int WriteSoundFont(const char* outPath, int* numPresets)
 		return 0;
 	numSmpKeys = 0;
 	*numPresets = 0;
-	for (k = 0; k < KIND_COUNT; k++)
+	for (k = 0; perSong && k < KIND_COUNT; k++)
+	{
+		int d, p;
+		for (d = 0; d < 2; d++)
+			for (p = 0; p < 128; p++)
+			{
+				o = songPreset[k][d][p] - 1;
+				if (o < 0)
+					continue;
+				snprintf(name, sizeof(name), "%s%s %d (obj %d)", d ? "Drum " : "", k == KIND_DS ? "Prog" : kindName[k], p, o);
+				inst = SF2NewInstrument(sf, name);
+				AddObjectZones(sf, o, k);
+				if (SF2InstZoneCount(sf, inst) == 0)
+				{
+					SF2DropInstrument(sf);
+					continue;
+				}
+				SF2AddPreset(sf, name, p, k * 4 + d, inst);
+				(*numPresets)++;
+			}
+	}
+	for (k = 0; !perSong && k < KIND_COUNT; k++)
 		for (o = 0; o < numObjs; o++)
 		{
 			if (!objUsed[k][o])
@@ -1705,9 +1740,19 @@ int MusyXProc(const ConvContext* ctx)
 	{
 		int r;
 		snprintf(fileName, sizeof(fileName), "%s/song%d.mid", ctx->outPath, i + 1);
+		memset(songPreset, 0, sizeof(songPreset));
 		r = ConvertSong(i, fileName);
 		if (r > 0)
+		{
 			songs++;
+			if (sf2PerSong)
+			{
+				char base[32];
+				snprintf(base, sizeof(base), "song%d", i + 1);
+				if (!WriteSoundFont(ctx->outPath, base, 1, &presets))
+					err = 1;
+			}
+		}
 		else if (r < 0)
 			err = 1;
 	}
@@ -1741,7 +1786,8 @@ int MusyXProc(const ConvContext* ctx)
 	}
 
 	printf("MusyX: %d song(s), %d sound effect(s), %d sample(s)\n", songs, sfx, wavs);
-	if (!WriteSoundFont(ctx->outPath, &presets))
+	/*with -songsf2 this one holds only the sound effects' objects*/
+	if (!WriteSoundFont(ctx->outPath, NULL, 0, &presets))
 		err = 1;
 	return err ? -1 : (songs + sfx > 0);
 }

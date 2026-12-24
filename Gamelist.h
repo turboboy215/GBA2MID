@@ -168,6 +168,15 @@ typedef struct
 	  ("samples")/numSamples2 ("numSamples") = the sample table*/
 	int alphaDrmVersion;	/*1: variant="htrr" (rev A); 2: variant="hthhg" (rev B); 3: the Mario & Luigi build (rev C)*/
 	uint32_t sfxEntries;
+
+	/*engine="RARE" (Rare: Donkey Kong Country 1-3, Banjo, Sabre Wulf...): table/entries = the song table,
+	  sfxTable/sfxEntries = the sound effect table (instrument pointers)*/
+	int rareVersion;		/*1: variant="old" (channel in its own byte after channel commands); 2: later builds*/
+
+	/*engine="KHSTREAM" (the ending song of Kingdom Hearts: Chain of Memories): table = the stream's first
+	  frame, decoder = the game's frame decoder (Thumb: bit 0 set), rate = the playback rate in Hz*/
+	uint32_t decoder;
+	uint32_t rate;
 } GLProgram;
 
 typedef struct

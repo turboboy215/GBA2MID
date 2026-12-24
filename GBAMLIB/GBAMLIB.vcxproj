@@ -158,6 +158,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="AlphaDrm.h" />
+    <ClInclude Include="RARE.h" />
+    <ClInclude Include="GAX.h" />
+    <ClInclude Include="ARMCPU.h" />
+    <ClInclude Include="KHStream.h" />
     <ClInclude Include="MusyX.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="KCEO.h" />
@@ -176,6 +180,10 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="AlphaDrm.c" />
+    <ClCompile Include="RARE.c" />
+    <ClCompile Include="GAX.c" />
+    <ClCompile Include="ARMCPU.c" />
+    <ClCompile Include="KHStream.c" />
     <ClCompile Include="MusyX.c" />
     <ClCompile Include="KCEO.c" />
     <ClCompile Include="NintSMA.c" />

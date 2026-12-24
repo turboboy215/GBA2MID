@@ -33,6 +33,18 @@
     <ClInclude Include="AlphaDrm.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="RARE.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GAX.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ARMCPU.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="KHStream.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
     <ClInclude Include="MusyX.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -75,6 +87,18 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="AlphaDrm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RARE.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GAX.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ARMCPU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="KHStream.c">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="MusyX.c">

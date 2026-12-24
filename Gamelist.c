@@ -19,7 +19,7 @@ static const char* engineNames[ENGINE_COUNT] =
 	"KCEK", "RARE", "RADRIVER", "COOKSEY", "BROWNIE", "WEBFOOT", "GBAMODPLAY",
 	"QUICKTHUNDER", "GBASS", "FUH", "ALPHADREAM", "KCEJ", "NATSUME",
 	"ENGINESOFT", "TORUS", "CLICHE", "CHICKENSHOOT", "SOFTCREATIONS",
-	"AJGONZALEZ", "AAS", "QUINTET", "FORMULA", "NES", "BRAINSTORM", "MAPLAY1", "SCM3LT", "UBISOFT", "POCKETSTUDIOS", "VISUALIMPACT", "UGBA", "SAMPLEMANAGER", "NMOD", "SIMILIS", "SONIX", "NICKEASTRIDGE", "LUCKYCHICKEN", "UNKNOWN"
+	"AJGONZALEZ", "AAS", "QUINTET", "FORMULA", "NES", "BRAINSTORM", "MAPLAY1", "SCM3LT", "UBISOFT", "POCKETSTUDIOS", "VISUALIMPACT", "UGBA", "SAMPLEMANAGER", "NMOD", "SIMILIS", "SONIX", "NICKEASTRIDGE", "LUCKYCHICKEN", "KHSTREAM", "UNKNOWN"
 };
 
 /*Engines whose XML attributes are specified (spec 4.1)*/
@@ -27,7 +27,7 @@ static int engine_is_specified(EngineID engine)
 {
 	return engine == ENGINE_MP2K || engine == ENGINE_MOD ||
 		engine == ENGINE_PCM || engine == ENGINE_MVDK || engine == ENGINE_KCEO || engine == ENGINE_SMF ||
-		engine == ENGINE_SMA || engine == ENGINE_POLARIUM || engine == ENGINE_SAKURA || engine == ENGINE_ALPHADREAM || engine == ENGINE_MUSYX;
+		engine == ENGINE_SMA || engine == ENGINE_POLARIUM || engine == ENGINE_SAKURA || engine == ENGINE_ALPHADREAM || engine == ENGINE_MUSYX || engine == ENGINE_RARE || engine == ENGINE_GAX || engine == ENGINE_KHSTREAM;
 }
 
 static const char* mp2kVariantNames[] = { "m4a", "neo", "neo-c9", "bitgen", "sennen" };
@@ -827,6 +827,62 @@ static int parse_musyx(const struct xml_node* node, GLProgram* program, int leni
 	return number_attribute(node, "table", 1, lenient, &program->table, NULL);
 }
 
+static int parse_rare(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name", "table", "entries",
+		"sfxTable", "sfxEntries", NULL };
+
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "RARE programs have no child elements; ignored");
+	program->rareVersion = 2;
+	if (program->variant != NULL)
+	{
+		if (strcmp(program->variant, "old") == 0)
+			program->rareVersion = 1;
+		else
+		{
+			load_warning(node, "unknown RARE variant \"%s\"; program skipped", program->variant);
+			if (program->skip == SKIP_NONE)
+				program->skip = SKIP_BAD_VARIANT;
+		}
+	}
+	return number_attribute(node, "table", 1, lenient, &program->table, NULL) &&
+		number_attribute(node, "entries", 1, lenient, &program->entries, NULL) &&
+		number_attribute(node, "sfxTable", 0, lenient, &program->sfxTable, NULL) &&
+		number_attribute(node, "sfxEntries", 0, lenient, &program->sfxEntries, NULL);
+}
+
+static int parse_gax(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name", NULL };
+
+	(void)lenient;
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "GAX programs have no child elements; ignored");
+	if (program->variant != NULL)
+	{
+		load_warning(node, "unknown GAX variant \"%s\"; program skipped", program->variant);
+		if (program->skip == SKIP_NONE)
+			program->skip = SKIP_BAD_VARIANT;
+	}
+	/*songs and the effect bank are found by their structure in the part*/
+	return 1;
+}
+
+static int parse_khstream(const struct xml_node* node, GLProgram* program, int lenient)
+{
+	static const char* const known[] = { "id", "engine", "variant", "name", "table", "decoder", "rate", NULL };
+
+	check_attributes(node, known);
+	if (xml_node_children(node) > 0)
+		load_warning(node, "KHSTREAM programs have no child elements; ignored");
+	return number_attribute(node, "table", 1, lenient, &program->table, NULL) &&
+		number_attribute(node, "decoder", 1, lenient, &program->decoder, NULL) &&
+		number_attribute(node, "rate", 1, lenient, &program->rate, NULL);
+}
+
 static int parse_kceo(const struct xml_node* node, GLProgram* program, int lenient)
 {
 	static const char* const known[] = { "id", "engine", "variant", "name",
@@ -973,6 +1029,9 @@ static int parse_program(const struct xml_node* node, GLProgram* program, int le
 	case ENGINE_SAKURA:	return parse_sakura(node, program, lenient);
 	case ENGINE_ALPHADREAM:	return parse_alphadream(node, program, lenient);
 	case ENGINE_MUSYX:	return parse_musyx(node, program, lenient);
+	case ENGINE_RARE:	return parse_rare(node, program, lenient);
+	case ENGINE_GAX:	return parse_gax(node, program, lenient);
+	case ENGINE_KHSTREAM:	return parse_khstream(node, program, lenient);
 	default:			return 1;
 	}
 }
@@ -1688,6 +1747,14 @@ static int check_program(const GLRom* rom, const GLPart* part, const GLProgram* 
 		ok &= check_range(rom, part, regions, count, program->line, "project", program->table, 0x24);
 		break;
 
+	case ENGINE_RARE:
+		ok &= check_range(rom, part, regions, count, program->line, "song table", program->table,
+			program->entries * 4);
+		if (program->sfxEntries > 0)
+			ok &= check_range(rom, part, regions, count, program->line, "sfx table", program->sfxTable,
+				program->sfxEntries * 4);
+		break;
+
 	case ENGINE_KCEO:
 		ok &= check_range(rom, part, regions, count, program->line, "song table", program->table,
 			program->entries * 32);
@@ -2064,6 +2131,21 @@ void gamelist_print_rom(const GLRom* rom)
 
 			case ENGINE_MUSYX:
 				printf(", project 0x%08lX\n", (unsigned long)program->table);
+				break;
+
+			case ENGINE_GAX:
+				printf(", songs found by scanning\n");
+				break;
+
+			case ENGINE_KHSTREAM:
+				printf(", stream 0x%08lX, decoder 0x%08lX, %lu Hz\n", (unsigned long)program->table,
+					(unsigned long)program->decoder, (unsigned long)program->rate);
+				break;
+
+			case ENGINE_RARE:
+				printf(", song table 0x%08lX, %lu entries, SFX table 0x%08lX, %lu entries%s\n",
+					(unsigned long)program->table, (unsigned long)program->entries, (unsigned long)program->sfxTable,
+					(unsigned long)program->sfxEntries, program->rareVersion == 1 ? " (old build)" : "");
 				break;
 
 			case ENGINE_KCEO:

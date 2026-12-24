@@ -7,7 +7,8 @@
 #include "Shared.h"
 
 typedef struct { uint16_t oper; uint16_t amount; } Gen;
-typedef struct { uint16_t genNdx; } Bag;
+typedef struct { uint16_t genNdx, modNdx; } Bag;
+typedef struct { uint16_t src, dest; int16_t amount; uint16_t amtSrc, trans; } Mod;
 typedef struct { char name[20]; uint16_t bagNdx; } Inst;
 typedef struct { char name[20]; uint16_t program, bank, bagNdx; } Preset;
 typedef struct
@@ -26,6 +27,7 @@ struct SF2File
 	Inst* inst; size_t numInst, capInst;
 	Bag* ibag; size_t numIbag, capIbag;
 	Gen* igen; size_t numIgen, capIgen;
+	Mod* imod; size_t numImod, capImod;
 	Preset* pre; size_t numPre, capPre;
 	Bag* pbag; size_t numPbag, capPbag;
 	Gen* pgen; size_t numPgen, capPgen;
@@ -69,7 +71,7 @@ void SF2Free(SF2File* sf)
 {
 	if (sf == NULL)
 		return;
-	free(sf->data); free(sf->smp); free(sf->inst); free(sf->ibag); free(sf->igen);
+	free(sf->data); free(sf->smp); free(sf->inst); free(sf->ibag); free(sf->igen); free(sf->imod);
 	free(sf->pre); free(sf->pbag); free(sf->pgen);
 	free(sf);
 }
@@ -129,7 +131,24 @@ void SF2NewInstZone(SF2File* sf)
 {
 	if (!GROW(sf->ibag, sf->numIbag, sf->capIbag))
 		return;
-	sf->ibag[sf->numIbag++].genNdx = (uint16_t)sf->numIgen;
+	sf->ibag[sf->numIbag].genNdx = (uint16_t)sf->numIgen;
+	sf->ibag[sf->numIbag++].modNdx = (uint16_t)sf->numImod;
+}
+
+void SF2InstMod(SF2File* sf, int src, int dest, int amount, int amtSrc, int trans)
+{
+	if (amount < -32768)
+		amount = -32768;
+	if (amount > 32767)
+		amount = 32767;
+	if (!GROW(sf->imod, sf->numImod, sf->capImod))
+		return;
+	sf->imod[sf->numImod].src = (uint16_t)src;
+	sf->imod[sf->numImod].dest = (uint16_t)dest;
+	sf->imod[sf->numImod].amount = (int16_t)amount;
+	sf->imod[sf->numImod].amtSrc = (uint16_t)amtSrc;
+	sf->imod[sf->numImod].trans = (uint16_t)trans;
+	sf->numImod++;
 }
 
 void SF2InstGen(SF2File* sf, int oper, int amount)
@@ -167,7 +186,10 @@ void SF2DropInstrument(SF2File* sf)
 	sf->numInst--;
 	/*Drop its zones and their generators too*/
 	if (sf->inst[sf->numInst].bagNdx < sf->numIbag)
+	{
 		sf->numIgen = sf->ibag[sf->inst[sf->numInst].bagNdx].genNdx;
+		sf->numImod = sf->ibag[sf->inst[sf->numInst].bagNdx].modNdx;
+	}
 	sf->numIbag = sf->inst[sf->numInst].bagNdx;
 }
 
@@ -215,7 +237,7 @@ int SF2Write(SF2File* sf, const char* path)
 	FILE* f;
 	unsigned long infoSize, sdtaSize, pdtaSize;
 	unsigned long phdrN = sf->numPre + 1, pbagN = sf->numPbag + 1, pgenN = sf->numPgen + 1;
-	unsigned long instN = sf->numInst + 1, ibagN = sf->numIbag + 1, igenN = sf->numIgen + 1;
+	unsigned long instN = sf->numInst + 1, ibagN = sf->numIbag + 1, igenN = sf->numIgen + 1, imodN = sf->numImod + 1;
 	unsigned long shdrN = sf->numSmp + 1;
 	const char* isng = "EMU8000";
 	const char* isft = "GBA2MID";
@@ -225,7 +247,7 @@ int SF2Write(SF2File* sf, const char* path)
 		return 0;
 	/*Record indexes are 16-bit*/
 	if (sf->numIgen >= 65535 || sf->numIbag >= 65535 || sf->numPgen >= 65535 || sf->numPbag >= 65535 ||
-		sf->numInst >= 65535 || sf->numSmp >= 65535)
+		sf->numInst >= 65535 || sf->numSmp >= 65535 || sf->numImod >= 65535)
 	{
 		printf("ERROR: Too many SoundFont records (%u instrument zones, %u generators)!\n",
 			(unsigned)sf->numIbag, (unsigned)sf->numIgen);
@@ -237,7 +259,7 @@ int SF2Write(SF2File* sf, const char* path)
 	infoSize = 4 + (8 + 4) + (8 + InfoStrSize(isng)) + (8 + InfoStrSize(sf->name)) + (8 + InfoStrSize(isft));
 	sdtaSize = 4 + 8 + (unsigned long)sf->dataLen * 2;
 	pdtaSize = 4 + 9 * 8 + phdrN * 38 + pbagN * 4 + 10 + pgenN * 4 +
-		instN * 22 + ibagN * 4 + 10 + igenN * 4 + shdrN * 46;
+		instN * 22 + ibagN * 4 + imodN * 10 + igenN * 4 + shdrN * 46;
 
 	WID(f, "RIFF");
 	W32(f, 4 + (8 + infoSize) + (8 + sdtaSize) + (8 + pdtaSize));
@@ -295,9 +317,18 @@ int SF2Write(SF2File* sf, const char* path)
 	for (i = 0; i <= sf->numIbag; i++)
 	{
 		W16(f, i < sf->numIbag ? sf->ibag[i].genNdx : (unsigned)sf->numIgen);
-		W16(f, 0);
+		W16(f, i < sf->numIbag ? sf->ibag[i].modNdx : (unsigned)sf->numImod);
 	}
-	WID(f, "imod"); W32(f, 10); W32(f, 0); W32(f, 0); W16(f, 0);
+	WID(f, "imod"); W32(f, imodN * 10);
+	for (i = 0; i <= sf->numImod; i++)
+	{
+		const Mod* m = i < sf->numImod ? &sf->imod[i] : NULL;
+		W16(f, m ? m->src : 0);
+		W16(f, m ? m->dest : 0);
+		W16(f, m ? (uint16_t)m->amount : 0);
+		W16(f, m ? m->amtSrc : 0);
+		W16(f, m ? m->trans : 0);
+	}
 	WID(f, "igen"); W32(f, igenN * 4);
 	for (i = 0; i <= sf->numIgen; i++)
 	{

@@ -36,6 +36,10 @@ int SF2NewInstrument(SF2File* sf, const char* name);
 void SF2NewInstZone(SF2File* sf);
 void SF2InstGen(SF2File* sf, int oper, int amount);
 void SF2InstGenRange(SF2File* sf, int oper, int lo, int hi);
+/*A modulator in the current zone (spec section 8.2): src/amtSrc are modulator source words,
+  e.g. 0x0081 = CC1 linear unipolar; an instrument modulator with the same source, destination and
+  amount source as a default one replaces it*/
+void SF2InstMod(SF2File* sf, int src, int dest, int amount, int amtSrc, int trans);
 int SF2InstZoneCount(const SF2File* sf, int inst);	/*zones in an instrument so far*/
 void SF2DropInstrument(SF2File* sf);				/*remove the last instrument (e.g. no zones)*/
 

@@ -112,21 +112,37 @@ int main(int args, char* argv[])
 	{
 		return checkDatabase(argv[2]);
 	}
-	/*-onesf2: one SoundFont even past 128 banks, banks selected with CC0 * 128 + CC32*/
-	if (args == 3 && strcmp(argv[1], "-onesf2") == 0)
+	/*options before the ROM:
+	  -onesf2: one SoundFont even past 128 banks, banks selected with CC0 * 128 + CC32
+	  -songsf2: MusyX, one SoundFont per song with the song's own program numbers
+	  -gaxraw: GAX, plain XM instruments; sequences to instruments.txt*/
+	while (args >= 3 && (strcmp(argv[1], "-onesf2") == 0 || strcmp(argv[1], "-songsf2") == 0 ||
+		strcmp(argv[1], "-gaxraw") == 0))
 	{
-		midiBankSingle = 1;
-		argv[1] = argv[2];
-		args = 2;
+		if (strcmp(argv[1], "-onesf2") == 0)
+			midiBankSingle = 1;
+		else if (strcmp(argv[1], "-gaxraw") == 0)
+			gaxRaw = 1;
+		else
+			sf2PerSong = 1;
+		argv[1] = argv[0];
+		argv++;
+		args--;
 	}
 	if (args != 2)
 	{
-		printf("Usage: GBA2MID [-onesf2] <rom>\n");
+		printf("Usage: GBA2MID [-onesf2] [-songsf2] [-gaxraw] <rom>\n");
 		printf("       GBA2MID -check <Gamelist.xml>   (validate the database)\n");
 		printf("  -onesf2  MP2K games with more than 128 voicegroups: put every bank in <name>.sf2 and\n");
 		printf("           select banks with CC0 * 128 + CC32 (needs a player that reads CC32, e.g.\n");
 		printf("           FluidSynth with synth.midi-bank-select=mma). Default: 128 banks per SoundFont\n");
 		printf("           (<name>.sf2, <name>_2.sf2, ...), CC0 = bank %% 128, CC32 = file number - 1.\n");
+		printf("  -songsf2 MusyX: one SoundFont per song (songN.sf2) whose presets are the song's own\n");
+		printf("           program numbers (bank = voice kind * 4, + 1 for the drum map). Default: one\n");
+		printf("           SoundFont per sound project, program = object number.\n");
+		printf("  -gaxraw  GAX: plain XM instruments from the original samples, with each instrument's\n");
+		printf("           sequence written to instruments.txt. Default: instruments whose sequence\n");
+		printf("           changes pitch, wave or volume are rendered per note into samples.\n");
 		return -1;
 	}
 

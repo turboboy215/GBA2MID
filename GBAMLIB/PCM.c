@@ -9,7 +9,14 @@
            u32 rate * 1024, u32 loop start, u32 size}, followed by signed 8-bit data.
            This is how games that start samples on m4a's channels directly store them.
            len, rate and the loop come from the header (a len or rate in the gamelist wins).
-  adpcm    not converted yet (no codec is implemented).*/
+  adpcm    codec="am3": the sound of the movie player that Kingdom Hearts: Chain of Memories (am3)
+           and Lilo & Stitch (4X Technologies) use. addr is the movie's first sound block, len
+           the bytes of all its blocks. A block is {u32 n, s16 sample, s16 step index (0-88),
+           n / 32 words of 2-bit codes, low bits first}; it decodes to n / 2 samples. A code
+           adds row[index][code] to the sample, then the index goes 1 up (odd codes) or down.
+           Row i is {s, l, -s, -l} with s = IMA step i / 2 and l = IMA step i * 3 / 2, both
+           cut to 16 bits as the player's table does. The player outputs the sample's high
+           byte; the WAV gets the whole 16-bit sample.*/
 #include "pch.h"
 #include <stdlib.h>
 #include <stdio.h>
@@ -35,6 +42,53 @@ static void SafeFolder(char* out, size_t size, const char* name)
 	out[k] = '\0';
 	if (k == 0)
 		snprintf(out, size, "pcm");
+}
+
+static const short imaSteps[89] = {
+	7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 19, 21, 23, 25, 28, 31, 34, 37, 41, 45, 50, 55, 60, 66, 73, 80, 88, 97,
+	107, 118, 130, 143, 157, 173, 190, 209, 230, 253, 279, 307, 337, 371, 408, 449, 494, 544, 598, 658, 724,
+	796, 876, 963, 1060, 1166, 1282, 1411, 1552, 1707, 1878, 2066, 2272, 2499, 2749, 3024, 3327, 3660, 4026,
+	4428, 4871, 5358, 5894, 6484, 7132, 7845, 8630, 9493, 10442, 11487, 12635, 13899, 15289, 16818, 18500,
+	20350, 22385, 24623, 27086, 29794, 32767 };
+
+/*The am3 movie sound (see the top). Returns the samples written to out (NULL: only counts them).*/
+static unsigned long DecodeAm3(const unsigned char* data, unsigned long len, short* out)
+{
+	unsigned long pos = 0, count = 0;
+
+	while (pos + 8 <= len)
+	{
+		unsigned long n = ReadLE32((unsigned char*)&data[pos]), words, w;
+		long smp = (short)ReadLE16((unsigned char*)&data[pos + 4]);
+		int idx = (short)ReadLE16((unsigned char*)&data[pos + 6]);
+
+		if (n == 0 || (n & 0x1F) != 0 || idx < 0 || idx > 88)
+			break;
+		words = n / 32;
+		pos += 8;
+		if (pos + words * 4 > len)
+			break;
+		for (w = 0; w < words; w++, pos += 4)
+		{
+			unsigned long bits = ReadLE32((unsigned char*)&data[pos]);
+			int j;
+			for (j = 0; j < 16; j++, bits >>= 2)
+			{
+				int code = (int)(bits & 3);
+				short s = (short)(imaSteps[idx] >> 1), l = (short)((imaSteps[idx] * 3) >> 1);
+				smp += code == 0 ? s : code == 1 ? l : code == 2 ? -s : -l;
+				if (out != NULL)
+					out[count] = (short)(smp > 32767 ? 32767 : smp < -32768 ? -32768 : smp);
+				count++;
+				idx += (code & 1) ? 1 : -1;
+				if (idx < 0)
+					idx = 0;
+				else if (idx > 88)
+					idx = 88;
+			}
+		}
+	}
+	return count;
 }
 
 int PCMProc(const ConvContext* ctx)
@@ -82,6 +136,35 @@ int PCMProc(const ConvContext* ctx)
 				le = size;
 			}
 			ofs += 16;
+		}
+		else if (s->format == PCM_ADPCM && s->codec != NULL && strcmp(s->codec, "am3") == 0)
+		{
+			unsigned long count;
+			short* pcm;
+			if (len == 0 || rate == 0 || ofs + len > ctx->romSize || (count = DecodeAm3(&ctx->romData[ofs], len, NULL)) == 0)
+			{
+				printf("Sample 0x%08lX: no am3 sound blocks, skipped\n", (unsigned long)s->addr);
+				err = 1;
+				continue;
+			}
+			pcm = (short*)malloc(count * sizeof(short));
+			if (pcm == NULL)
+				return -1;
+			DecodeAm3(&ctx->romData[ofs], len, pcm);
+			if (s->name != NULL)
+			{
+				char safe[256];
+				SafeFolder(safe, sizeof(safe), s->name);
+				snprintf(fileName, sizeof(fileName), "%s/%s.wav", path, safe);
+			}
+			else
+				snprintf(fileName, sizeof(fileName), "%s/sample_%08lX.wav", path, (unsigned long)s->addr);
+			if (WriteWAV16(fileName, pcm, count, rate, 0, 0, 0))
+				written++;
+			else
+				err = 1;
+			free(pcm);
+			continue;
 		}
 		else if (s->format != PCM_S8 && s->format != PCM_U8)
 		{

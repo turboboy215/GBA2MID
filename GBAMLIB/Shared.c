@@ -26,6 +26,9 @@ static unsigned long addrSize;		/*size of the multiboot image*/
 #include "Polarium.h"
 #include "AlphaDrm.h"
 #include "MusyX.h"
+#include "RARE.h"
+#include "GAX.h"
+#include "KHStream.h"
 #include "Sakura.h"
 #include "MVSDK.h"
 #include "PCM.h"
@@ -77,6 +80,9 @@ static const EngineProc engineProcs[ENGINE_COUNT] =
 	[ENGINE_POLARIUM] = PolariumProc,
 	[ENGINE_ALPHADREAM] = AlphaDrmProc,
 	[ENGINE_MUSYX] = MusyXProc,
+	[ENGINE_RARE] = RareProc,
+	[ENGINE_GAX] = GAXProc,
+	[ENGINE_KHSTREAM] = KHStreamProc,
 	[ENGINE_SAKURA] = SakuraProc,
 	[ENGINE_MVDK] = MVSDKProc,
 	[ENGINE_PCM] = PCMProc,
@@ -400,6 +406,13 @@ void WriteLE32(unsigned char* buffer, unsigned long value)
   their own SoundFont. 1 (-onesf2): one SoundFont, bank = CC0 * 128 + CC32 (MMA/XG style, as in
   GBAMusRiper's -xg option); players must read CC32 (e.g. FluidSynth with bank-select mode mma)*/
 int midiBankSingle = 0;
+
+/*MusyX: 0 (default): one SoundFont per sound project, program change = object number.
+  1 (-songsf2): one SoundFont per song, program change = the song's own program number*/
+int sf2PerSong = 0;
+/*GAX: 0 = render instruments with sequences per note (default); 1 (-gaxraw): plain XM instruments,
+  the sequences written to instruments.txt*/
+int gaxRaw = 0;
 
 unsigned int WriteNoteEvent(unsigned char* buffer, unsigned int pos, unsigned int note, int length, int delay, int firstNote, int curChan, int inst, int vol, int* progBank)
 {

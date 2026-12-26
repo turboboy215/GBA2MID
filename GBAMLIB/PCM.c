@@ -16,7 +16,16 @@
            adds row[index][code] to the sample, then the index goes 1 up (odd codes) or down.
            Row i is {s, l, -s, -l} with s = IMA step i / 2 and l = IMA step i * 3 / 2, both
            cut to 16 bits as the player's table does. The player outputs the sample's high
-           byte; the WAV gets the whole 16-bit sample.*/
+           byte; the WAV gets the whole 16-bit sample.
+  adpcm    codec="massmedia": the IMA ADPCM of Mass Media's sound library (The Lost Vikings, Rock N'
+           Roll Racing, BlackThorne, Pac-Man Collection). len bytes of 4-bit codes, high nibble
+           first, from sample 0 and step index 0; IMA's index and step tables, delta = step / 8
+           (+ step, step / 2, step / 4 for code bits 2, 1, 0), the sample clamped to 16 bits.
+           The mixer outputs the high byte. Written as an IMA ADPCM WAV (format 0x11, 256-byte
+           blocks of 505 samples, with a fact chunk): the stream is cut into blocks without
+           decoding it, so it plays back exactly as the game decodes it. Each block's header
+           holds the sample and step index after one of the game's codes, which the WAV plays
+           as the block's first sample; the block's other codes are repacked low nibble first.*/
 #include "pch.h"
 #include <stdlib.h>
 #include <stdio.h>
@@ -89,6 +98,102 @@ static unsigned long DecodeAm3(const unsigned char* data, unsigned long len, sho
 		}
 	}
 	return count;
+}
+
+#define MM_BLOCK_ALIGN		256
+#define MM_BLOCK_SAMPLES	((MM_BLOCK_ALIGN - 4) * 2 + 1)
+
+/*Mass Media's IMA ADPCM (see the top) as an IMA ADPCM WAV file*/
+static int WriteMassMediaWAV(const char* fileName, const unsigned char* data, unsigned long len, unsigned long rate)
+{
+	static const signed char indexAdj[8] = { -1, -1, -1, -1, 2, 4, 6, 8 };
+	unsigned long numSamples = len * 2, numBlocks = (numSamples + MM_BLOCK_SAMPLES - 1) / MM_BLOCK_SAMPLES;
+	unsigned long dataSize = numBlocks * MM_BLOCK_ALIGN, code = 0, b;
+	unsigned char hdr[60], block[MM_BLOCK_ALIGN];
+	long smp = 0;
+	int idx = 0, ok;
+	FILE* wav;
+
+	if ((wav = OpenOutFile(fileName)) == NULL)
+	{
+		printf("ERROR: Unable to write to file %s!\n", fileName);
+		return 0;
+	}
+	memcpy(hdr, "RIFF", 4);
+	WriteLE32(&hdr[4], 4 + 28 + 12 + 8 + dataSize);
+	memcpy(&hdr[8], "WAVEfmt ", 8);
+	WriteLE32(&hdr[16], 20);
+	WriteLE16(&hdr[20], 0x11);				/*IMA ADPCM*/
+	WriteLE16(&hdr[22], 1);
+	WriteLE32(&hdr[24], rate);
+	WriteLE32(&hdr[28], (rate * MM_BLOCK_ALIGN + MM_BLOCK_SAMPLES / 2) / MM_BLOCK_SAMPLES);
+	WriteLE16(&hdr[32], MM_BLOCK_ALIGN);
+	WriteLE16(&hdr[34], 4);
+	WriteLE16(&hdr[36], 2);
+	WriteLE16(&hdr[38], MM_BLOCK_SAMPLES);
+	memcpy(&hdr[40], "fact", 4);
+	WriteLE32(&hdr[44], 4);
+	WriteLE32(&hdr[48], numSamples);
+	memcpy(&hdr[52], "data", 4);
+	WriteLE32(&hdr[56], dataSize);
+	ok = fwrite(hdr, 1, sizeof(hdr), wav) == sizeof(hdr);
+
+	for (b = 0; b < numBlocks && ok; b++)
+	{
+		int k;
+		memset(block, 0, sizeof(block));
+		/*the block's first sample: the game's next code, decoded here*/
+		if (code < numSamples)
+		{
+			int c = (code & 1) ? data[code / 2] & 15 : data[code / 2] >> 4, step = imaSteps[idx];
+			long delta = step >> 3;
+			if (c & 4)
+				delta += step;
+			if (c & 2)
+				delta += step >> 1;
+			if (c & 1)
+				delta += step >> 2;
+			smp += (c & 8) ? -delta : delta;
+			if (smp > 32767)
+				smp = 32767;
+			else if (smp < -32768)
+				smp = -32768;
+			idx += indexAdj[c & 7];
+			if (idx < 0)
+				idx = 0;
+			else if (idx > 88)
+				idx = 88;
+			code++;
+		}
+		WriteLE16(&block[0], (unsigned int)(smp & 0xFFFF));
+		block[2] = (unsigned char)idx;
+		/*the next 504 codes as they are, low nibble first; the state follows them for the next header*/
+		for (k = 0; k < (MM_BLOCK_ALIGN - 4) * 2 && code < numSamples; k++, code++)
+		{
+			int c = (code & 1) ? data[code / 2] & 15 : data[code / 2] >> 4, step = imaSteps[idx];
+			long delta = step >> 3;
+			block[4 + k / 2] |= (unsigned char)((k & 1) ? c << 4 : c);
+			if (c & 4)
+				delta += step;
+			if (c & 2)
+				delta += step >> 1;
+			if (c & 1)
+				delta += step >> 2;
+			smp += (c & 8) ? -delta : delta;
+			if (smp > 32767)
+				smp = 32767;
+			else if (smp < -32768)
+				smp = -32768;
+			idx += indexAdj[c & 7];
+			if (idx < 0)
+				idx = 0;
+			else if (idx > 88)
+				idx = 88;
+		}
+		ok = fwrite(block, 1, MM_BLOCK_ALIGN, wav) == MM_BLOCK_ALIGN;
+	}
+	fclose(wav);
+	return ok;
 }
 
 int PCMProc(const ConvContext* ctx)
@@ -164,6 +269,28 @@ int PCMProc(const ConvContext* ctx)
 			else
 				err = 1;
 			free(pcm);
+			continue;
+		}
+		else if (s->format == PCM_ADPCM && s->codec != NULL && strcmp(s->codec, "massmedia") == 0)
+		{
+			if (len == 0 || rate == 0 || ofs + len > ctx->romSize)
+			{
+				printf("Sample 0x%08lX: bad length or rate, skipped\n", (unsigned long)s->addr);
+				err = 1;
+				continue;
+			}
+			if (s->name != NULL)
+			{
+				char safe[256];
+				SafeFolder(safe, sizeof(safe), s->name);
+				snprintf(fileName, sizeof(fileName), "%s/%s.wav", path, safe);
+			}
+			else
+				snprintf(fileName, sizeof(fileName), "%s/sample_%08lX.wav", path, (unsigned long)s->addr);
+			if (WriteMassMediaWAV(fileName, &ctx->romData[ofs], len, rate))
+				written++;
+			else
+				err = 1;
 			continue;
 		}
 		else if (s->format != PCM_S8 && s->format != PCM_U8)

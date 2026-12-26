@@ -183,7 +183,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v2 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -408,7 +408,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v2 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -420,7 +420,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v2 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -432,7 +432,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v2 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -610,7 +610,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -622,7 +622,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -634,7 +634,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -1826,7 +1826,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -1893,7 +1893,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -1905,7 +1905,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -1939,7 +1939,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -3259,7 +3259,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -3271,7 +3271,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -3283,7 +3283,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -3434,8 +3434,116 @@
     <crc32>E1D36A8C</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x080499D0), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 8600 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Music" engine="PCM">
+          <samples>
+            <sample addr="0x081BCF00" len="0x3AB86" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081F7A94" len="0x4421A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0823BCBC" len="0x6B3A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08242804" len="0x1AE5C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0825D66C" len="0x2BBD0" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08289248" len="0x1979A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082A29F0" len="0x2ADC4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082CD7C0" len="0x1951E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082E6CEC" len="0x1BC54" rate="8600" format="adpcm" codec="massmedia"/>
+          </samples>
+        </program>
+        <program id="2" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x0830294C" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08303558" len="0x4699" rate="8600" format="s8"/>
+            <sample addr="0x08307C00" len="0x155" rate="8600" format="s8"/>
+            <sample addr="0x08307D64" len="0x3FF" rate="8600" format="s8"/>
+            <sample addr="0x08308170" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08308D7C" len="0x1EA3" rate="8600" format="s8"/>
+            <sample addr="0x0830AC2C" len="0x16A5" rate="8600" format="s8"/>
+            <sample addr="0x0830C2E0" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x0830CC40" len="0x1785" rate="8600" format="s8"/>
+            <sample addr="0x0830E3D4" len="0x251F" rate="8600" format="s8"/>
+            <sample addr="0x08310900" len="0x2BF5" rate="8600" format="s8"/>
+            <sample addr="0x08313504" len="0x20EB" rate="8600" format="s8"/>
+            <sample addr="0x083155FC" len="0x18F2" rate="8600" format="s8"/>
+            <sample addr="0x08316EFC" len="0x43EF" rate="8600" format="s8"/>
+            <sample addr="0x0831B2F8" len="0xCBCD" rate="8600" format="s8"/>
+            <sample addr="0x08327ED4" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x08329830" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x0832A6E4" len="0x23F7" rate="8600" format="s8"/>
+            <sample addr="0x0832CAE8" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x0832D6F4" len="0x117A" rate="8600" format="s8"/>
+            <sample addr="0x0832E87C" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x0832F730" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x08330090" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x083309F0" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x083315FC" len="0x26A1" rate="8600" format="s8"/>
+            <sample addr="0x08333CAC" len="0x3FF" rate="8600" format="s8"/>
+            <sample addr="0x083340B8" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x08334F6C" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08335B78" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x083364D8" len="0x13FB" rate="8600" format="s8"/>
+            <sample addr="0x083378E0" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x083384EC" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x08338BA4" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x0833925C" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x08339914" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x0833A274" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x0833BBD0" len="0x226A" rate="8600" format="s8"/>
+            <sample addr="0x0833DE48" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x0833F7A4" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x0833FE5C" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x08340FBC" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x0834211C" len="0x1BF9" rate="8600" format="s8"/>
+            <sample addr="0x08343D24" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08344930" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x0834553C" len="0x1EA3" rate="8600" format="s8"/>
+            <sample addr="0x083473EC" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x08347AA4" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x08348404" len="0x33F3" rate="8600" format="s8"/>
+            <sample addr="0x0834B804" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x0834BEBC" len="0x26A1" rate="8600" format="s8"/>
+            <sample addr="0x0834E56C" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x0834F420" len="0x4BED" rate="8600" format="s8"/>
+            <sample addr="0x0835401C" len="0x1A50" rate="8600" format="s8"/>
+            <sample addr="0x08355A78" len="0x294B" rate="8600" format="s8"/>
+            <sample addr="0x083583D0" len="0x1F42" rate="8600" format="s8"/>
+            <sample addr="0x0835A320" len="0x4699" rate="8600" format="s8"/>
+            <sample addr="0x0835E9C8" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x0835F5D4" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x08360F30" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x08362090" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08362C9C" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x08363DFC" len="0x4699" rate="8600" format="s8"/>
+            <sample addr="0x083684A4" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x083690B0" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x08369A10" len="0x6691" rate="8600" format="s8"/>
+            <sample addr="0x083700B0" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x08370768" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x08370E20" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08371A2C" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x0837238C" len="0x294B" rate="8600" format="s8"/>
+            <sample addr="0x08374CE4" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x083758F0" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x083767A4" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x083773B0" len="0x1286" rate="8600" format="s8"/>
+            <sample addr="0x08378644" len="0x63E7" rate="8600" format="s8"/>
+            <sample addr="0x0837EA38" len="0x53EB" rate="8600" format="s8"/>
+            <sample addr="0x08383E30" len="0xCC4" rate="8600" format="s8"/>
+            <sample addr="0x08384B00" len="0x2317" rate="8600" format="s8"/>
+            <sample addr="0x08386E24" len="0x16A5" rate="8600" format="s8"/>
+            <sample addr="0x083884D8" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x0838938C" len="0x26A1" rate="8600" format="s8"/>
+            <sample addr="0x0838BA3C" len="0xF92" rate="8600" format="s8"/>
+            <sample addr="0x0838C9DC" len="0x209F" rate="8600" format="s8"/>
+            <sample addr="0x0838EA88" len="0x37D6" rate="8600" format="s8"/>
+            <sample addr="0x0839226C" len="0x1CB9" rate="8600" format="s8"/>
+            <sample addr="0x08393F34" len="0x14933" rate="8600" format="s8"/>
+            <sample addr="0x083A8874" len="0x659E" rate="8600" format="s8"/>
+            <sample addr="0x083AEE20" len="0x7C07" rate="8600" format="s8"/>
+            <sample addr="0x083B6A34" len="0x2FE2" rate="8600" format="s8"/>
+            <sample addr="0x083B9A24" len="0x15E8" rate="8600" format="s8"/>
+            <sample addr="0x083BB018" len="0x4C93" rate="8600" format="s8"/>
+            <sample addr="0x083BFCB8" len="0x10CDB" rate="8600" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -3446,8 +3554,116 @@
     <crc32>8E6DCD53</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x08049930), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 8600 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Music" engine="PCM">
+          <samples>
+            <sample addr="0x081BCE60" len="0x3AB86" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081F79F4" len="0x4421A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0823BC1C" len="0x6B3A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08242764" len="0x1AE5C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0825D5CC" len="0x2BBD0" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082891A8" len="0x1979A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082A2950" len="0x2ADC4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082CD720" len="0x1951E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082E6C4C" len="0x1BC54" rate="8600" format="adpcm" codec="massmedia"/>
+          </samples>
+        </program>
+        <program id="2" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x083028AC" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x083034B8" len="0x4699" rate="8600" format="s8"/>
+            <sample addr="0x08307B60" len="0x155" rate="8600" format="s8"/>
+            <sample addr="0x08307CC4" len="0x3FF" rate="8600" format="s8"/>
+            <sample addr="0x083080D0" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08308CDC" len="0x1EA3" rate="8600" format="s8"/>
+            <sample addr="0x0830AB8C" len="0x16A5" rate="8600" format="s8"/>
+            <sample addr="0x0830C240" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x0830CBA0" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x0830E4FC" len="0x26A1" rate="8600" format="s8"/>
+            <sample addr="0x08310BAC" len="0x2BF5" rate="8600" format="s8"/>
+            <sample addr="0x083137B0" len="0x214D" rate="8600" format="s8"/>
+            <sample addr="0x0831590C" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x08317268" len="0x43EF" rate="8600" format="s8"/>
+            <sample addr="0x0831B664" len="0xCBCD" rate="8600" format="s8"/>
+            <sample addr="0x08328240" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x08329B9C" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x0832AA50" len="0x23F7" rate="8600" format="s8"/>
+            <sample addr="0x0832CE54" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x0832DA60" len="0x117A" rate="8600" format="s8"/>
+            <sample addr="0x0832EBE8" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x0832FA9C" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x083303FC" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x08330D5C" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08331968" len="0x26A1" rate="8600" format="s8"/>
+            <sample addr="0x08334018" len="0x3FF" rate="8600" format="s8"/>
+            <sample addr="0x08334424" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x083352D8" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08335EE4" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x08336844" len="0x13FB" rate="8600" format="s8"/>
+            <sample addr="0x08337C4C" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08338858" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x08338F10" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x083395C8" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x08339C80" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x0833A5E0" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x0833BF3C" len="0x23F7" rate="8600" format="s8"/>
+            <sample addr="0x0833E340" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x0833FC9C" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x08340354" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x083414B4" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x08342614" len="0x1BF9" rate="8600" format="s8"/>
+            <sample addr="0x0834421C" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08344E28" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08345A34" len="0x1EA3" rate="8600" format="s8"/>
+            <sample addr="0x083478E4" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x08347F9C" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x083488FC" len="0x33F3" rate="8600" format="s8"/>
+            <sample addr="0x0834BCFC" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x0834C3B4" len="0x26A1" rate="8600" format="s8"/>
+            <sample addr="0x0834EA64" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x0834F918" len="0x4BED" rate="8600" format="s8"/>
+            <sample addr="0x08354514" len="0x1BF9" rate="8600" format="s8"/>
+            <sample addr="0x0835611C" len="0x294B" rate="8600" format="s8"/>
+            <sample addr="0x08358A74" len="0x214D" rate="8600" format="s8"/>
+            <sample addr="0x0835ABD0" len="0x4699" rate="8600" format="s8"/>
+            <sample addr="0x0835F278" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x0835FE84" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x083617E0" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x08362940" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x0836354C" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x083646AC" len="0x4699" rate="8600" format="s8"/>
+            <sample addr="0x08368D54" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08369960" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x0836A2C0" len="0x6691" rate="8600" format="s8"/>
+            <sample addr="0x08370960" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x08371018" len="0x6A9" rate="8600" format="s8"/>
+            <sample addr="0x083716D0" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x083722DC" len="0x953" rate="8600" format="s8"/>
+            <sample addr="0x08372C3C" len="0x294B" rate="8600" format="s8"/>
+            <sample addr="0x08375594" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x083761A0" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x08377054" len="0xBFD" rate="8600" format="s8"/>
+            <sample addr="0x08377C60" len="0x1286" rate="8600" format="s8"/>
+            <sample addr="0x08378EF4" len="0x63E7" rate="8600" format="s8"/>
+            <sample addr="0x0837F2E8" len="0x53EB" rate="8600" format="s8"/>
+            <sample addr="0x083846E0" len="0xCC4" rate="8600" format="s8"/>
+            <sample addr="0x083853B0" len="0x2317" rate="8600" format="s8"/>
+            <sample addr="0x083876D4" len="0x16A5" rate="8600" format="s8"/>
+            <sample addr="0x08388D88" len="0xEA7" rate="8600" format="s8"/>
+            <sample addr="0x08389C3C" len="0x26A1" rate="8600" format="s8"/>
+            <sample addr="0x0838C2EC" len="0xF92" rate="8600" format="s8"/>
+            <sample addr="0x0838D28C" len="0x209F" rate="8600" format="s8"/>
+            <sample addr="0x0838F338" len="0x37D6" rate="8600" format="s8"/>
+            <sample addr="0x08392B1C" len="0x1CB9" rate="8600" format="s8"/>
+            <sample addr="0x083947E4" len="0x14933" rate="8600" format="s8"/>
+            <sample addr="0x083A9124" len="0x659E" rate="8600" format="s8"/>
+            <sample addr="0x083AF6D0" len="0x7C07" rate="8600" format="s8"/>
+            <sample addr="0x083B72E4" len="0x2FE2" rate="8600" format="s8"/>
+            <sample addr="0x083BA2D4" len="0x15E8" rate="8600" format="s8"/>
+            <sample addr="0x083BB8C8" len="0x4C93" rate="8600" format="s8"/>
+            <sample addr="0x083C0568" len="0x10CDB" rate="8600" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -8467,7 +8683,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -8479,7 +8695,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -8592,7 +8808,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -8604,7 +8820,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -8638,7 +8854,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -8650,7 +8866,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -10013,7 +10229,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -11517,7 +11733,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -11529,7 +11745,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -13440,7 +13656,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -14932,7 +15148,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -16425,7 +16641,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -16437,7 +16653,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -17069,8 +17285,111 @@
     <crc32>1C008D32</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x0807FF70), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 8600 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Music" engine="PCM">
+          <samples>
+            <sample addr="0x0825F628" len="0x1F2D8" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0827E90C" len="0x28574" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082A6E8C" len="0x3328C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082DA124" len="0x2AB3E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08304C70" len="0x276F2" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0832C370" len="0x3A4EC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08366868" len="0xA32C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08370BA0" len="0x9E9E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0837AA4C" len="0x2224C" rate="8600" format="adpcm" codec="massmedia"/>
+          </samples>
+        </program>
+        <program id="2" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x081AFDEC" len="0xC66" rate="8600" format="s8"/>
+            <sample addr="0x081B0A60" len="0x51C" rate="8600" format="s8"/>
+            <sample addr="0x081B0F88" len="0xCD5" rate="8600" format="s8"/>
+            <sample addr="0x081B1C6C" len="0x3FF" rate="8600" format="s8"/>
+            <sample addr="0x081B2078" len="0x562" rate="8600" format="s8"/>
+            <sample addr="0x081B25E8" len="0x748D" rate="8600" format="s8"/>
+            <sample addr="0x081B9A84" len="0x24EB" rate="8600" format="s8"/>
+            <sample addr="0x081BBF7C" len="0x850" rate="8600" format="s8"/>
+            <sample addr="0x081BC7D8" len="0x807" rate="8600" format="s8"/>
+            <sample addr="0x081BCFEC" len="0x17A1" rate="8600" format="s8"/>
+            <sample addr="0x081BE79C" len="0x35A" rate="8600" format="s8"/>
+            <sample addr="0x081BEB04" len="0x105" rate="8600" format="s8"/>
+            <sample addr="0x081BEC18" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x081BFD78" len="0x1674" rate="8600" format="s8"/>
+            <sample addr="0x081C13F8" len="0xDBA" rate="8600" format="s8"/>
+            <sample addr="0x081C21C0" len="0x12E3" rate="8600" format="s8"/>
+            <sample addr="0x081C34B0" len="0x3C8F" rate="8600" format="s8"/>
+            <sample addr="0x081C714C" len="0x491" rate="8600" format="s8"/>
+            <sample addr="0x081C75EC" len="0xE44" rate="8600" format="s8"/>
+            <sample addr="0x081C843C" len="0x369D" rate="8600" format="s8"/>
+            <sample addr="0x081CBAE8" len="0xCFC" rate="8600" format="s8"/>
+            <sample addr="0x081CC7F0" len="0x38AC" rate="8600" format="s8"/>
+            <sample addr="0x081D00A8" len="0x57C" rate="8600" format="s8"/>
+            <sample addr="0x081D0630" len="0x6D6" rate="8600" format="s8"/>
+            <sample addr="0x081D0D14" len="0x136F" rate="8600" format="s8"/>
+            <sample addr="0x081D2090" len="0xA93" rate="8600" format="s8"/>
+            <sample addr="0x081D2B30" len="0x1536" rate="8600" format="s8"/>
+            <sample addr="0x081D4074" len="0x150C" rate="8600" format="s8"/>
+            <sample addr="0x081D558C" len="0x45C7" rate="8600" format="s8"/>
+            <sample addr="0x081D9B60" len="0x1EA3" rate="8600" format="s8"/>
+            <sample addr="0x081DBA10" len="0x8933" rate="8600" format="s8"/>
+            <sample addr="0x081E4350" len="0x332F" rate="8600" format="s8"/>
+            <sample addr="0x081E768C" len="0x82A" rate="8600" format="s8"/>
+            <sample addr="0x081E7EC4" len="0x50C" rate="8600" format="s8"/>
+            <sample addr="0x081E83DC" len="0x503" rate="8600" format="s8"/>
+            <sample addr="0x081E88EC" len="0x503" rate="8600" format="s8"/>
+            <sample addr="0x081E8DFC" len="0x8E7" rate="8600" format="s8"/>
+            <sample addr="0x081E96F0" len="0x26A1" rate="8600" format="s8"/>
+            <sample addr="0x081EBDA0" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x081ECF00" len="0x4AA5" rate="8600" format="s8"/>
+            <sample addr="0x081F19B4" len="0xFE5" rate="8600" format="s8"/>
+            <sample addr="0x081F29A8" len="0x1216" rate="8600" format="s8"/>
+            <sample addr="0x081F3BCC" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x081F4D2C" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x081F5E8C" len="0x1643" rate="8600" format="s8"/>
+            <sample addr="0x081F74DC" len="0x555" rate="8600" format="s8"/>
+            <sample addr="0x081F7A40" len="0xF41" rate="8600" format="s8"/>
+            <sample addr="0x081F8990" len="0x7E1" rate="8600" format="s8"/>
+            <sample addr="0x081F9180" len="0x887" rate="8600" format="s8"/>
+            <sample addr="0x081F9A14" len="0x8385" rate="8600" format="s8"/>
+            <sample addr="0x08201DA8" len="0x3EA3" rate="8600" format="s8"/>
+            <sample addr="0x08205C58" len="0x6CA" rate="8600" format="s8"/>
+            <sample addr="0x08206330" len="0x7F0" rate="8600" format="s8"/>
+            <sample addr="0x08206B2C" len="0xA3B" rate="8600" format="s8"/>
+            <sample addr="0x08207574" len="0xE1D" rate="8600" format="s8"/>
+            <sample addr="0x082083A0" len="0xE09" rate="8600" format="s8"/>
+            <sample addr="0x082091B8" len="0x2A03" rate="8600" format="s8"/>
+            <sample addr="0x0820BBC8" len="0x681" rate="8600" format="s8"/>
+            <sample addr="0x0820C258" len="0xD5B" rate="8600" format="s8"/>
+            <sample addr="0x0820CFC0" len="0xD5B" rate="8600" format="s8"/>
+            <sample addr="0x0820DD28" len="0x1A69" rate="8600" format="s8"/>
+            <sample addr="0x0820F7A0" len="0xDE9" rate="8600" format="s8"/>
+            <sample addr="0x08210598" len="0x12A7" rate="8600" format="s8"/>
+            <sample addr="0x0821184C" len="0x2B3" rate="8600" format="s8"/>
+            <sample addr="0x08211B0C" len="0x36C" rate="8600" format="s8"/>
+            <sample addr="0x08211E84" len="0x36CE" rate="8600" format="s8"/>
+            <sample addr="0x08215560" len="0x68C" rate="8600" format="s8"/>
+            <sample addr="0x08215BF8" len="0x5A75" rate="8600" format="s8"/>
+            <sample addr="0x0821B67C" len="0x3FF" rate="8600" format="s8"/>
+            <sample addr="0x0821BA88" len="0x4B9" rate="8600" format="s8"/>
+            <sample addr="0x0821BF50" len="0x65A" rate="8600" format="s8"/>
+            <sample addr="0x0821C5B8" len="0x754" rate="8600" format="s8"/>
+            <sample addr="0x0821CD18" len="0x30EC" rate="8600" format="s8"/>
+            <sample addr="0x0821FE10" len="0x105C4" rate="8600" format="s8"/>
+            <sample addr="0x082303E0" len="0x177E0" rate="8600" format="s8"/>
+            <sample addr="0x08247BCC" len="0x34D4" rate="8600" format="s8"/>
+            <sample addr="0x0824B0AC" len="0x2A9D" rate="8600" format="s8"/>
+            <sample addr="0x0824DB58" len="0xDD2" rate="8600" format="s8"/>
+            <sample addr="0x0824E938" len="0x894" rate="8600" format="s8"/>
+            <sample addr="0x0824F1D8" len="0x7F" rate="8600" format="s8"/>
+            <sample addr="0x0824F264" len="0x862" rate="8600" format="s8"/>
+            <sample addr="0x0824FAD4" len="0x693B" rate="8600" format="s8"/>
+            <sample addr="0x0825641C" len="0x3C21" rate="8600" format="s8"/>
+            <sample addr="0x0825A04C" len="0x347" rate="8600" format="s8"/>
+            <sample addr="0x0825A3A0" len="0x133E" rate="8600" format="s8"/>
+            <sample addr="0x0825B6EC" len="0x1DD4" rate="8600" format="s8"/>
+            <sample addr="0x0825D4CC" len="0x2150" rate="8600" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -17081,8 +17400,111 @@
     <crc32>8CB58997</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x0807F160), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 8600 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Music" engine="PCM">
+          <samples>
+            <sample addr="0x082540E8" len="0x1F2D8" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082733CC" len="0x28574" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0829B94C" len="0x3328C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082CEBE4" len="0x2AB3E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082F9730" len="0x276F2" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08320E30" len="0x3A4EC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0835B328" len="0xA32C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08365660" len="0x9E9E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0836F50C" len="0x2224C" rate="8600" format="adpcm" codec="massmedia"/>
+          </samples>
+        </program>
+        <program id="2" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x081A48AC" len="0xC66" rate="8600" format="s8"/>
+            <sample addr="0x081A5520" len="0x51C" rate="8600" format="s8"/>
+            <sample addr="0x081A5A48" len="0xCD5" rate="8600" format="s8"/>
+            <sample addr="0x081A672C" len="0x3FF" rate="8600" format="s8"/>
+            <sample addr="0x081A6B38" len="0x562" rate="8600" format="s8"/>
+            <sample addr="0x081A70A8" len="0x748D" rate="8600" format="s8"/>
+            <sample addr="0x081AE544" len="0x24EB" rate="8600" format="s8"/>
+            <sample addr="0x081B0A3C" len="0x850" rate="8600" format="s8"/>
+            <sample addr="0x081B1298" len="0x807" rate="8600" format="s8"/>
+            <sample addr="0x081B1AAC" len="0x17A1" rate="8600" format="s8"/>
+            <sample addr="0x081B325C" len="0x35A" rate="8600" format="s8"/>
+            <sample addr="0x081B35C4" len="0x105" rate="8600" format="s8"/>
+            <sample addr="0x081B36D8" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x081B4838" len="0x1674" rate="8600" format="s8"/>
+            <sample addr="0x081B5EB8" len="0xDBA" rate="8600" format="s8"/>
+            <sample addr="0x081B6C80" len="0x12E3" rate="8600" format="s8"/>
+            <sample addr="0x081B7F70" len="0x3C8F" rate="8600" format="s8"/>
+            <sample addr="0x081BBC0C" len="0x491" rate="8600" format="s8"/>
+            <sample addr="0x081BC0AC" len="0xE44" rate="8600" format="s8"/>
+            <sample addr="0x081BCEFC" len="0x369D" rate="8600" format="s8"/>
+            <sample addr="0x081C05A8" len="0xCFC" rate="8600" format="s8"/>
+            <sample addr="0x081C12B0" len="0x38AC" rate="8600" format="s8"/>
+            <sample addr="0x081C4B68" len="0x57C" rate="8600" format="s8"/>
+            <sample addr="0x081C50F0" len="0x6D6" rate="8600" format="s8"/>
+            <sample addr="0x081C57D4" len="0x136F" rate="8600" format="s8"/>
+            <sample addr="0x081C6B50" len="0xA93" rate="8600" format="s8"/>
+            <sample addr="0x081C75F0" len="0x1536" rate="8600" format="s8"/>
+            <sample addr="0x081C8B34" len="0x150C" rate="8600" format="s8"/>
+            <sample addr="0x081CA04C" len="0x45C7" rate="8600" format="s8"/>
+            <sample addr="0x081CE620" len="0x1EA3" rate="8600" format="s8"/>
+            <sample addr="0x081D04D0" len="0x8933" rate="8600" format="s8"/>
+            <sample addr="0x081D8E10" len="0x332F" rate="8600" format="s8"/>
+            <sample addr="0x081DC14C" len="0x82A" rate="8600" format="s8"/>
+            <sample addr="0x081DC984" len="0x50C" rate="8600" format="s8"/>
+            <sample addr="0x081DCE9C" len="0x503" rate="8600" format="s8"/>
+            <sample addr="0x081DD3AC" len="0x503" rate="8600" format="s8"/>
+            <sample addr="0x081DD8BC" len="0x8E7" rate="8600" format="s8"/>
+            <sample addr="0x081DE1B0" len="0x26A1" rate="8600" format="s8"/>
+            <sample addr="0x081E0860" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x081E19C0" len="0x4AA5" rate="8600" format="s8"/>
+            <sample addr="0x081E6474" len="0xFE5" rate="8600" format="s8"/>
+            <sample addr="0x081E7468" len="0x1216" rate="8600" format="s8"/>
+            <sample addr="0x081E868C" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x081E97EC" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x081EA94C" len="0x1643" rate="8600" format="s8"/>
+            <sample addr="0x081EBF9C" len="0x555" rate="8600" format="s8"/>
+            <sample addr="0x081EC500" len="0xF41" rate="8600" format="s8"/>
+            <sample addr="0x081ED450" len="0x7E1" rate="8600" format="s8"/>
+            <sample addr="0x081EDC40" len="0x887" rate="8600" format="s8"/>
+            <sample addr="0x081EE4D4" len="0x8385" rate="8600" format="s8"/>
+            <sample addr="0x081F6868" len="0x3EA3" rate="8600" format="s8"/>
+            <sample addr="0x081FA718" len="0x6CA" rate="8600" format="s8"/>
+            <sample addr="0x081FADF0" len="0x7F0" rate="8600" format="s8"/>
+            <sample addr="0x081FB5EC" len="0xA3B" rate="8600" format="s8"/>
+            <sample addr="0x081FC034" len="0xE1D" rate="8600" format="s8"/>
+            <sample addr="0x081FCE60" len="0xE09" rate="8600" format="s8"/>
+            <sample addr="0x081FDC78" len="0x2A03" rate="8600" format="s8"/>
+            <sample addr="0x08200688" len="0x681" rate="8600" format="s8"/>
+            <sample addr="0x08200D18" len="0xD5B" rate="8600" format="s8"/>
+            <sample addr="0x08201A80" len="0xD5B" rate="8600" format="s8"/>
+            <sample addr="0x082027E8" len="0x1A69" rate="8600" format="s8"/>
+            <sample addr="0x08204260" len="0xDE9" rate="8600" format="s8"/>
+            <sample addr="0x08205058" len="0x12A7" rate="8600" format="s8"/>
+            <sample addr="0x0820630C" len="0x2B3" rate="8600" format="s8"/>
+            <sample addr="0x082065CC" len="0x36C" rate="8600" format="s8"/>
+            <sample addr="0x08206944" len="0x36CE" rate="8600" format="s8"/>
+            <sample addr="0x0820A020" len="0x68C" rate="8600" format="s8"/>
+            <sample addr="0x0820A6B8" len="0x5A75" rate="8600" format="s8"/>
+            <sample addr="0x0821013C" len="0x3FF" rate="8600" format="s8"/>
+            <sample addr="0x08210548" len="0x4B9" rate="8600" format="s8"/>
+            <sample addr="0x08210A10" len="0x65A" rate="8600" format="s8"/>
+            <sample addr="0x08211078" len="0x754" rate="8600" format="s8"/>
+            <sample addr="0x082117D8" len="0x30EC" rate="8600" format="s8"/>
+            <sample addr="0x082148D0" len="0x105C4" rate="8600" format="s8"/>
+            <sample addr="0x08224EA0" len="0x177E0" rate="8600" format="s8"/>
+            <sample addr="0x0823C68C" len="0x34D4" rate="8600" format="s8"/>
+            <sample addr="0x0823FB6C" len="0x2A9D" rate="8600" format="s8"/>
+            <sample addr="0x08242618" len="0xDD2" rate="8600" format="s8"/>
+            <sample addr="0x082433F8" len="0x894" rate="8600" format="s8"/>
+            <sample addr="0x08243C98" len="0x7F" rate="8600" format="s8"/>
+            <sample addr="0x08243D24" len="0x862" rate="8600" format="s8"/>
+            <sample addr="0x08244594" len="0x693B" rate="8600" format="s8"/>
+            <sample addr="0x0824AEDC" len="0x3C21" rate="8600" format="s8"/>
+            <sample addr="0x0824EB0C" len="0x347" rate="8600" format="s8"/>
+            <sample addr="0x0824EE60" len="0x133E" rate="8600" format="s8"/>
+            <sample addr="0x082501AC" len="0x1DD4" rate="8600" format="s8"/>
+            <sample addr="0x08251F8C" len="0x2150" rate="8600" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -18392,7 +18814,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -18404,7 +18826,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -20453,8 +20875,412 @@
     <crc32>BB82460A</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x080AA4A0), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 7884 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x080ED582" len="0x1A5" rate="7884" format="s8"/>
+            <sample addr="0x080ED730" len="0xCC3" rate="7884" format="s8"/>
+            <sample addr="0x080EE3FC" len="0x6F7" rate="7884" format="s8"/>
+            <sample addr="0x080EEAFC" len="0xC29" rate="7884" format="s8"/>
+            <sample addr="0x080EF72E" len="0x4B8" rate="7884" format="s8"/>
+            <sample addr="0x080EFBEE" len="0x1A5" rate="7884" format="s8"/>
+            <sample addr="0x080EFD9C" len="0x50D42" rate="7884" format="s8"/>
+            <sample addr="0x08140FE6" len="0x2FB" rate="7884" format="s8"/>
+            <sample addr="0x081412EA" len="0x2BB" rate="7884" format="s8"/>
+            <sample addr="0x081415AE" len="0x149D" rate="7884" format="s8"/>
+            <sample addr="0x08142A54" len="0x1E2" rate="7884" format="s8"/>
+            <sample addr="0x08142C3E" len="0x693" rate="7884" format="s8"/>
+            <sample addr="0x081432DA" len="0x17C8" rate="7884" format="s8"/>
+            <sample addr="0x08144AAA" len="0x32D" rate="7884" format="s8"/>
+            <sample addr="0x08144DE0" len="0x4243" rate="7884" format="s8"/>
+            <sample addr="0x0814902C" len="0xDD6" rate="7884" format="s8"/>
+            <sample addr="0x08149E0A" len="0x2463" rate="7884" format="s8"/>
+            <sample addr="0x0814C276" len="0x7433" rate="7884" format="s8"/>
+            <sample addr="0x081536B2" len="0x3D9" rate="7884" format="s8"/>
+            <sample addr="0x08153A94" len="0x575" rate="7884" format="s8"/>
+            <sample addr="0x08154012" len="0x8750" rate="7884" format="s8"/>
+            <sample addr="0x0815C76A" len="0x57C7" rate="7884" format="s8"/>
+            <sample addr="0x08161F3A" len="0x6670" rate="7884" format="s8"/>
+            <sample addr="0x081685B2" len="0xED" rate="7884" format="s8"/>
+            <sample addr="0x081686A8" len="0xEA" rate="7884" format="s8"/>
+            <sample addr="0x0816879A" len="0xE7" rate="7884" format="s8"/>
+            <sample addr="0x0816888A" len="0xE1" rate="7884" format="s8"/>
+            <sample addr="0x08168974" len="0xE0" rate="7884" format="s8"/>
+            <sample addr="0x08168A5C" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x08168B40" len="0xD9" rate="7884" format="s8"/>
+            <sample addr="0x08168C22" len="0xD8" rate="7884" format="s8"/>
+            <sample addr="0x08168D02" len="0xD2" rate="7884" format="s8"/>
+            <sample addr="0x08168DDC" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x08168EB4" len="0xCD" rate="7884" format="s8"/>
+            <sample addr="0x08168F8A" len="0xCA" rate="7884" format="s8"/>
+            <sample addr="0x0816905C" len="0xC7" rate="7884" format="s8"/>
+            <sample addr="0x0816912C" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081691F8" len="0xC0" rate="7884" format="s8"/>
+            <sample addr="0x081692C0" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x08169388" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x0816944C" len="0xB9" rate="7884" format="s8"/>
+            <sample addr="0x0816950E" len="0xB6" rate="7884" format="s8"/>
+            <sample addr="0x081695CC" len="0xB3" rate="7884" format="s8"/>
+            <sample addr="0x08169688" len="0xB2" rate="7884" format="s8"/>
+            <sample addr="0x08169742" len="0xAF" rate="7884" format="s8"/>
+            <sample addr="0x081697FA" len="0xAD" rate="7884" format="s8"/>
+            <sample addr="0x081698B0" len="0xAA" rate="7884" format="s8"/>
+            <sample addr="0x08169962" len="0xA7" rate="7884" format="s8"/>
+            <sample addr="0x08169A12" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x08169ABE" len="0xA3" rate="7884" format="s8"/>
+            <sample addr="0x08169B6A" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x08169C12" len="0x9D" rate="7884" format="s8"/>
+            <sample addr="0x08169CB8" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x08169D5C" len="0x9B" rate="7884" format="s8"/>
+            <sample addr="0x08169E00" len="0x98" rate="7884" format="s8"/>
+            <sample addr="0x08169EA0" len="0x97" rate="7884" format="s8"/>
+            <sample addr="0x08169F40" len="0x93" rate="7884" format="s8"/>
+            <sample addr="0x08169FDC" len="0x90" rate="7884" format="s8"/>
+            <sample addr="0x0816A074" len="0x90" rate="7884" format="s8"/>
+            <sample addr="0x0816A10C" len="0x8D" rate="7884" format="s8"/>
+            <sample addr="0x0816A1A2" len="0x8A" rate="7884" format="s8"/>
+            <sample addr="0x0816A234" len="0x8A" rate="7884" format="s8"/>
+            <sample addr="0x0816A2C6" len="0x89" rate="7884" format="s8"/>
+            <sample addr="0x0816A358" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x0816A3E6" len="0x83" rate="7884" format="s8"/>
+            <sample addr="0x0816A472" len="0x82" rate="7884" format="s8"/>
+            <sample addr="0x0816A4FC" len="0x7F" rate="7884" format="s8"/>
+            <sample addr="0x0816A584" len="0x7E" rate="7884" format="s8"/>
+            <sample addr="0x0816A60A" len="0x7C" rate="7884" format="s8"/>
+            <sample addr="0x0816A68E" len="0x7A" rate="7884" format="s8"/>
+            <sample addr="0x0816A710" len="0x79" rate="7884" format="s8"/>
+            <sample addr="0x0816A792" len="0x77" rate="7884" format="s8"/>
+            <sample addr="0x0816A812" len="0x75" rate="7884" format="s8"/>
+            <sample addr="0x0816A890" len="0x74" rate="7884" format="s8"/>
+            <sample addr="0x0816A90C" len="0x72" rate="7884" format="s8"/>
+            <sample addr="0x0816A986" len="0x70" rate="7884" format="s8"/>
+            <sample addr="0x0816A9FE" len="0x6F" rate="7884" format="s8"/>
+            <sample addr="0x0816AA76" len="0x6D" rate="7884" format="s8"/>
+            <sample addr="0x0816AAEC" len="0x6C" rate="7884" format="s8"/>
+            <sample addr="0x0816AB60" len="0x6A" rate="7884" format="s8"/>
+            <sample addr="0x0816ABD2" len="0x68" rate="7884" format="s8"/>
+            <sample addr="0x0816AC42" len="0x67" rate="7884" format="s8"/>
+            <sample addr="0x0816ACB2" len="0x65" rate="7884" format="s8"/>
+            <sample addr="0x0816AD20" len="0x64" rate="7884" format="s8"/>
+            <sample addr="0x0816AD8C" len="0x63" rate="7884" format="s8"/>
+            <sample addr="0x0816ADF8" len="0x61" rate="7884" format="s8"/>
+            <sample addr="0x0816AE62" len="0x62" rate="7884" format="s8"/>
+            <sample addr="0x0816BDCC" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x0816BF08" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x0816C03C" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x0816C16C" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x0816C294" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x0816C3B4" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x0816C4CE" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x0816C5DE" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x0816C6E8" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x0816C7E8" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x0816C8E2" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x0816C9D6" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x0816CAC4" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x0816CBA8" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x0816CC88" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x0816CD60" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x0816CE34" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x0816CF00" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x0816CFC8" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x0816D08C" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x0816D14C" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x0816D204" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x0816D2B8" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x0816D364" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x0816D40C" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x0816D4B0" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x0816D552" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x0816D5EE" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x0816D688" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x0816D718" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x0816D7A6" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x0816D8E2" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x0816DA16" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x0816DB46" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x0816DC6E" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x0816DD8E" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x0816DEA8" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x0816DFB8" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x0816E0C2" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x0816E1C2" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x0816E2BC" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x0816E3B0" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x0816E49E" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x0816E582" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x0816E662" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x0816E73A" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x0816E80E" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x0816E8DA" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x0816E9A2" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x0816EA66" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x0816EB26" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x0816EBDE" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x0816EC92" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x0816ED3E" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x0816EDE6" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x0816EE8A" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x0816EF2C" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x0816EFC8" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x0816F062" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x0816F0F2" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x0816F180" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x0816F2BC" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x0816F3F0" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x0816F520" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x0816F648" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x0816F768" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x0816F882" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x0816F992" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x0816FA9C" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x0816FB9C" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x0816FC96" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x0816FD8A" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x0816FE78" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x0816FF5C" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x0817003C" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x08170114" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x081701E8" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081702B4" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x0817037C" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x08170440" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x08170500" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081705B8" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x0817066C" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x08170718" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081707C0" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x08170864" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x08170906" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x081709A2" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x08170A3C" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x08170ACC" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x08170B5A" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x08170C96" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x08170DCA" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x08170EFA" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x08171022" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x08171142" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x0817125C" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x0817136C" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x08171476" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x08171576" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x08171670" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x08171764" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x08171852" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x08171936" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x08171A16" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x08171AEE" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x08171BC2" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x08171C8E" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x08171D56" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x08171E1A" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x08171EDA" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x08171F92" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x08172046" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081720F2" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x0817219A" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x0817223E" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x081722E0" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x0817237C" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x08172416" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x081724A6" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x08172534" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x08172670" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x081727A4" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081728D4" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081729FC" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x08172B1C" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x08172C36" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x08172D46" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x08172E50" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x08172F50" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x0817304A" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x0817313E" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x0817322C" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x08173310" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081733F0" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081734C8" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x0817359C" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x08173668" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x08173730" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081737F4" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x081738B4" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x0817396C" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x08173A20" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x08173ACC" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x08173B74" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x08173C18" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x08173CBA" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x08173D56" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x08173DF0" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x08173E80" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x08173F0E" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x0817404A" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x0817417E" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081742AE" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081743D6" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081744F6" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x08174610" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x08174720" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x0817482A" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x0817492A" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x08174A24" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x08174B18" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x08174C06" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x08174CEA" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x08174DCA" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x08174EA2" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x08174F76" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x08175042" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x0817510A" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081751CE" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x0817528E" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x08175346" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081753FA" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081754A6" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x0817554E" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081755F2" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x08175694" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x08175730" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081757CA" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x0817585A" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081758E8" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x08175A24" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x08175B58" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x08175C88" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x08175DB0" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x08175ED0" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x08175FEA" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x081760FA" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x08176204" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x08176304" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x081763FE" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x081764F2" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x081765E0" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x081766C4" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081767A4" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x0817687C" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x08176950" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x08176A1C" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x08176AE4" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x08176BA8" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x08176C68" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x08176D20" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x08176DD4" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x08176E80" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x08176F28" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x08176FCC" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x0817706E" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x0817710A" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081771A4" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x08177234" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081772C2" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x081773FE" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x08177532" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x08177662" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x0817778A" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081778AA" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x081779C4" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x08177AD4" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x08177BDE" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x08177CDE" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x08177DD8" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x08177ECC" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x08177FBA" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x0817809E" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x0817817E" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x08178256" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x0817832A" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081783F6" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081784BE" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x08178582" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x08178642" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081786FA" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081787AE" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x0817885A" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x08178902" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081789A6" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x08178A48" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x08178AE4" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x08178B7E" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x08178C0E" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x08178D8C" len="0x6C7" rate="7884" format="s8"/>
+            <sample addr="0x0817945C" len="0x680" rate="7884" format="s8"/>
+            <sample addr="0x08179AE4" len="0xC10" rate="7884" format="s8"/>
+            <sample addr="0x0817A6FC" len="0xAC33" rate="7884" format="s8"/>
+            <sample addr="0x08185338" len="0xF2D" rate="7884" format="s8"/>
+            <sample addr="0x0818626E" len="0x1164" rate="7884" format="s8"/>
+            <sample addr="0x081873DA" len="0xE75" rate="7884" format="s8"/>
+            <sample addr="0x08188258" len="0x258B" rate="7884" format="s8"/>
+            <sample addr="0x0818A7EC" len="0x695" rate="7884" format="s8"/>
+            <sample addr="0x0818AE8A" len="0x1A5" rate="7884" format="s8"/>
+            <sample addr="0x0818B038" len="0x3490" rate="7884" format="s8"/>
+            <sample addr="0x0818E4D0" len="0x823E" rate="7884" format="s8"/>
+            <sample addr="0x08196716" len="0x100BA" rate="7884" format="s8"/>
+            <sample addr="0x081A67D8" len="0x295CB" rate="7884" format="s8"/>
+            <sample addr="0x081CFDAC" len="0x9F27" rate="7884" format="s8"/>
+            <sample addr="0x081D9E3C" len="0xF5C" rate="7884" format="s8"/>
+            <sample addr="0x081DADA0" len="0x92B0" rate="7884" format="s8"/>
+            <sample addr="0x081E4058" len="0x47DB" rate="7884" format="s8"/>
+            <sample addr="0x081E883C" len="0xC10" rate="7884" format="s8"/>
+            <sample addr="0x081E9454" len="0x1DDF" rate="7884" format="s8"/>
+            <sample addr="0x081EB23C" len="0x4034" rate="7884" format="s8"/>
+            <sample addr="0x081EF278" len="0x2EA6" rate="7884" format="s8"/>
+            <sample addr="0x081F2126" len="0xB5A" rate="7884" format="s8"/>
+            <sample addr="0x081F2C88" len="0xB5A" rate="7884" format="s8"/>
+            <sample addr="0x081F37EA" len="0x829" rate="7884" format="s8"/>
+            <sample addr="0x081F401C" len="0x848" rate="7884" format="s8"/>
+            <sample addr="0x081F486C" len="0xBB2" rate="7884" format="s8"/>
+            <sample addr="0x081F5426" len="0xC10" rate="7884" format="s8"/>
+            <sample addr="0x081F603E" len="0xB3F" rate="7884" format="s8"/>
+            <sample addr="0x081F6B86" len="0xF5C" rate="7884" format="s8"/>
+            <sample addr="0x081F7AEA" len="0x107B" rate="7884" format="s8"/>
+            <sample addr="0x081F8B6E" len="0x2AA0" rate="7884" format="s8"/>
+            <sample addr="0x081FB616" len="0xBE33" rate="7884" format="s8"/>
+            <sample addr="0x08207452" len="0xF7A6" rate="7884" format="s8"/>
+            <sample addr="0x08216C00" len="0x11CFC" rate="7884" format="s8"/>
+            <sample addr="0x08228904" len="0x421D" rate="7884" format="s8"/>
+            <sample addr="0x0822CB2A" len="0xA48D" rate="7884" format="s8"/>
+            <sample addr="0x08237150" len="0x1377" rate="7884" format="s8"/>
+            <sample addr="0x082384D0" len="0xA3D" rate="7884" format="s8"/>
+            <sample addr="0x08238F16" len="0xCB8" rate="7884" format="s8"/>
+            <sample addr="0x08239BD6" len="0x54C" rate="7884" format="s8"/>
+            <sample addr="0x0823A12A" len="0x4507" rate="7884" format="s8"/>
+            <sample addr="0x0823E63A" len="0xFBB" rate="7884" format="s8"/>
+            <sample addr="0x0823F5FE" len="0xC3DC" rate="7884" format="s8"/>
+            <sample addr="0x0824B9E2" len="0x955" rate="7884" format="s8"/>
+            <sample addr="0x0824C340" len="0x10C8" rate="7884" format="s8"/>
+            <sample addr="0x0824D410" len="0x3AFF" rate="7884" format="s8"/>
+            <sample addr="0x08250F18" len="0x1E4" rate="7884" format="s8"/>
+            <sample addr="0x08251104" len="0x4458" rate="7884" format="s8"/>
+            <sample addr="0x08255564" len="0xEAA" rate="7884" format="s8"/>
+            <sample addr="0x08256416" len="0xEBD" rate="7884" format="s8"/>
+            <sample addr="0x082572DC" len="0x785C" rate="7884" format="s8"/>
+            <sample addr="0x0825EB40" len="0xDDC" rate="7884" format="s8"/>
+            <sample addr="0x0825F924" len="0xD386" rate="7884" format="s8"/>
+            <sample addr="0x0826CCB2" len="0xB93E" rate="7884" format="s8"/>
+            <sample addr="0x082785F8" len="0xAF57" rate="7884" format="s8"/>
+            <sample addr="0x08283558" len="0xD13B" rate="7884" format="s8"/>
+            <sample addr="0x0829069C" len="0x6CC" rate="7884" format="s8"/>
+            <sample addr="0x08290D70" len="0x27E" rate="7884" format="s8"/>
+            <sample addr="0x08290FF6" len="0x62D2" rate="7884" format="s8"/>
+            <sample addr="0x082972D0" len="0x62D2" rate="7884" format="s8"/>
+            <sample addr="0x0829D5AA" len="0x1D11" rate="7884" format="s8"/>
+            <sample addr="0x0829F384" len="0x10BE" rate="7884" format="s8"/>
+            <sample addr="0x082A044A" len="0x660B" rate="7884" format="s8"/>
+            <sample addr="0x082A6A5E" len="0x1ADD" rate="7884" format="s8"/>
+            <sample addr="0x082A8544" len="0x10DA" rate="7884" format="s8"/>
+            <sample addr="0x082A9626" len="0x1A86" rate="7884" format="s8"/>
+            <sample addr="0x082AB0B4" len="0xADE2" rate="7884" format="s8"/>
+            <sample addr="0x082B5E9E" len="0x185F" rate="7884" format="s8"/>
+            <sample addr="0x082B7706" len="0x4907" rate="7884" format="s8"/>
+            <sample addr="0x082BC016" len="0x3D1F" rate="7884" format="s8"/>
+            <sample addr="0x082BFD3E" len="0x71C" rate="7884" format="s8"/>
+            <sample addr="0x082C0462" len="0x71C" rate="7884" format="s8"/>
+            <sample addr="0x082C0B86" len="0x71C" rate="7884" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -20465,8 +21291,413 @@
     <crc32>818F4E4B</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x080AC2C0), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 7884 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x0811BEB2" len="0x1A5" rate="7884" format="s8"/>
+            <sample addr="0x0811C060" len="0xCC3" rate="7884" format="s8"/>
+            <sample addr="0x0811CD2C" len="0x6F7" rate="7884" format="s8"/>
+            <sample addr="0x0811D42C" len="0xC29" rate="7884" format="s8"/>
+            <sample addr="0x0811E05E" len="0x4B8" rate="7884" format="s8"/>
+            <sample addr="0x0811E51E" len="0x1A5" rate="7884" format="s8"/>
+            <sample addr="0x0811E6CC" len="0x50D42" rate="7884" format="s8"/>
+            <sample addr="0x0816F926" len="0x2FB" rate="7884" format="s8"/>
+            <sample addr="0x0816FC2A" len="0x2BB" rate="7884" format="s8"/>
+            <sample addr="0x0816FEEE" len="0x149D" rate="7884" format="s8"/>
+            <sample addr="0x08171394" len="0x1E2" rate="7884" format="s8"/>
+            <sample addr="0x0817157E" len="0x693" rate="7884" format="s8"/>
+            <sample addr="0x08171C1A" len="0x17C8" rate="7884" format="s8"/>
+            <sample addr="0x081733EA" len="0x32D" rate="7884" format="s8"/>
+            <sample addr="0x08173720" len="0x4243" rate="7884" format="s8"/>
+            <sample addr="0x0817796C" len="0xDD6" rate="7884" format="s8"/>
+            <sample addr="0x0817874A" len="0x2143" rate="7884" format="s8"/>
+            <sample addr="0x0817A896" len="0x7433" rate="7884" format="s8"/>
+            <sample addr="0x08181CD2" len="0x3D9" rate="7884" format="s8"/>
+            <sample addr="0x081820B4" len="0x575" rate="7884" format="s8"/>
+            <sample addr="0x08182632" len="0x8750" rate="7884" format="s8"/>
+            <sample addr="0x0818AD8A" len="0x7506" rate="7884" format="s8"/>
+            <sample addr="0x08192298" len="0x6FE4" rate="7884" format="s8"/>
+            <sample addr="0x08199284" len="0x6670" rate="7884" format="s8"/>
+            <sample addr="0x0819F8FC" len="0xED" rate="7884" format="s8"/>
+            <sample addr="0x0819F9F2" len="0xEA" rate="7884" format="s8"/>
+            <sample addr="0x0819FAE4" len="0xE7" rate="7884" format="s8"/>
+            <sample addr="0x0819FBD4" len="0xE1" rate="7884" format="s8"/>
+            <sample addr="0x0819FCBE" len="0xE0" rate="7884" format="s8"/>
+            <sample addr="0x0819FDA6" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x0819FE8A" len="0xD9" rate="7884" format="s8"/>
+            <sample addr="0x0819FF6C" len="0xD8" rate="7884" format="s8"/>
+            <sample addr="0x081A004C" len="0xD2" rate="7884" format="s8"/>
+            <sample addr="0x081A0126" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081A01FE" len="0xCD" rate="7884" format="s8"/>
+            <sample addr="0x081A02D4" len="0xCA" rate="7884" format="s8"/>
+            <sample addr="0x081A03A6" len="0xC7" rate="7884" format="s8"/>
+            <sample addr="0x081A0476" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081A0542" len="0xC0" rate="7884" format="s8"/>
+            <sample addr="0x081A060A" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081A06D2" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081A0796" len="0xB9" rate="7884" format="s8"/>
+            <sample addr="0x081A0858" len="0xB6" rate="7884" format="s8"/>
+            <sample addr="0x081A0916" len="0xB3" rate="7884" format="s8"/>
+            <sample addr="0x081A09D2" len="0xB2" rate="7884" format="s8"/>
+            <sample addr="0x081A0A8C" len="0xAF" rate="7884" format="s8"/>
+            <sample addr="0x081A0B44" len="0xAD" rate="7884" format="s8"/>
+            <sample addr="0x081A0BFA" len="0xAA" rate="7884" format="s8"/>
+            <sample addr="0x081A0CAC" len="0xA7" rate="7884" format="s8"/>
+            <sample addr="0x081A0D5C" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081A0E08" len="0xA3" rate="7884" format="s8"/>
+            <sample addr="0x081A0EB4" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081A0F5C" len="0x9D" rate="7884" format="s8"/>
+            <sample addr="0x081A1002" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081A10A6" len="0x9B" rate="7884" format="s8"/>
+            <sample addr="0x081A114A" len="0x98" rate="7884" format="s8"/>
+            <sample addr="0x081A11EA" len="0x97" rate="7884" format="s8"/>
+            <sample addr="0x081A128A" len="0x93" rate="7884" format="s8"/>
+            <sample addr="0x081A1326" len="0x90" rate="7884" format="s8"/>
+            <sample addr="0x081A13BE" len="0x90" rate="7884" format="s8"/>
+            <sample addr="0x081A1456" len="0x8D" rate="7884" format="s8"/>
+            <sample addr="0x081A14EC" len="0x8A" rate="7884" format="s8"/>
+            <sample addr="0x081A157E" len="0x8A" rate="7884" format="s8"/>
+            <sample addr="0x081A1610" len="0x89" rate="7884" format="s8"/>
+            <sample addr="0x081A16A2" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081A1730" len="0x83" rate="7884" format="s8"/>
+            <sample addr="0x081A17BC" len="0x82" rate="7884" format="s8"/>
+            <sample addr="0x081A1846" len="0x7F" rate="7884" format="s8"/>
+            <sample addr="0x081A18CE" len="0x7E" rate="7884" format="s8"/>
+            <sample addr="0x081A1954" len="0x7C" rate="7884" format="s8"/>
+            <sample addr="0x081A19D8" len="0x7A" rate="7884" format="s8"/>
+            <sample addr="0x081A1A5A" len="0x79" rate="7884" format="s8"/>
+            <sample addr="0x081A1ADC" len="0x77" rate="7884" format="s8"/>
+            <sample addr="0x081A1B5C" len="0x75" rate="7884" format="s8"/>
+            <sample addr="0x081A1BDA" len="0x74" rate="7884" format="s8"/>
+            <sample addr="0x081A1C56" len="0x72" rate="7884" format="s8"/>
+            <sample addr="0x081A1CD0" len="0x70" rate="7884" format="s8"/>
+            <sample addr="0x081A1D48" len="0x6F" rate="7884" format="s8"/>
+            <sample addr="0x081A1DC0" len="0x6D" rate="7884" format="s8"/>
+            <sample addr="0x081A1E36" len="0x6C" rate="7884" format="s8"/>
+            <sample addr="0x081A1EAA" len="0x6A" rate="7884" format="s8"/>
+            <sample addr="0x081A1F1C" len="0x68" rate="7884" format="s8"/>
+            <sample addr="0x081A1F8C" len="0x67" rate="7884" format="s8"/>
+            <sample addr="0x081A1FFC" len="0x65" rate="7884" format="s8"/>
+            <sample addr="0x081A206A" len="0x64" rate="7884" format="s8"/>
+            <sample addr="0x081A20D6" len="0x63" rate="7884" format="s8"/>
+            <sample addr="0x081A2142" len="0x61" rate="7884" format="s8"/>
+            <sample addr="0x081A21AC" len="0x62" rate="7884" format="s8"/>
+            <sample addr="0x081A3116" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x081A3252" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x081A3386" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081A34B6" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081A35DE" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081A36FE" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x081A3818" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x081A3928" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x081A3A32" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x081A3B32" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x081A3C2C" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x081A3D20" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x081A3E0E" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x081A3EF2" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081A3FD2" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081A40AA" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x081A417E" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081A424A" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081A4312" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081A43D6" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x081A4496" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081A454E" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081A4602" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081A46AE" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081A4756" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081A47FA" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x081A489C" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x081A4938" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081A49D2" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x081A4A62" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081A4AF0" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x081A4C2C" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x081A4D60" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081A4E90" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081A4FB8" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081A50D8" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x081A51F2" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x081A5302" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x081A540C" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x081A550C" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x081A5606" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x081A56FA" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x081A57E8" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x081A58CC" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081A59AC" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081A5A84" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x081A5B58" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081A5C24" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081A5CEC" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081A5DB0" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x081A5E70" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081A5F28" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081A5FDC" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081A6088" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081A6130" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081A61D4" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x081A6276" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x081A6312" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081A63AC" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x081A643C" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081A64CA" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x081A6606" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x081A673A" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081A686A" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081A6992" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081A6AB2" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x081A6BCC" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x081A6CDC" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x081A6DE6" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x081A6EE6" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x081A6FE0" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x081A70D4" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x081A71C2" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x081A72A6" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081A7386" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081A745E" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x081A7532" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081A75FE" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081A76C6" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081A778A" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x081A784A" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081A7902" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081A79B6" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081A7A62" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081A7B0A" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081A7BAE" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x081A7C50" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x081A7CEC" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081A7D86" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x081A7E16" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081A7EA4" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x081A7FE0" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x081A8114" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081A8244" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081A836C" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081A848C" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x081A85A6" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x081A86B6" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x081A87C0" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x081A88C0" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x081A89BA" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x081A8AAE" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x081A8B9C" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x081A8C80" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081A8D60" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081A8E38" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x081A8F0C" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081A8FD8" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081A90A0" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081A9164" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x081A9224" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081A92DC" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081A9390" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081A943C" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081A94E4" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081A9588" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x081A962A" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x081A96C6" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081A9760" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x081A97F0" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081A987E" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x081A99BA" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x081A9AEE" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081A9C1E" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081A9D46" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081A9E66" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x081A9F80" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x081AA090" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x081AA19A" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x081AA29A" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x081AA394" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x081AA488" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x081AA576" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x081AA65A" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081AA73A" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081AA812" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x081AA8E6" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081AA9B2" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081AAA7A" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081AAB3E" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x081AABFE" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081AACB6" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081AAD6A" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081AAE16" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081AAEBE" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081AAF62" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x081AB004" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x081AB0A0" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081AB13A" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x081AB1CA" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081AB258" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x081AB394" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x081AB4C8" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081AB5F8" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081AB720" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081AB840" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x081AB95A" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x081ABA6A" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x081ABB74" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x081ABC74" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x081ABD6E" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x081ABE62" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x081ABF50" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x081AC034" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081AC114" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081AC1EC" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x081AC2C0" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081AC38C" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081AC454" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081AC518" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x081AC5D8" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081AC690" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081AC744" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081AC7F0" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081AC898" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081AC93C" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x081AC9DE" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x081ACA7A" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081ACB14" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x081ACBA4" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081ACC32" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x081ACD6E" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x081ACEA2" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081ACFD2" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081AD0FA" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081AD21A" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x081AD334" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x081AD444" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x081AD54E" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x081AD64E" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x081AD748" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x081AD83C" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x081AD92A" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x081ADA0E" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081ADAEE" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081ADBC6" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x081ADC9A" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081ADD66" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081ADE2E" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081ADEF2" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x081ADFB2" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081AE06A" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081AE11E" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081AE1CA" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081AE272" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081AE316" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x081AE3B8" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x081AE454" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081AE4EE" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x081AE57E" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081AE60C" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x081AE748" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x081AE87C" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081AE9AC" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081AEAD4" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081AEBF4" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x081AED0E" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x081AEE1E" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x081AEF28" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x081AF028" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x081AF122" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x081AF216" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x081AF304" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x081AF3E8" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081AF4C8" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081AF5A0" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x081AF674" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081AF740" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081AF808" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081AF8CC" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x081AF98C" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081AFA44" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081AFAF8" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081AFBA4" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081AFC4C" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081AFCF0" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x081AFD92" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x081AFE2E" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081AFEC8" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x081AFF58" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081B00D6" len="0x6C7" rate="7884" format="s8"/>
+            <sample addr="0x081B07A6" len="0x680" rate="7884" format="s8"/>
+            <sample addr="0x081B0E2E" len="0xC10" rate="7884" format="s8"/>
+            <sample addr="0x081B1A46" len="0xAC33" rate="7884" format="s8"/>
+            <sample addr="0x081BC682" len="0xF2D" rate="7884" format="s8"/>
+            <sample addr="0x081BD5B8" len="0x1164" rate="7884" format="s8"/>
+            <sample addr="0x081BE724" len="0xE75" rate="7884" format="s8"/>
+            <sample addr="0x081BF5A2" len="0x258B" rate="7884" format="s8"/>
+            <sample addr="0x081C1B36" len="0x695" rate="7884" format="s8"/>
+            <sample addr="0x081C21D4" len="0x1A5" rate="7884" format="s8"/>
+            <sample addr="0x081C2382" len="0x3490" rate="7884" format="s8"/>
+            <sample addr="0x081C581A" len="0x823E" rate="7884" format="s8"/>
+            <sample addr="0x081CDA60" len="0x100BA" rate="7884" format="s8"/>
+            <sample addr="0x081DDB22" len="0x295CB" rate="7884" format="s8"/>
+            <sample addr="0x082070F6" len="0x9F27" rate="7884" format="s8"/>
+            <sample addr="0x08211186" len="0xF5C" rate="7884" format="s8"/>
+            <sample addr="0x082120EA" len="0x92B0" rate="7884" format="s8"/>
+            <sample addr="0x0821B3A2" len="0x47DB" rate="7884" format="s8"/>
+            <sample addr="0x0821FB86" len="0xC10" rate="7884" format="s8"/>
+            <sample addr="0x0822079E" len="0x1DDF" rate="7884" format="s8"/>
+            <sample addr="0x08222586" len="0x4034" rate="7884" format="s8"/>
+            <sample addr="0x082265C2" len="0x2EA6" rate="7884" format="s8"/>
+            <sample addr="0x08229470" len="0xB5A" rate="7884" format="s8"/>
+            <sample addr="0x08229FD2" len="0xB5A" rate="7884" format="s8"/>
+            <sample addr="0x0822AB34" len="0x829" rate="7884" format="s8"/>
+            <sample addr="0x0822B366" len="0x848" rate="7884" format="s8"/>
+            <sample addr="0x0822BBB6" len="0xBB2" rate="7884" format="s8"/>
+            <sample addr="0x0822C770" len="0xC10" rate="7884" format="s8"/>
+            <sample addr="0x0822D388" len="0xB3F" rate="7884" format="s8"/>
+            <sample addr="0x0822DED0" len="0xF5C" rate="7884" format="s8"/>
+            <sample addr="0x0822EE34" len="0x107B" rate="7884" format="s8"/>
+            <sample addr="0x0822FEB8" len="0x2AA0" rate="7884" format="s8"/>
+            <sample addr="0x08232960" len="0xBE33" rate="7884" format="s8"/>
+            <sample addr="0x0823E79C" len="0xF7A6" rate="7884" format="s8"/>
+            <sample addr="0x0824DF4A" len="0x11CFC" rate="7884" format="s8"/>
+            <sample addr="0x0825FC4E" len="0x421D" rate="7884" format="s8"/>
+            <sample addr="0x08263E74" len="0xA48D" rate="7884" format="s8"/>
+            <sample addr="0x0826E49A" len="0x1377" rate="7884" format="s8"/>
+            <sample addr="0x0826F81A" len="0xA3D" rate="7884" format="s8"/>
+            <sample addr="0x08270260" len="0xCB8" rate="7884" format="s8"/>
+            <sample addr="0x08270F20" len="0x54C" rate="7884" format="s8"/>
+            <sample addr="0x08271474" len="0x4507" rate="7884" format="s8"/>
+            <sample addr="0x08275984" len="0xFBB" rate="7884" format="s8"/>
+            <sample addr="0x08276948" len="0xC3DC" rate="7884" format="s8"/>
+            <sample addr="0x08282D2C" len="0x955" rate="7884" format="s8"/>
+            <sample addr="0x0828368A" len="0x10C8" rate="7884" format="s8"/>
+            <sample addr="0x0828475A" len="0x3AFF" rate="7884" format="s8"/>
+            <sample addr="0x08288262" len="0x1E4" rate="7884" format="s8"/>
+            <sample addr="0x0828844E" len="0x4458" rate="7884" format="s8"/>
+            <sample addr="0x0828C8AE" len="0xEAA" rate="7884" format="s8"/>
+            <sample addr="0x0828D760" len="0xEBD" rate="7884" format="s8"/>
+            <sample addr="0x0828E626" len="0x785C" rate="7884" format="s8"/>
+            <sample addr="0x08295E8A" len="0xDDC" rate="7884" format="s8"/>
+            <sample addr="0x08296C6E" len="0xD386" rate="7884" format="s8"/>
+            <sample addr="0x082A3FFC" len="0xB93E" rate="7884" format="s8"/>
+            <sample addr="0x082AF942" len="0xAF57" rate="7884" format="s8"/>
+            <sample addr="0x082BA8A2" len="0xD13B" rate="7884" format="s8"/>
+            <sample addr="0x082C79E6" len="0x6CC" rate="7884" format="s8"/>
+            <sample addr="0x082C80BA" len="0x27E" rate="7884" format="s8"/>
+            <sample addr="0x082C8340" len="0x62D2" rate="7884" format="s8"/>
+            <sample addr="0x082CE61A" len="0x62D2" rate="7884" format="s8"/>
+            <sample addr="0x082D48F4" len="0x1D11" rate="7884" format="s8"/>
+            <sample addr="0x082D66CE" len="0x10BE" rate="7884" format="s8"/>
+            <sample addr="0x082D7794" len="0x660B" rate="7884" format="s8"/>
+            <sample addr="0x082DDDA8" len="0x1ADD" rate="7884" format="s8"/>
+            <sample addr="0x082DF88E" len="0x10DA" rate="7884" format="s8"/>
+            <sample addr="0x082E0970" len="0x1A86" rate="7884" format="s8"/>
+            <sample addr="0x082E23FE" len="0xADE2" rate="7884" format="s8"/>
+            <sample addr="0x082ED1E8" len="0x185F" rate="7884" format="s8"/>
+            <sample addr="0x082EEA50" len="0x4907" rate="7884" format="s8"/>
+            <sample addr="0x082F3360" len="0x3D1F" rate="7884" format="s8"/>
+            <sample addr="0x082F7088" len="0x71C" rate="7884" format="s8"/>
+            <sample addr="0x082F77AC" len="0x71C" rate="7884" format="s8"/>
+            <sample addr="0x082F7ED0" len="0x71C" rate="7884" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -20477,8 +21708,412 @@
     <crc32>C58A04C1</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x080AA4A0), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 7884 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x080ED582" len="0x1A5" rate="7884" format="s8"/>
+            <sample addr="0x080ED730" len="0xCC3" rate="7884" format="s8"/>
+            <sample addr="0x080EE3FC" len="0x6F7" rate="7884" format="s8"/>
+            <sample addr="0x080EEAFC" len="0xC29" rate="7884" format="s8"/>
+            <sample addr="0x080EF72E" len="0x4B8" rate="7884" format="s8"/>
+            <sample addr="0x080EFBEE" len="0x1A5" rate="7884" format="s8"/>
+            <sample addr="0x080EFD9C" len="0x50D42" rate="7884" format="s8"/>
+            <sample addr="0x08140FE6" len="0x2FB" rate="7884" format="s8"/>
+            <sample addr="0x081412EA" len="0x2BB" rate="7884" format="s8"/>
+            <sample addr="0x081415AE" len="0x149D" rate="7884" format="s8"/>
+            <sample addr="0x08142A54" len="0x1E2" rate="7884" format="s8"/>
+            <sample addr="0x08142C3E" len="0x693" rate="7884" format="s8"/>
+            <sample addr="0x081432DA" len="0x17C8" rate="7884" format="s8"/>
+            <sample addr="0x08144AAA" len="0x32D" rate="7884" format="s8"/>
+            <sample addr="0x08144DE0" len="0x4243" rate="7884" format="s8"/>
+            <sample addr="0x0814902C" len="0xDD6" rate="7884" format="s8"/>
+            <sample addr="0x08149E0A" len="0x2463" rate="7884" format="s8"/>
+            <sample addr="0x0814C276" len="0x7433" rate="7884" format="s8"/>
+            <sample addr="0x081536B2" len="0x3D9" rate="7884" format="s8"/>
+            <sample addr="0x08153A94" len="0x575" rate="7884" format="s8"/>
+            <sample addr="0x08154012" len="0x8750" rate="7884" format="s8"/>
+            <sample addr="0x0815C76A" len="0x57C7" rate="7884" format="s8"/>
+            <sample addr="0x08161F3A" len="0x6670" rate="7884" format="s8"/>
+            <sample addr="0x081685B2" len="0xED" rate="7884" format="s8"/>
+            <sample addr="0x081686A8" len="0xEA" rate="7884" format="s8"/>
+            <sample addr="0x0816879A" len="0xE7" rate="7884" format="s8"/>
+            <sample addr="0x0816888A" len="0xE1" rate="7884" format="s8"/>
+            <sample addr="0x08168974" len="0xE0" rate="7884" format="s8"/>
+            <sample addr="0x08168A5C" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x08168B40" len="0xD9" rate="7884" format="s8"/>
+            <sample addr="0x08168C22" len="0xD8" rate="7884" format="s8"/>
+            <sample addr="0x08168D02" len="0xD2" rate="7884" format="s8"/>
+            <sample addr="0x08168DDC" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x08168EB4" len="0xCD" rate="7884" format="s8"/>
+            <sample addr="0x08168F8A" len="0xCA" rate="7884" format="s8"/>
+            <sample addr="0x0816905C" len="0xC7" rate="7884" format="s8"/>
+            <sample addr="0x0816912C" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081691F8" len="0xC0" rate="7884" format="s8"/>
+            <sample addr="0x081692C0" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x08169388" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x0816944C" len="0xB9" rate="7884" format="s8"/>
+            <sample addr="0x0816950E" len="0xB6" rate="7884" format="s8"/>
+            <sample addr="0x081695CC" len="0xB3" rate="7884" format="s8"/>
+            <sample addr="0x08169688" len="0xB2" rate="7884" format="s8"/>
+            <sample addr="0x08169742" len="0xAF" rate="7884" format="s8"/>
+            <sample addr="0x081697FA" len="0xAD" rate="7884" format="s8"/>
+            <sample addr="0x081698B0" len="0xAA" rate="7884" format="s8"/>
+            <sample addr="0x08169962" len="0xA7" rate="7884" format="s8"/>
+            <sample addr="0x08169A12" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x08169ABE" len="0xA3" rate="7884" format="s8"/>
+            <sample addr="0x08169B6A" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x08169C12" len="0x9D" rate="7884" format="s8"/>
+            <sample addr="0x08169CB8" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x08169D5C" len="0x9B" rate="7884" format="s8"/>
+            <sample addr="0x08169E00" len="0x98" rate="7884" format="s8"/>
+            <sample addr="0x08169EA0" len="0x97" rate="7884" format="s8"/>
+            <sample addr="0x08169F40" len="0x93" rate="7884" format="s8"/>
+            <sample addr="0x08169FDC" len="0x90" rate="7884" format="s8"/>
+            <sample addr="0x0816A074" len="0x90" rate="7884" format="s8"/>
+            <sample addr="0x0816A10C" len="0x8D" rate="7884" format="s8"/>
+            <sample addr="0x0816A1A2" len="0x8A" rate="7884" format="s8"/>
+            <sample addr="0x0816A234" len="0x8A" rate="7884" format="s8"/>
+            <sample addr="0x0816A2C6" len="0x89" rate="7884" format="s8"/>
+            <sample addr="0x0816A358" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x0816A3E6" len="0x83" rate="7884" format="s8"/>
+            <sample addr="0x0816A472" len="0x82" rate="7884" format="s8"/>
+            <sample addr="0x0816A4FC" len="0x7F" rate="7884" format="s8"/>
+            <sample addr="0x0816A584" len="0x7E" rate="7884" format="s8"/>
+            <sample addr="0x0816A60A" len="0x7C" rate="7884" format="s8"/>
+            <sample addr="0x0816A68E" len="0x7A" rate="7884" format="s8"/>
+            <sample addr="0x0816A710" len="0x79" rate="7884" format="s8"/>
+            <sample addr="0x0816A792" len="0x77" rate="7884" format="s8"/>
+            <sample addr="0x0816A812" len="0x75" rate="7884" format="s8"/>
+            <sample addr="0x0816A890" len="0x74" rate="7884" format="s8"/>
+            <sample addr="0x0816A90C" len="0x72" rate="7884" format="s8"/>
+            <sample addr="0x0816A986" len="0x70" rate="7884" format="s8"/>
+            <sample addr="0x0816A9FE" len="0x6F" rate="7884" format="s8"/>
+            <sample addr="0x0816AA76" len="0x6D" rate="7884" format="s8"/>
+            <sample addr="0x0816AAEC" len="0x6C" rate="7884" format="s8"/>
+            <sample addr="0x0816AB60" len="0x6A" rate="7884" format="s8"/>
+            <sample addr="0x0816ABD2" len="0x68" rate="7884" format="s8"/>
+            <sample addr="0x0816AC42" len="0x67" rate="7884" format="s8"/>
+            <sample addr="0x0816ACB2" len="0x65" rate="7884" format="s8"/>
+            <sample addr="0x0816AD20" len="0x64" rate="7884" format="s8"/>
+            <sample addr="0x0816AD8C" len="0x63" rate="7884" format="s8"/>
+            <sample addr="0x0816ADF8" len="0x61" rate="7884" format="s8"/>
+            <sample addr="0x0816AE62" len="0x62" rate="7884" format="s8"/>
+            <sample addr="0x0816BDCC" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x0816BF08" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x0816C03C" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x0816C16C" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x0816C294" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x0816C3B4" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x0816C4CE" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x0816C5DE" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x0816C6E8" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x0816C7E8" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x0816C8E2" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x0816C9D6" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x0816CAC4" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x0816CBA8" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x0816CC88" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x0816CD60" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x0816CE34" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x0816CF00" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x0816CFC8" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x0816D08C" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x0816D14C" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x0816D204" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x0816D2B8" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x0816D364" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x0816D40C" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x0816D4B0" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x0816D552" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x0816D5EE" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x0816D688" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x0816D718" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x0816D7A6" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x0816D8E2" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x0816DA16" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x0816DB46" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x0816DC6E" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x0816DD8E" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x0816DEA8" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x0816DFB8" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x0816E0C2" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x0816E1C2" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x0816E2BC" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x0816E3B0" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x0816E49E" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x0816E582" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x0816E662" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x0816E73A" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x0816E80E" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x0816E8DA" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x0816E9A2" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x0816EA66" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x0816EB26" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x0816EBDE" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x0816EC92" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x0816ED3E" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x0816EDE6" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x0816EE8A" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x0816EF2C" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x0816EFC8" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x0816F062" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x0816F0F2" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x0816F180" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x0816F2BC" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x0816F3F0" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x0816F520" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x0816F648" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x0816F768" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x0816F882" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x0816F992" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x0816FA9C" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x0816FB9C" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x0816FC96" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x0816FD8A" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x0816FE78" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x0816FF5C" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x0817003C" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x08170114" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x081701E8" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081702B4" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x0817037C" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x08170440" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x08170500" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081705B8" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x0817066C" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x08170718" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x081707C0" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x08170864" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x08170906" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x081709A2" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x08170A3C" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x08170ACC" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x08170B5A" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x08170C96" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x08170DCA" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x08170EFA" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x08171022" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x08171142" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x0817125C" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x0817136C" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x08171476" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x08171576" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x08171670" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x08171764" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x08171852" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x08171936" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x08171A16" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x08171AEE" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x08171BC2" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x08171C8E" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x08171D56" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x08171E1A" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x08171EDA" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x08171F92" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x08172046" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081720F2" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x0817219A" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x0817223E" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x081722E0" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x0817237C" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x08172416" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x081724A6" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x08172534" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x08172670" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x081727A4" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081728D4" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081729FC" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x08172B1C" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x08172C36" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x08172D46" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x08172E50" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x08172F50" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x0817304A" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x0817313E" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x0817322C" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x08173310" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081733F0" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x081734C8" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x0817359C" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x08173668" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x08173730" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081737F4" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x081738B4" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x0817396C" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x08173A20" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x08173ACC" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x08173B74" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x08173C18" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x08173CBA" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x08173D56" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x08173DF0" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x08173E80" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x08173F0E" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x0817404A" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x0817417E" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x081742AE" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x081743D6" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081744F6" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x08174610" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x08174720" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x0817482A" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x0817492A" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x08174A24" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x08174B18" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x08174C06" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x08174CEA" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x08174DCA" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x08174EA2" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x08174F76" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x08175042" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x0817510A" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x081751CE" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x0817528E" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x08175346" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081753FA" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x081754A6" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x0817554E" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081755F2" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x08175694" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x08175730" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081757CA" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x0817585A" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081758E8" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x08175A24" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x08175B58" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x08175C88" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x08175DB0" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x08175ED0" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x08175FEA" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x081760FA" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x08176204" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x08176304" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x081763FE" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x081764F2" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x081765E0" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x081766C4" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x081767A4" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x0817687C" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x08176950" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x08176A1C" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x08176AE4" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x08176BA8" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x08176C68" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x08176D20" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x08176DD4" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x08176E80" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x08176F28" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x08176FCC" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x0817706E" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x0817710A" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x081771A4" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x08177234" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x081772C2" len="0x134" rate="7884" format="s8"/>
+            <sample addr="0x081773FE" len="0x12C" rate="7884" format="s8"/>
+            <sample addr="0x08177532" len="0x128" rate="7884" format="s8"/>
+            <sample addr="0x08177662" len="0x120" rate="7884" format="s8"/>
+            <sample addr="0x0817778A" len="0x118" rate="7884" format="s8"/>
+            <sample addr="0x081778AA" len="0x111" rate="7884" format="s8"/>
+            <sample addr="0x081779C4" len="0x108" rate="7884" format="s8"/>
+            <sample addr="0x08177AD4" len="0x101" rate="7884" format="s8"/>
+            <sample addr="0x08177BDE" len="0xF8" rate="7884" format="s8"/>
+            <sample addr="0x08177CDE" len="0xF2" rate="7884" format="s8"/>
+            <sample addr="0x08177DD8" len="0xEC" rate="7884" format="s8"/>
+            <sample addr="0x08177ECC" len="0xE6" rate="7884" format="s8"/>
+            <sample addr="0x08177FBA" len="0xDC" rate="7884" format="s8"/>
+            <sample addr="0x0817809E" len="0xD7" rate="7884" format="s8"/>
+            <sample addr="0x0817817E" len="0xD0" rate="7884" format="s8"/>
+            <sample addr="0x08178256" len="0xCB" rate="7884" format="s8"/>
+            <sample addr="0x0817832A" len="0xC4" rate="7884" format="s8"/>
+            <sample addr="0x081783F6" len="0xBF" rate="7884" format="s8"/>
+            <sample addr="0x081784BE" len="0xBC" rate="7884" format="s8"/>
+            <sample addr="0x08178582" len="0xB8" rate="7884" format="s8"/>
+            <sample addr="0x08178642" len="0xB0" rate="7884" format="s8"/>
+            <sample addr="0x081786FA" len="0xAC" rate="7884" format="s8"/>
+            <sample addr="0x081787AE" len="0xA4" rate="7884" format="s8"/>
+            <sample addr="0x0817885A" len="0xA0" rate="7884" format="s8"/>
+            <sample addr="0x08178902" len="0x9C" rate="7884" format="s8"/>
+            <sample addr="0x081789A6" len="0x99" rate="7884" format="s8"/>
+            <sample addr="0x08178A48" len="0x94" rate="7884" format="s8"/>
+            <sample addr="0x08178AE4" len="0x91" rate="7884" format="s8"/>
+            <sample addr="0x08178B7E" len="0x88" rate="7884" format="s8"/>
+            <sample addr="0x08178C0E" len="0x85" rate="7884" format="s8"/>
+            <sample addr="0x08178D8C" len="0x6C7" rate="7884" format="s8"/>
+            <sample addr="0x0817945C" len="0x680" rate="7884" format="s8"/>
+            <sample addr="0x08179AE4" len="0xC10" rate="7884" format="s8"/>
+            <sample addr="0x0817A6FC" len="0xAC33" rate="7884" format="s8"/>
+            <sample addr="0x08185338" len="0xF2D" rate="7884" format="s8"/>
+            <sample addr="0x0818626E" len="0x1164" rate="7884" format="s8"/>
+            <sample addr="0x081873DA" len="0xE75" rate="7884" format="s8"/>
+            <sample addr="0x08188258" len="0x258B" rate="7884" format="s8"/>
+            <sample addr="0x0818A7EC" len="0x695" rate="7884" format="s8"/>
+            <sample addr="0x0818AE8A" len="0x1A5" rate="7884" format="s8"/>
+            <sample addr="0x0818B038" len="0x3490" rate="7884" format="s8"/>
+            <sample addr="0x0818E4D0" len="0x823E" rate="7884" format="s8"/>
+            <sample addr="0x08196716" len="0x100BA" rate="7884" format="s8"/>
+            <sample addr="0x081A67D8" len="0x295CB" rate="7884" format="s8"/>
+            <sample addr="0x081CFDAC" len="0x9F27" rate="7884" format="s8"/>
+            <sample addr="0x081D9E3C" len="0xF5C" rate="7884" format="s8"/>
+            <sample addr="0x081DADA0" len="0x92B0" rate="7884" format="s8"/>
+            <sample addr="0x081E4058" len="0x47DB" rate="7884" format="s8"/>
+            <sample addr="0x081E883C" len="0xC10" rate="7884" format="s8"/>
+            <sample addr="0x081E9454" len="0x1DDF" rate="7884" format="s8"/>
+            <sample addr="0x081EB23C" len="0x4034" rate="7884" format="s8"/>
+            <sample addr="0x081EF278" len="0x2EA6" rate="7884" format="s8"/>
+            <sample addr="0x081F2126" len="0xB5A" rate="7884" format="s8"/>
+            <sample addr="0x081F2C88" len="0xB5A" rate="7884" format="s8"/>
+            <sample addr="0x081F37EA" len="0x829" rate="7884" format="s8"/>
+            <sample addr="0x081F401C" len="0x848" rate="7884" format="s8"/>
+            <sample addr="0x081F486C" len="0xBB2" rate="7884" format="s8"/>
+            <sample addr="0x081F5426" len="0xC10" rate="7884" format="s8"/>
+            <sample addr="0x081F603E" len="0xB3F" rate="7884" format="s8"/>
+            <sample addr="0x081F6B86" len="0xF5C" rate="7884" format="s8"/>
+            <sample addr="0x081F7AEA" len="0x107B" rate="7884" format="s8"/>
+            <sample addr="0x081F8B6E" len="0x2AA0" rate="7884" format="s8"/>
+            <sample addr="0x081FB616" len="0xBE33" rate="7884" format="s8"/>
+            <sample addr="0x08207452" len="0xF7A6" rate="7884" format="s8"/>
+            <sample addr="0x08216C00" len="0x11CFC" rate="7884" format="s8"/>
+            <sample addr="0x08228904" len="0x421D" rate="7884" format="s8"/>
+            <sample addr="0x0822CB2A" len="0xA48D" rate="7884" format="s8"/>
+            <sample addr="0x08237150" len="0x1377" rate="7884" format="s8"/>
+            <sample addr="0x082384D0" len="0xA3D" rate="7884" format="s8"/>
+            <sample addr="0x08238F16" len="0xCB8" rate="7884" format="s8"/>
+            <sample addr="0x08239BD6" len="0x54C" rate="7884" format="s8"/>
+            <sample addr="0x0823A12A" len="0x4507" rate="7884" format="s8"/>
+            <sample addr="0x0823E63A" len="0xFBB" rate="7884" format="s8"/>
+            <sample addr="0x0823F5FE" len="0xC3DC" rate="7884" format="s8"/>
+            <sample addr="0x0824B9E2" len="0x955" rate="7884" format="s8"/>
+            <sample addr="0x0824C340" len="0x10C8" rate="7884" format="s8"/>
+            <sample addr="0x0824D410" len="0x3AFF" rate="7884" format="s8"/>
+            <sample addr="0x08250F18" len="0x1E4" rate="7884" format="s8"/>
+            <sample addr="0x08251104" len="0x4458" rate="7884" format="s8"/>
+            <sample addr="0x08255564" len="0xEAA" rate="7884" format="s8"/>
+            <sample addr="0x08256416" len="0xEBD" rate="7884" format="s8"/>
+            <sample addr="0x082572DC" len="0x785C" rate="7884" format="s8"/>
+            <sample addr="0x0825EB40" len="0xDDC" rate="7884" format="s8"/>
+            <sample addr="0x0825F924" len="0xD386" rate="7884" format="s8"/>
+            <sample addr="0x0826CCB2" len="0xB93E" rate="7884" format="s8"/>
+            <sample addr="0x082785F8" len="0xAF57" rate="7884" format="s8"/>
+            <sample addr="0x08283558" len="0xD13B" rate="7884" format="s8"/>
+            <sample addr="0x0829069C" len="0x6CC" rate="7884" format="s8"/>
+            <sample addr="0x08290D70" len="0x27E" rate="7884" format="s8"/>
+            <sample addr="0x08290FF6" len="0x62D2" rate="7884" format="s8"/>
+            <sample addr="0x082972D0" len="0x62D2" rate="7884" format="s8"/>
+            <sample addr="0x0829D5AA" len="0x1D11" rate="7884" format="s8"/>
+            <sample addr="0x0829F384" len="0x10BE" rate="7884" format="s8"/>
+            <sample addr="0x082A044A" len="0x660B" rate="7884" format="s8"/>
+            <sample addr="0x082A6A5E" len="0x1ADD" rate="7884" format="s8"/>
+            <sample addr="0x082A8544" len="0x10DA" rate="7884" format="s8"/>
+            <sample addr="0x082A9626" len="0x1A86" rate="7884" format="s8"/>
+            <sample addr="0x082AB0B4" len="0xADE2" rate="7884" format="s8"/>
+            <sample addr="0x082B5E9E" len="0x185F" rate="7884" format="s8"/>
+            <sample addr="0x082B7706" len="0x4907" rate="7884" format="s8"/>
+            <sample addr="0x082BC016" len="0x3D1F" rate="7884" format="s8"/>
+            <sample addr="0x082BFD3E" len="0x71C" rate="7884" format="s8"/>
+            <sample addr="0x082C0462" len="0x71C" rate="7884" format="s8"/>
+            <sample addr="0x082C0B86" len="0x71C" rate="7884" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -20661,7 +22296,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -20673,7 +22308,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -20685,7 +22320,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -20697,7 +22332,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -20720,7 +22355,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -20921,7 +22556,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -20933,7 +22568,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -21429,8 +23064,154 @@
     <crc32>E1578D25</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x0809D230), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 8600 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Music" engine="PCM">
+          <samples>
+            <sample addr="0x0815B7FC" len="0x4786" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0815FF90" len="0xD43A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081B6FE8" len="0x2D12" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081B9D08" len="0x8BEE" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081E7658" len="0x8B28" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081F018C" len="0xC320" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08217E34" len="0x4D6C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0821CBAC" len="0x5F6C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0822F588" len="0xA4C2" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08239A58" len="0x3362" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0823CDC8" len="0x363E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08240414" len="0xE02A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0824E44C" len="0x3594" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082519EC" len="0x8F10" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0825A908" len="0x8FCA" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082638E0" len="0x8FA4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0826C890" len="0x11F78" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0827E814" len="0x48E8" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08283108" len="0x48FA" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08287A10" len="0x4936" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0828C3B4" len="0x35014" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0833D100" len="0x3D54" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08340E60" len="0x3D7C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08344BE8" len="0x3D7C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08348970" len="0x7904" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08350280" len="0x7954" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08357BE0" len="0x7954" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0835F540" len="0x1D4C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08361298" len="0x3AFC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08364DA0" len="0x3AFC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083688A8" len="0x8494" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08370D48" len="0x8494" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083791E8" len="0x233C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0837B530" len="0x2364" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0837D8A0" len="0x238C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0837FC38" len="0x23B4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08381FF8" len="0xF5DC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083915E0" len="0xF5DC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083A0BC8" len="0x742C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083A8000" len="0x15F4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083A9600" len="0x5884" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083AEE90" len="0x24BE" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083B135C" len="0x9254" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083BA5BC" len="0x729C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083C3F14" len="0x4994" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083C88B4" len="0x9C4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083C9284" len="0x14C2" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083CA754" len="0x1A3E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083CC1A0" len="0x158A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083D1BF4" len="0x283C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083D73B4" len="0x1E6C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083D9A04" len="0x1862" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083E2828" len="0x302C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083F5368" len="0x13E8" rate="8600" format="adpcm" codec="massmedia"/>
+          </samples>
+        </program>
+        <program id="2" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x08139E1C" len="0xC65" rate="8600" format="s8"/>
+            <sample addr="0x0813AA90" len="0x1CCE" rate="8600" format="s8"/>
+            <sample addr="0x0813C76C" len="0x136D" rate="8600" format="s8"/>
+            <sample addr="0x0813DAE8" len="0x1AA3" rate="8600" format="s8"/>
+            <sample addr="0x0813F598" len="0x34C" rate="8600" format="s8"/>
+            <sample addr="0x0813F8F0" len="0x2820" rate="8600" format="s8"/>
+            <sample addr="0x0814211C" len="0x83A" rate="8600" format="s8"/>
+            <sample addr="0x08142964" len="0x712" rate="8600" format="s8"/>
+            <sample addr="0x08143084" len="0x964" rate="8600" format="s8"/>
+            <sample addr="0x081439F4" len="0xBA36" rate="8600" format="s8"/>
+            <sample addr="0x0814F438" len="0x14AA" rate="8600" format="s8"/>
+            <sample addr="0x081508F0" len="0x14AA" rate="8600" format="s8"/>
+            <sample addr="0x08151DA8" len="0x14AA" rate="8600" format="s8"/>
+            <sample addr="0x08153260" len="0xF06" rate="8600" format="s8"/>
+            <sample addr="0x08154174" len="0x4572" rate="8600" format="s8"/>
+            <sample addr="0x081586F4" len="0xC66" rate="8600" format="s8"/>
+            <sample addr="0x08159368" len="0x10B7" rate="8600" format="s8"/>
+            <sample addr="0x0815A42C" len="0x1096" rate="8600" format="s8"/>
+            <sample addr="0x0815B4D0" len="0x31D" rate="8600" format="s8"/>
+            <sample addr="0x0816D3D8" len="0x31F26" rate="8600" format="s8"/>
+            <sample addr="0x0819F30C" len="0x17CCF" rate="8600" format="s8"/>
+            <sample addr="0x081C2908" len="0x24D3E" rate="8600" format="s8"/>
+            <sample addr="0x0820D4A8" len="0x6E2" rate="8600" format="s8"/>
+            <sample addr="0x0820DB98" len="0x29C" rate="8600" format="s8"/>
+            <sample addr="0x0820DE40" len="0x292B" rate="8600" format="s8"/>
+            <sample addr="0x08210778" len="0x13CD" rate="8600" format="s8"/>
+            <sample addr="0x08211B54" len="0x1094" rate="8600" format="s8"/>
+            <sample addr="0x08212BF4" len="0x1197" rate="8600" format="s8"/>
+            <sample addr="0x08213D98" len="0xB68" rate="8600" format="s8"/>
+            <sample addr="0x0821490C" len="0x351A" rate="8600" format="s8"/>
+            <sample addr="0x08222B24" len="0x647" rate="8600" format="s8"/>
+            <sample addr="0x08223178" len="0x299" rate="8600" format="s8"/>
+            <sample addr="0x082235A0" len="0x7CC" rate="8600" format="s8"/>
+            <sample addr="0x08223D78" len="0xC31" rate="8600" format="s8"/>
+            <sample addr="0x082249B8" len="0x635" rate="8600" format="s8"/>
+            <sample addr="0x08224FFC" len="0x297" rate="8600" format="s8"/>
+            <sample addr="0x082252A0" len="0x734" rate="8600" format="s8"/>
+            <sample addr="0x082259E0" len="0x7C8" rate="8600" format="s8"/>
+            <sample addr="0x082261B4" len="0x6C1" rate="8600" format="s8"/>
+            <sample addr="0x08226884" len="0x10E5" rate="8600" format="s8"/>
+            <sample addr="0x08227978" len="0x18E9" rate="8600" format="s8"/>
+            <sample addr="0x08229270" len="0x1A16" rate="8600" format="s8"/>
+            <sample addr="0x0822AC94" len="0x39BB" rate="8600" format="s8"/>
+            <sample addr="0x0822E65C" len="0xF1F" rate="8600" format="s8"/>
+            <sample addr="0x082C13D4" len="0xCC3" rate="8600" format="s8"/>
+            <sample addr="0x082C20A4" len="0x6F7" rate="8600" format="s8"/>
+            <sample addr="0x082C27A8" len="0xC29" rate="8600" format="s8"/>
+            <sample addr="0x082C33E0" len="0x4B8" rate="8600" format="s8"/>
+            <sample addr="0x082C38A4" len="0x1A5" rate="8600" format="s8"/>
+            <sample addr="0x083C1864" len="0xC1C" rate="8600" format="s8"/>
+            <sample addr="0x083C248C" len="0xA3C" rate="8600" format="s8"/>
+            <sample addr="0x083C2ED4" len="0x1034" rate="8600" format="s8"/>
+            <sample addr="0x083CD738" len="0x249C" rate="8600" format="s8"/>
+            <sample addr="0x083CFBE0" len="0x2008" rate="8600" format="s8"/>
+            <sample addr="0x083D443C" len="0x1423" rate="8600" format="s8"/>
+            <sample addr="0x083D586C" len="0x611" rate="8600" format="s8"/>
+            <sample addr="0x083D5E8C" len="0x3A4" rate="8600" format="s8"/>
+            <sample addr="0x083D623C" len="0x7CC" rate="8600" format="s8"/>
+            <sample addr="0x083D6A14" len="0x994" rate="8600" format="s8"/>
+            <sample addr="0x083D922C" len="0x3E4" rate="8600" format="s8"/>
+            <sample addr="0x083D961C" len="0x3DC" rate="8600" format="s8"/>
+            <sample addr="0x083DB274" len="0xC84" rate="8600" format="s8"/>
+            <sample addr="0x083DBF04" len="0xB77" rate="8600" format="s8"/>
+            <sample addr="0x083DCA88" len="0x1F14" rate="8600" format="s8"/>
+            <sample addr="0x083DE9A8" len="0x17F4" rate="8600" format="s8"/>
+            <sample addr="0x083E01A8" len="0x18AC" rate="8600" format="s8"/>
+            <sample addr="0x083E1A60" len="0xDBC" rate="8600" format="s8"/>
+            <sample addr="0x083E5860" len="0x6CC" rate="8600" format="s8"/>
+            <sample addr="0x083E5F38" len="0xE5C" rate="8600" format="s8"/>
+            <sample addr="0x083E6DA0" len="0x1ACC" rate="8600" format="s8"/>
+            <sample addr="0x083E8878" len="0x304" rate="8600" format="s8"/>
+            <sample addr="0x083E8B88" len="0x32D" rate="8600" format="s8"/>
+            <sample addr="0x083E8EC4" len="0x1434" rate="8600" format="s8"/>
+            <sample addr="0x083EA304" len="0xF64" rate="8600" format="s8"/>
+            <sample addr="0x083EB274" len="0x132C" rate="8600" format="s8"/>
+            <sample addr="0x083EC5AC" len="0x198E" rate="8600" format="s8"/>
+            <sample addr="0x083EDF48" len="0xFA4" rate="8600" format="s8"/>
+            <sample addr="0x083EEEF8" len="0x1418" rate="8600" format="s8"/>
+            <sample addr="0x083F031C" len="0xD32" rate="8600" format="s8"/>
+            <sample addr="0x083F105C" len="0x2738" rate="8600" format="s8"/>
+            <sample addr="0x083F37A0" len="0x1BBA" rate="8600" format="s8"/>
+            <sample addr="0x083F675C" len="0x5DC" rate="8600" format="s8"/>
+            <sample addr="0x083F6D44" len="0x1C6E" rate="8600" format="s8"/>
+            <sample addr="0x083F89C0" len="0x1AC0" rate="8600" format="s8"/>
+            <sample addr="0x083FA48C" len="0x1BB0" rate="8600" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -21441,8 +23222,154 @@
     <crc32>B0FDDB8F</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x0809EB30), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 8600 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Music" engine="PCM">
+          <samples>
+            <sample addr="0x0812FBB0" len="0x4786" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08134344" len="0xD43A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0818B39C" len="0x2D12" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0818E0BC" len="0x8BEE" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081BBA0C" len="0x8B28" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081C4540" len="0xC320" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081F0794" len="0x4D6C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081F550C" len="0x5F6C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08207EE8" len="0xA4C2" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082123B8" len="0x3362" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08215728" len="0x363E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08218D74" len="0xE02A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08226DAC" len="0x3594" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0822A34C" len="0x8F10" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08233268" len="0x8FCA" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0823C240" len="0x8FA4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082451F0" len="0x11F78" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08257174" len="0x48E8" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0825BA68" len="0x48FA" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08260370" len="0x4936" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08264D14" len="0x35014" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08322C04" len="0x3D54" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08326964" len="0x3D7C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0832A6EC" len="0x3D7C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0832E474" len="0x7904" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08335D84" len="0x7954" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0833D6E4" len="0x7954" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08345044" len="0x1D4C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08346D9C" len="0x3AFC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0834A8A4" len="0x3AFC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0834E3AC" len="0x8494" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0835684C" len="0x8494" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0835ECEC" len="0x233C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08361034" len="0x2364" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083633A4" len="0x238C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0836573C" len="0x23B4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08367AFC" len="0xF5DC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083770E4" len="0xF5DC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083866CC" len="0x742C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0838DB04" len="0x15F4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0838F104" len="0x5884" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08394994" len="0x24BE" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08396E60" len="0x9254" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083A00C0" len="0x729C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083A9A18" len="0x4994" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083AE3B8" len="0x9C4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083AED88" len="0x14C2" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083B0258" len="0x1A3E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083B1CA4" len="0x158A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083B76F8" len="0x283C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083BCEB8" len="0x1E6C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083BF508" len="0x1862" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083C832C" len="0x302C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083DAE6C" len="0x13E8" rate="8600" format="adpcm" codec="massmedia"/>
+          </samples>
+        </program>
+        <program id="2" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x0810E1D0" len="0xC65" rate="8600" format="s8"/>
+            <sample addr="0x0810EE44" len="0x1CCE" rate="8600" format="s8"/>
+            <sample addr="0x08110B20" len="0x136D" rate="8600" format="s8"/>
+            <sample addr="0x08111E9C" len="0x1AA3" rate="8600" format="s8"/>
+            <sample addr="0x0811394C" len="0x34C" rate="8600" format="s8"/>
+            <sample addr="0x08113CA4" len="0x2820" rate="8600" format="s8"/>
+            <sample addr="0x081164D0" len="0x83A" rate="8600" format="s8"/>
+            <sample addr="0x08116D18" len="0x712" rate="8600" format="s8"/>
+            <sample addr="0x08117438" len="0x964" rate="8600" format="s8"/>
+            <sample addr="0x08117DA8" len="0xBA36" rate="8600" format="s8"/>
+            <sample addr="0x081237EC" len="0x14AA" rate="8600" format="s8"/>
+            <sample addr="0x08124CA4" len="0x14AA" rate="8600" format="s8"/>
+            <sample addr="0x0812615C" len="0x14AA" rate="8600" format="s8"/>
+            <sample addr="0x08127614" len="0xF06" rate="8600" format="s8"/>
+            <sample addr="0x08128528" len="0x4572" rate="8600" format="s8"/>
+            <sample addr="0x0812CAA8" len="0xC66" rate="8600" format="s8"/>
+            <sample addr="0x0812D71C" len="0x10B7" rate="8600" format="s8"/>
+            <sample addr="0x0812E7E0" len="0x1096" rate="8600" format="s8"/>
+            <sample addr="0x0812F884" len="0x31D" rate="8600" format="s8"/>
+            <sample addr="0x0814178C" len="0x31F26" rate="8600" format="s8"/>
+            <sample addr="0x081736C0" len="0x17CCF" rate="8600" format="s8"/>
+            <sample addr="0x08196CBC" len="0x24D3E" rate="8600" format="s8"/>
+            <sample addr="0x081E5E08" len="0x6E2" rate="8600" format="s8"/>
+            <sample addr="0x081E64F8" len="0x29C" rate="8600" format="s8"/>
+            <sample addr="0x081E67A0" len="0x292B" rate="8600" format="s8"/>
+            <sample addr="0x081E90D8" len="0x13CD" rate="8600" format="s8"/>
+            <sample addr="0x081EA4B4" len="0x1094" rate="8600" format="s8"/>
+            <sample addr="0x081EB554" len="0x1197" rate="8600" format="s8"/>
+            <sample addr="0x081EC6F8" len="0xB68" rate="8600" format="s8"/>
+            <sample addr="0x081ED26C" len="0x351A" rate="8600" format="s8"/>
+            <sample addr="0x081FB484" len="0x647" rate="8600" format="s8"/>
+            <sample addr="0x081FBAD8" len="0x299" rate="8600" format="s8"/>
+            <sample addr="0x081FBF00" len="0x7CC" rate="8600" format="s8"/>
+            <sample addr="0x081FC6D8" len="0xC31" rate="8600" format="s8"/>
+            <sample addr="0x081FD318" len="0x635" rate="8600" format="s8"/>
+            <sample addr="0x081FD95C" len="0x297" rate="8600" format="s8"/>
+            <sample addr="0x081FDC00" len="0x734" rate="8600" format="s8"/>
+            <sample addr="0x081FE340" len="0x7C8" rate="8600" format="s8"/>
+            <sample addr="0x081FEB14" len="0x6C1" rate="8600" format="s8"/>
+            <sample addr="0x081FF1E4" len="0x10E5" rate="8600" format="s8"/>
+            <sample addr="0x082002D8" len="0x18E9" rate="8600" format="s8"/>
+            <sample addr="0x08201BD0" len="0x1A16" rate="8600" format="s8"/>
+            <sample addr="0x082035F4" len="0x39BB" rate="8600" format="s8"/>
+            <sample addr="0x08206FBC" len="0xF1F" rate="8600" format="s8"/>
+            <sample addr="0x08299D34" len="0xCC3" rate="8600" format="s8"/>
+            <sample addr="0x0829AA04" len="0x6F7" rate="8600" format="s8"/>
+            <sample addr="0x0829B108" len="0xC29" rate="8600" format="s8"/>
+            <sample addr="0x0829BD40" len="0x4B8" rate="8600" format="s8"/>
+            <sample addr="0x0829C204" len="0x1A5" rate="8600" format="s8"/>
+            <sample addr="0x083A7368" len="0xC1C" rate="8600" format="s8"/>
+            <sample addr="0x083A7F90" len="0xA3C" rate="8600" format="s8"/>
+            <sample addr="0x083A89D8" len="0x1034" rate="8600" format="s8"/>
+            <sample addr="0x083B323C" len="0x249C" rate="8600" format="s8"/>
+            <sample addr="0x083B56E4" len="0x2008" rate="8600" format="s8"/>
+            <sample addr="0x083B9F40" len="0x1423" rate="8600" format="s8"/>
+            <sample addr="0x083BB370" len="0x611" rate="8600" format="s8"/>
+            <sample addr="0x083BB990" len="0x3A4" rate="8600" format="s8"/>
+            <sample addr="0x083BBD40" len="0x7CC" rate="8600" format="s8"/>
+            <sample addr="0x083BC518" len="0x994" rate="8600" format="s8"/>
+            <sample addr="0x083BED30" len="0x3E4" rate="8600" format="s8"/>
+            <sample addr="0x083BF120" len="0x3DC" rate="8600" format="s8"/>
+            <sample addr="0x083C0D78" len="0xC84" rate="8600" format="s8"/>
+            <sample addr="0x083C1A08" len="0xB77" rate="8600" format="s8"/>
+            <sample addr="0x083C258C" len="0x1F14" rate="8600" format="s8"/>
+            <sample addr="0x083C44AC" len="0x17F4" rate="8600" format="s8"/>
+            <sample addr="0x083C5CAC" len="0x18AC" rate="8600" format="s8"/>
+            <sample addr="0x083C7564" len="0xDBC" rate="8600" format="s8"/>
+            <sample addr="0x083CB364" len="0x6CC" rate="8600" format="s8"/>
+            <sample addr="0x083CBA3C" len="0xE5C" rate="8600" format="s8"/>
+            <sample addr="0x083CC8A4" len="0x1ACC" rate="8600" format="s8"/>
+            <sample addr="0x083CE37C" len="0x304" rate="8600" format="s8"/>
+            <sample addr="0x083CE68C" len="0x32D" rate="8600" format="s8"/>
+            <sample addr="0x083CE9C8" len="0x1434" rate="8600" format="s8"/>
+            <sample addr="0x083CFE08" len="0xF64" rate="8600" format="s8"/>
+            <sample addr="0x083D0D78" len="0x132C" rate="8600" format="s8"/>
+            <sample addr="0x083D20B0" len="0x198E" rate="8600" format="s8"/>
+            <sample addr="0x083D3A4C" len="0xFA4" rate="8600" format="s8"/>
+            <sample addr="0x083D49FC" len="0x1418" rate="8600" format="s8"/>
+            <sample addr="0x083D5E20" len="0xD32" rate="8600" format="s8"/>
+            <sample addr="0x083D6B60" len="0x2738" rate="8600" format="s8"/>
+            <sample addr="0x083D92A4" len="0x1BBA" rate="8600" format="s8"/>
+            <sample addr="0x083DC260" len="0x5DC" rate="8600" format="s8"/>
+            <sample addr="0x083DC848" len="0x1C6E" rate="8600" format="s8"/>
+            <sample addr="0x083DE4C4" len="0x1AC0" rate="8600" format="s8"/>
+            <sample addr="0x083DFF90" len="0x1BB0" rate="8600" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -21453,8 +23380,154 @@
     <crc32>6E5C16F4</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x0809D230), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 8600 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Music" engine="PCM">
+          <samples>
+            <sample addr="0x0815B7FC" len="0x4786" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0815FF90" len="0xD43A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081B6FE8" len="0x2D12" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081B9D08" len="0x8BEE" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081E7658" len="0x8B28" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081F018C" len="0xC320" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08217E34" len="0x4D6C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0821CBAC" len="0x5F6C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0822F588" len="0xA4C2" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08239A58" len="0x3362" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0823CDC8" len="0x363E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08240414" len="0xE02A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0824E44C" len="0x3594" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082519EC" len="0x8F10" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0825A908" len="0x8FCA" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082638E0" len="0x8FA4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0826C890" len="0x11F78" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0827E814" len="0x48E8" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08283108" len="0x48FA" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08287A10" len="0x4936" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0828C3B4" len="0x35014" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0833D100" len="0x3D54" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08340E60" len="0x3D7C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08344BE8" len="0x3D7C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08348970" len="0x7904" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08350280" len="0x7954" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08357BE0" len="0x7954" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0835F540" len="0x1D4C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08361298" len="0x3AFC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08364DA0" len="0x3AFC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083688A8" len="0x8494" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08370D48" len="0x8494" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083791E8" len="0x233C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0837B530" len="0x2364" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0837D8A0" len="0x238C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0837FC38" len="0x23B4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08381FF8" len="0xF5DC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083915E0" len="0xF5DC" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083A0BC8" len="0x742C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083A8000" len="0x15F4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083A9600" len="0x5884" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083AEE90" len="0x24BE" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083B135C" len="0x9254" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083BA5BC" len="0x729C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083C3F14" len="0x4994" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083C88B4" len="0x9C4" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083C9284" len="0x14C2" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083CA754" len="0x1A3E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083CC1A0" len="0x158A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083D1BF4" len="0x283C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083D73B4" len="0x1E6C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083D9A04" len="0x1862" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083E2828" len="0x302C" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x083F5368" len="0x13E8" rate="8600" format="adpcm" codec="massmedia"/>
+          </samples>
+        </program>
+        <program id="2" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x08139E1C" len="0xC65" rate="8600" format="s8"/>
+            <sample addr="0x0813AA90" len="0x1CCE" rate="8600" format="s8"/>
+            <sample addr="0x0813C76C" len="0x136D" rate="8600" format="s8"/>
+            <sample addr="0x0813DAE8" len="0x1AA3" rate="8600" format="s8"/>
+            <sample addr="0x0813F598" len="0x34C" rate="8600" format="s8"/>
+            <sample addr="0x0813F8F0" len="0x2820" rate="8600" format="s8"/>
+            <sample addr="0x0814211C" len="0x83A" rate="8600" format="s8"/>
+            <sample addr="0x08142964" len="0x712" rate="8600" format="s8"/>
+            <sample addr="0x08143084" len="0x964" rate="8600" format="s8"/>
+            <sample addr="0x081439F4" len="0xBA36" rate="8600" format="s8"/>
+            <sample addr="0x0814F438" len="0x14AA" rate="8600" format="s8"/>
+            <sample addr="0x081508F0" len="0x14AA" rate="8600" format="s8"/>
+            <sample addr="0x08151DA8" len="0x14AA" rate="8600" format="s8"/>
+            <sample addr="0x08153260" len="0xF06" rate="8600" format="s8"/>
+            <sample addr="0x08154174" len="0x4572" rate="8600" format="s8"/>
+            <sample addr="0x081586F4" len="0xC66" rate="8600" format="s8"/>
+            <sample addr="0x08159368" len="0x10B7" rate="8600" format="s8"/>
+            <sample addr="0x0815A42C" len="0x1096" rate="8600" format="s8"/>
+            <sample addr="0x0815B4D0" len="0x31D" rate="8600" format="s8"/>
+            <sample addr="0x0816D3D8" len="0x31F26" rate="8600" format="s8"/>
+            <sample addr="0x0819F30C" len="0x17CCF" rate="8600" format="s8"/>
+            <sample addr="0x081C2908" len="0x24D3E" rate="8600" format="s8"/>
+            <sample addr="0x0820D4A8" len="0x6E2" rate="8600" format="s8"/>
+            <sample addr="0x0820DB98" len="0x29C" rate="8600" format="s8"/>
+            <sample addr="0x0820DE40" len="0x292B" rate="8600" format="s8"/>
+            <sample addr="0x08210778" len="0x13CD" rate="8600" format="s8"/>
+            <sample addr="0x08211B54" len="0x1094" rate="8600" format="s8"/>
+            <sample addr="0x08212BF4" len="0x1197" rate="8600" format="s8"/>
+            <sample addr="0x08213D98" len="0xB68" rate="8600" format="s8"/>
+            <sample addr="0x0821490C" len="0x351A" rate="8600" format="s8"/>
+            <sample addr="0x08222B24" len="0x647" rate="8600" format="s8"/>
+            <sample addr="0x08223178" len="0x299" rate="8600" format="s8"/>
+            <sample addr="0x082235A0" len="0x7CC" rate="8600" format="s8"/>
+            <sample addr="0x08223D78" len="0xC31" rate="8600" format="s8"/>
+            <sample addr="0x082249B8" len="0x635" rate="8600" format="s8"/>
+            <sample addr="0x08224FFC" len="0x297" rate="8600" format="s8"/>
+            <sample addr="0x082252A0" len="0x734" rate="8600" format="s8"/>
+            <sample addr="0x082259E0" len="0x7C8" rate="8600" format="s8"/>
+            <sample addr="0x082261B4" len="0x6C1" rate="8600" format="s8"/>
+            <sample addr="0x08226884" len="0x10E5" rate="8600" format="s8"/>
+            <sample addr="0x08227978" len="0x18E9" rate="8600" format="s8"/>
+            <sample addr="0x08229270" len="0x1A16" rate="8600" format="s8"/>
+            <sample addr="0x0822AC94" len="0x39BB" rate="8600" format="s8"/>
+            <sample addr="0x0822E65C" len="0xF1F" rate="8600" format="s8"/>
+            <sample addr="0x082C13D4" len="0xCC3" rate="8600" format="s8"/>
+            <sample addr="0x082C20A4" len="0x6F7" rate="8600" format="s8"/>
+            <sample addr="0x082C27A8" len="0xC29" rate="8600" format="s8"/>
+            <sample addr="0x082C33E0" len="0x4B8" rate="8600" format="s8"/>
+            <sample addr="0x082C38A4" len="0x1A5" rate="8600" format="s8"/>
+            <sample addr="0x083C1864" len="0xC1C" rate="8600" format="s8"/>
+            <sample addr="0x083C248C" len="0xA3C" rate="8600" format="s8"/>
+            <sample addr="0x083C2ED4" len="0x1034" rate="8600" format="s8"/>
+            <sample addr="0x083CD738" len="0x249C" rate="8600" format="s8"/>
+            <sample addr="0x083CFBE0" len="0x2008" rate="8600" format="s8"/>
+            <sample addr="0x083D443C" len="0x1423" rate="8600" format="s8"/>
+            <sample addr="0x083D586C" len="0x611" rate="8600" format="s8"/>
+            <sample addr="0x083D5E8C" len="0x3A4" rate="8600" format="s8"/>
+            <sample addr="0x083D623C" len="0x7CC" rate="8600" format="s8"/>
+            <sample addr="0x083D6A14" len="0x994" rate="8600" format="s8"/>
+            <sample addr="0x083D922C" len="0x3E4" rate="8600" format="s8"/>
+            <sample addr="0x083D961C" len="0x3DC" rate="8600" format="s8"/>
+            <sample addr="0x083DB274" len="0xC84" rate="8600" format="s8"/>
+            <sample addr="0x083DBF04" len="0xB77" rate="8600" format="s8"/>
+            <sample addr="0x083DCA88" len="0x1F14" rate="8600" format="s8"/>
+            <sample addr="0x083DE9A8" len="0x17F4" rate="8600" format="s8"/>
+            <sample addr="0x083E01A8" len="0x18AC" rate="8600" format="s8"/>
+            <sample addr="0x083E1A60" len="0xDBC" rate="8600" format="s8"/>
+            <sample addr="0x083E5860" len="0x6CC" rate="8600" format="s8"/>
+            <sample addr="0x083E5F38" len="0xE5C" rate="8600" format="s8"/>
+            <sample addr="0x083E6DA0" len="0x1ACC" rate="8600" format="s8"/>
+            <sample addr="0x083E8878" len="0x304" rate="8600" format="s8"/>
+            <sample addr="0x083E8B88" len="0x32D" rate="8600" format="s8"/>
+            <sample addr="0x083E8EC4" len="0x1434" rate="8600" format="s8"/>
+            <sample addr="0x083EA304" len="0xF64" rate="8600" format="s8"/>
+            <sample addr="0x083EB274" len="0x132C" rate="8600" format="s8"/>
+            <sample addr="0x083EC5AC" len="0x198E" rate="8600" format="s8"/>
+            <sample addr="0x083EDF48" len="0xFA4" rate="8600" format="s8"/>
+            <sample addr="0x083EEEF8" len="0x1418" rate="8600" format="s8"/>
+            <sample addr="0x083F031C" len="0xD32" rate="8600" format="s8"/>
+            <sample addr="0x083F105C" len="0x2738" rate="8600" format="s8"/>
+            <sample addr="0x083F37A0" len="0x1BBA" rate="8600" format="s8"/>
+            <sample addr="0x083F675C" len="0x5DC" rate="8600" format="s8"/>
+            <sample addr="0x083F6D44" len="0x1C6E" rate="8600" format="s8"/>
+            <sample addr="0x083F89C0" len="0x1AC0" rate="8600" format="s8"/>
+            <sample addr="0x083FA48C" len="0x1BB0" rate="8600" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -21855,7 +23928,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v1 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -23740,7 +25813,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -23752,7 +25825,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -25165,8 +27238,106 @@
     <crc32>53D1A142</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x0807EC70), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 8600 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Music" engine="PCM">
+          <samples>
+            <sample addr="0x08177DA0" len="0x431A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0817C0C8" len="0x3D71A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081B97F0" len="0x396D2" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081F2ED0" len="0x1A0A0" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0820CF7C" len="0x62C42" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0826FBCC" len="0x4094" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08273C6C" len="0x4735E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082BAFD8" len="0x619C6" rate="8600" format="adpcm" codec="massmedia"/>
+          </samples>
+        </program>
+        <program id="2" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x0831C9AC" len="0x218A" rate="8600" format="s8"/>
+            <sample addr="0x0831EB44" len="0x120B" rate="8600" format="s8"/>
+            <sample addr="0x0831FD5C" len="0x3840" rate="8600" format="s8"/>
+            <sample addr="0x083235A8" len="0x39CB" rate="8600" format="s8"/>
+            <sample addr="0x08326F80" len="0x2BBA" rate="8600" format="s8"/>
+            <sample addr="0x08329B48" len="0x3777" rate="8600" format="s8"/>
+            <sample addr="0x0832D2CC" len="0x326B" rate="8600" format="s8"/>
+            <sample addr="0x08330544" len="0x1C50" rate="8600" format="s8"/>
+            <sample addr="0x083321A0" len="0x1EFC" rate="8600" format="s8"/>
+            <sample addr="0x083340A8" len="0x13FB" rate="8600" format="s8"/>
+            <sample addr="0x083354B0" len="0x2DFC" rate="8600" format="s8"/>
+            <sample addr="0x083382B8" len="0x21B1" rate="8600" format="s8"/>
+            <sample addr="0x0833A478" len="0x3432" rate="8600" format="s8"/>
+            <sample addr="0x0833D8B8" len="0x1119" rate="8600" format="s8"/>
+            <sample addr="0x0833E9E0" len="0x1110" rate="8600" format="s8"/>
+            <sample addr="0x0833FAFC" len="0xEE8" rate="8600" format="s8"/>
+            <sample addr="0x083409F0" len="0xDA6" rate="8600" format="s8"/>
+            <sample addr="0x083417A4" len="0x104B" rate="8600" format="s8"/>
+            <sample addr="0x083427FC" len="0x1D0E" rate="8600" format="s8"/>
+            <sample addr="0x08344518" len="0xE44" rate="8600" format="s8"/>
+            <sample addr="0x08345368" len="0x13B5" rate="8600" format="s8"/>
+            <sample addr="0x0834672C" len="0x12C8" rate="8600" format="s8"/>
+            <sample addr="0x08347A00" len="0xF00" rate="8600" format="s8"/>
+            <sample addr="0x0834890C" len="0x1668" rate="8600" format="s8"/>
+            <sample addr="0x08349F80" len="0x1384" rate="8600" format="s8"/>
+            <sample addr="0x0834B310" len="0x1119" rate="8600" format="s8"/>
+            <sample addr="0x0834C438" len="0x13C5" rate="8600" format="s8"/>
+            <sample addr="0x0834D80C" len="0x139F" rate="8600" format="s8"/>
+            <sample addr="0x0834EBB8" len="0x22F1" rate="8600" format="s8"/>
+            <sample addr="0x08350EB8" len="0x1BB5" rate="8600" format="s8"/>
+            <sample addr="0x08352A7C" len="0x23B3" rate="8600" format="s8"/>
+            <sample addr="0x08354E3C" len="0x38FA" rate="8600" format="s8"/>
+            <sample addr="0x08358744" len="0x25B1" rate="8600" format="s8"/>
+            <sample addr="0x0835AD04" len="0x2B2B" rate="8600" format="s8"/>
+            <sample addr="0x0835D83C" len="0x2464" rate="8600" format="s8"/>
+            <sample addr="0x0835FCAC" len="0x1B80" rate="8600" format="s8"/>
+            <sample addr="0x08361838" len="0x1EFC" rate="8600" format="s8"/>
+            <sample addr="0x08363740" len="0x230E" rate="8600" format="s8"/>
+            <sample addr="0x08365A5C" len="0x5776" rate="8600" format="s8"/>
+            <sample addr="0x0836B1E0" len="0x581E" rate="8600" format="s8"/>
+            <sample addr="0x08370A0C" len="0x40A0" rate="8600" format="s8"/>
+            <sample addr="0x08374AB8" len="0x1DDF" rate="8600" format="s8"/>
+            <sample addr="0x083768A4" len="0x2820" rate="8600" format="s8"/>
+            <sample addr="0x083790D0" len="0x2C85" rate="8600" format="s8"/>
+            <sample addr="0x0837BD64" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x0837D6C0" len="0x18B" rate="8600" format="s8"/>
+            <sample addr="0x0837D858" len="0xB14" rate="8600" format="s8"/>
+            <sample addr="0x0837E378" len="0x761" rate="8600" format="s8"/>
+            <sample addr="0x0837EAE8" len="0x128C" rate="8600" format="s8"/>
+            <sample addr="0x0837FD80" len="0x935" rate="8600" format="s8"/>
+            <sample addr="0x083806C4" len="0xFEE" rate="8600" format="s8"/>
+            <sample addr="0x083816C0" len="0x7DA" rate="8600" format="s8"/>
+            <sample addr="0x08381EA8" len="0x8EC" rate="8600" format="s8"/>
+            <sample addr="0x083827A0" len="0x2BF5" rate="8600" format="s8"/>
+            <sample addr="0x083853A4" len="0x11EB" rate="8600" format="s8"/>
+            <sample addr="0x0838659C" len="0xEC8" rate="8600" format="s8"/>
+            <sample addr="0x08387470" len="0x12A7" rate="8600" format="s8"/>
+            <sample addr="0x08388724" len="0xA28" rate="8600" format="s8"/>
+            <sample addr="0x08389158" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x0838AAB4" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x0838BC14" len="0x163D" rate="8600" format="s8"/>
+            <sample addr="0x0838D260" len="0x3568" rate="8600" format="s8"/>
+            <sample addr="0x083907D4" len="0x4F49" rate="8600" format="s8"/>
+            <sample addr="0x0839572C" len="0x12B1" rate="8600" format="s8"/>
+            <sample addr="0x083969EC" len="0x3CC8" rate="8600" format="s8"/>
+            <sample addr="0x0839A6C0" len="0x11FD" rate="8600" format="s8"/>
+            <sample addr="0x0839B8CC" len="0x3305" rate="8600" format="s8"/>
+            <sample addr="0x0839EBE0" len="0x510" rate="8600" format="s8"/>
+            <sample addr="0x0839F0FC" len="0x1055" rate="8600" format="s8"/>
+            <sample addr="0x083A0160" len="0x16A5" rate="8600" format="s8"/>
+            <sample addr="0x083A1814" len="0x43EF" rate="8600" format="s8"/>
+            <sample addr="0x083A5C10" len="0x435C" rate="8600" format="s8"/>
+            <sample addr="0x083A9F78" len="0x54AB" rate="8600" format="s8"/>
+            <sample addr="0x083AF430" len="0x53EB" rate="8600" format="s8"/>
+            <sample addr="0x083B4828" len="0xA230" rate="8600" format="s8"/>
+            <sample addr="0x083BEA64" len="0x9A58" rate="8600" format="s8"/>
+            <sample addr="0x083C84C8" len="0x136F" rate="8600" format="s8"/>
+            <sample addr="0x083C9844" len="0x2E72" rate="8600" format="s8"/>
+            <sample addr="0x083CC6C4" len="0x22DF" rate="8600" format="s8"/>
+            <sample addr="0x083CE9B0" len="0x4854" rate="8600" format="s8"/>
+            <sample addr="0x083D3210" len="0x22BE" rate="8600" format="s8"/>
+            <sample addr="0x083D54DC" len="0x33CE" rate="8600" format="s8"/>
+            <sample addr="0x083D88B8" len="0x3440" rate="8600" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -25177,8 +27348,106 @@
     <crc32>15F2DD16</crc32>
     <parts>
       <part id="1">
-        <!-- Mass Media: PCM-based, sample locations not found yet -->
-        <program id="1" engine="PCM" status="incomplete"/>
+        <!-- Mass Media's sound library: every sound is a resource of the game's BOLT archive (0x0807EC70), a {u8 format (0 = 8-bit PCM, 2 = IMA ADPCM), u8 bits, u16 rate (0 = the 8600 Hz mix rate), u32 length} header and its data -->
+        <program id="1" name="Music" engine="PCM">
+          <samples>
+            <sample addr="0x08177DA0" len="0x431A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0817C0C8" len="0x3D71A" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081B97F0" len="0x396D2" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x081F2ED0" len="0x1A0A0" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0820CF7C" len="0x62C42" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x0826FBCC" len="0x4094" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x08273C6C" len="0x4735E" rate="8600" format="adpcm" codec="massmedia"/>
+            <sample addr="0x082BAFD8" len="0x619C6" rate="8600" format="adpcm" codec="massmedia"/>
+          </samples>
+        </program>
+        <program id="2" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x0831C9AC" len="0x218A" rate="8600" format="s8"/>
+            <sample addr="0x0831EB44" len="0x120B" rate="8600" format="s8"/>
+            <sample addr="0x0831FD5C" len="0x3840" rate="8600" format="s8"/>
+            <sample addr="0x083235A8" len="0x39CB" rate="8600" format="s8"/>
+            <sample addr="0x08326F80" len="0x2BBA" rate="8600" format="s8"/>
+            <sample addr="0x08329B48" len="0x3777" rate="8600" format="s8"/>
+            <sample addr="0x0832D2CC" len="0x326B" rate="8600" format="s8"/>
+            <sample addr="0x08330544" len="0x1C50" rate="8600" format="s8"/>
+            <sample addr="0x083321A0" len="0x1EFC" rate="8600" format="s8"/>
+            <sample addr="0x083340A8" len="0x13FB" rate="8600" format="s8"/>
+            <sample addr="0x083354B0" len="0x2DFC" rate="8600" format="s8"/>
+            <sample addr="0x083382B8" len="0x21B1" rate="8600" format="s8"/>
+            <sample addr="0x0833A478" len="0x3432" rate="8600" format="s8"/>
+            <sample addr="0x0833D8B8" len="0x1119" rate="8600" format="s8"/>
+            <sample addr="0x0833E9E0" len="0x1110" rate="8600" format="s8"/>
+            <sample addr="0x0833FAFC" len="0xEE8" rate="8600" format="s8"/>
+            <sample addr="0x083409F0" len="0xDA6" rate="8600" format="s8"/>
+            <sample addr="0x083417A4" len="0x104B" rate="8600" format="s8"/>
+            <sample addr="0x083427FC" len="0x1D0E" rate="8600" format="s8"/>
+            <sample addr="0x08344518" len="0xE44" rate="8600" format="s8"/>
+            <sample addr="0x08345368" len="0x13B5" rate="8600" format="s8"/>
+            <sample addr="0x0834672C" len="0x12C8" rate="8600" format="s8"/>
+            <sample addr="0x08347A00" len="0xF00" rate="8600" format="s8"/>
+            <sample addr="0x0834890C" len="0x1668" rate="8600" format="s8"/>
+            <sample addr="0x08349F80" len="0x1384" rate="8600" format="s8"/>
+            <sample addr="0x0834B310" len="0x1119" rate="8600" format="s8"/>
+            <sample addr="0x0834C438" len="0x13C5" rate="8600" format="s8"/>
+            <sample addr="0x0834D80C" len="0x139F" rate="8600" format="s8"/>
+            <sample addr="0x0834EBB8" len="0x22F1" rate="8600" format="s8"/>
+            <sample addr="0x08350EB8" len="0x1BB5" rate="8600" format="s8"/>
+            <sample addr="0x08352A7C" len="0x23B3" rate="8600" format="s8"/>
+            <sample addr="0x08354E3C" len="0x38FA" rate="8600" format="s8"/>
+            <sample addr="0x08358744" len="0x25B1" rate="8600" format="s8"/>
+            <sample addr="0x0835AD04" len="0x2B2B" rate="8600" format="s8"/>
+            <sample addr="0x0835D83C" len="0x2464" rate="8600" format="s8"/>
+            <sample addr="0x0835FCAC" len="0x1B80" rate="8600" format="s8"/>
+            <sample addr="0x08361838" len="0x1EFC" rate="8600" format="s8"/>
+            <sample addr="0x08363740" len="0x230E" rate="8600" format="s8"/>
+            <sample addr="0x08365A5C" len="0x5776" rate="8600" format="s8"/>
+            <sample addr="0x0836B1E0" len="0x581E" rate="8600" format="s8"/>
+            <sample addr="0x08370A0C" len="0x40A0" rate="8600" format="s8"/>
+            <sample addr="0x08374AB8" len="0x1DDF" rate="8600" format="s8"/>
+            <sample addr="0x083768A4" len="0x2820" rate="8600" format="s8"/>
+            <sample addr="0x083790D0" len="0x2C85" rate="8600" format="s8"/>
+            <sample addr="0x0837BD64" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x0837D6C0" len="0x18B" rate="8600" format="s8"/>
+            <sample addr="0x0837D858" len="0xB14" rate="8600" format="s8"/>
+            <sample addr="0x0837E378" len="0x761" rate="8600" format="s8"/>
+            <sample addr="0x0837EAE8" len="0x128C" rate="8600" format="s8"/>
+            <sample addr="0x0837FD80" len="0x935" rate="8600" format="s8"/>
+            <sample addr="0x083806C4" len="0xFEE" rate="8600" format="s8"/>
+            <sample addr="0x083816C0" len="0x7DA" rate="8600" format="s8"/>
+            <sample addr="0x08381EA8" len="0x8EC" rate="8600" format="s8"/>
+            <sample addr="0x083827A0" len="0x2BF5" rate="8600" format="s8"/>
+            <sample addr="0x083853A4" len="0x11EB" rate="8600" format="s8"/>
+            <sample addr="0x0838659C" len="0xEC8" rate="8600" format="s8"/>
+            <sample addr="0x08387470" len="0x12A7" rate="8600" format="s8"/>
+            <sample addr="0x08388724" len="0xA28" rate="8600" format="s8"/>
+            <sample addr="0x08389158" len="0x194F" rate="8600" format="s8"/>
+            <sample addr="0x0838AAB4" len="0x1151" rate="8600" format="s8"/>
+            <sample addr="0x0838BC14" len="0x163D" rate="8600" format="s8"/>
+            <sample addr="0x0838D260" len="0x3568" rate="8600" format="s8"/>
+            <sample addr="0x083907D4" len="0x4F49" rate="8600" format="s8"/>
+            <sample addr="0x0839572C" len="0x12B1" rate="8600" format="s8"/>
+            <sample addr="0x083969EC" len="0x3CC8" rate="8600" format="s8"/>
+            <sample addr="0x0839A6C0" len="0x11FD" rate="8600" format="s8"/>
+            <sample addr="0x0839B8CC" len="0x3305" rate="8600" format="s8"/>
+            <sample addr="0x0839EBE0" len="0x510" rate="8600" format="s8"/>
+            <sample addr="0x0839F0FC" len="0x1055" rate="8600" format="s8"/>
+            <sample addr="0x083A0160" len="0x16A5" rate="8600" format="s8"/>
+            <sample addr="0x083A1814" len="0x43EF" rate="8600" format="s8"/>
+            <sample addr="0x083A5C10" len="0x435C" rate="8600" format="s8"/>
+            <sample addr="0x083A9F78" len="0x54AB" rate="8600" format="s8"/>
+            <sample addr="0x083AF430" len="0x53EB" rate="8600" format="s8"/>
+            <sample addr="0x083B4828" len="0xA230" rate="8600" format="s8"/>
+            <sample addr="0x083BEA64" len="0x9A58" rate="8600" format="s8"/>
+            <sample addr="0x083C84C8" len="0x136F" rate="8600" format="s8"/>
+            <sample addr="0x083C9844" len="0x2E72" rate="8600" format="s8"/>
+            <sample addr="0x083CC6C4" len="0x22DF" rate="8600" format="s8"/>
+            <sample addr="0x083CE9B0" len="0x4854" rate="8600" format="s8"/>
+            <sample addr="0x083D3210" len="0x22BE" rate="8600" format="s8"/>
+            <sample addr="0x083D54DC" len="0x33CE" rate="8600" format="s8"/>
+            <sample addr="0x083D88B8" len="0x3440" rate="8600" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -29075,8 +31344,10 @@
     <crc32>62A678AB</crc32>
     <parts>
       <part id="1">
-        <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <!-- GBAMODPlay v3; the game plays effects at 10512 Hz (its mix rate), and the voice clips (21-100, 103-107, chosen by language) at 8000 Hz; 101-102 are never played but sit among the voice clips -->
+        <program id="1" engine="GBAMODPLAY" sfxRate="10512">
+          <sfx id="21" to="107" rate="8000"/>
+        </program>
       </part>
     </parts>
   </rom>
@@ -29087,8 +31358,10 @@
     <crc32>0D58BA07</crc32>
     <parts>
       <part id="1">
-        <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <!-- GBAMODPlay v3; the game plays effects at 10512 Hz (its mix rate), and the voice clips (21-100, 103-107, chosen by language) at 8000 Hz; 101-102 are never played but sit among the voice clips -->
+        <program id="1" engine="GBAMODPLAY" sfxRate="10512">
+          <sfx id="21" to="107" rate="8000"/>
+        </program>
       </part>
     </parts>
   </rom>
@@ -29764,7 +32037,11 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <!-- the effects are 4-bit ADPCM, and the mixer plays each nibble for two samples of its 21024 Hz mix (the rate the game passes is not used for them); 403 is 8-bit PCM, played at 11025 Hz; 405 is played after the sound is set up with a 15282 Hz mix -->
+        <program id="1" engine="GBAMODPLAY" sfxRate="10512">
+          <sfx id="403" rate="11025"/>
+          <sfx id="405" rate="7641"/>
+        </program>
       </part>
     </parts>
   </rom>
@@ -29776,7 +32053,11 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <!-- the effects are 4-bit ADPCM, and the mixer plays each nibble for two samples of its 21024 Hz mix (the rate the game passes is not used for them); 403 is 8-bit PCM, played at 11025 Hz; 405 is played after the sound is set up with a 15282 Hz mix -->
+        <program id="1" engine="GBAMODPLAY" sfxRate="10512">
+          <sfx id="403" rate="11025"/>
+          <sfx id="405" rate="7641"/>
+        </program>
       </part>
     </parts>
   </rom>
@@ -31707,7 +33988,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -31719,7 +34000,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -31731,7 +34012,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -31743,7 +34024,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v3 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -34216,7 +36497,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v2 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY" sfxRate="11025"/>
       </part>
     </parts>
   </rom>
@@ -34228,7 +36509,7 @@
     <parts>
       <part id="1">
         <!-- GBAMODPlay v2 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY" sfxRate="11025"/>
       </part>
     </parts>
   </rom>
@@ -34535,7 +36816,7 @@
       </part>
       <part id="2" name="Asterix &amp; Obelix XXL">
         <!-- Game at file 0x800000 (header BLXP); GBAMODPlay v3 data at file 0xEC2E60 -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -35479,7 +37760,7 @@
       </part>
       <part id="2" name="Hot Wheels - Stunt Track Challenge">
         <!-- Game at file 0x800000 (header HOTWHEELS AOEP); GBAMODPlay v3 data at file 0x3EEAC of the game -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
     </parts>
   </rom>
@@ -35605,7 +37886,7 @@
       </part>
       <part id="2" name="LEGO Knights' Kingdom">
         <!-- Game at file 0x800000 (header LEGO_KNIGHTS BKNP); GBAMODPlay v3 data at file 0x401C4 of the game -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <program id="1" engine="GBAMODPLAY"/>
       </part>
       <part id="3" name="Menu">
         <!-- THQ MULTIGAME menu program (header at file 0x7F0000): its own mixer plays these two raw signed 8-bit samples at 10512 Hz (timer reload 0xF9C4), entries 7 and 8 of the menu's resource archive at 0x087F3028 -->
@@ -36917,8 +39198,10 @@
     <crc32>5813810F</crc32>
     <parts>
       <part id="1" name="Stuntman">
-        <!-- Game and menu at file 0x000000 (header COMPILATION1 BCSP); GBAMODPlay v3 data at file 0x3C859C -->
-        <program id="1" engine="GBAMODPLAY" status="incomplete"/>
+        <!-- Game and menu at file 0x000000 (header COMPILATION1 BCSP); GBAMODPlay v3 data at file 0x3C859C; effects at 10512 Hz, voice clips at 8000 Hz as in Stuntman -->
+        <program id="1" engine="GBAMODPLAY" sfxRate="10512">
+          <sfx id="21" to="107" rate="8000"/>
+        </program>
       </part>
       <part id="2" name="V-Rally 3">
         <!-- Game at file 0x400000 (header COMPILATION1 AVRP); QuickThunder per the compatibility sheet -->

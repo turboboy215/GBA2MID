@@ -51,6 +51,12 @@
     <ClInclude Include="GBAMOD.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Engine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RADriver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
     <ClInclude Include="MusyX.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -111,6 +117,12 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="GBAMOD.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Engine.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RADriver.c">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="MusyX.c">

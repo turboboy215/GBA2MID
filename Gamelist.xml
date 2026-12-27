@@ -206,7 +206,7 @@
     <crc32>14A28D68</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -443,7 +443,7 @@
     <crc32>90D759E2</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -454,7 +454,7 @@
     <crc32>8BA179B8</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -477,7 +477,7 @@
     <crc32>A2F6BCDE</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -488,7 +488,7 @@
     <crc32>3A44FCD5</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -1242,7 +1242,7 @@
     <crc32>F053FFBF</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -1427,7 +1427,7 @@
     <crc32>840D11C1</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -1848,7 +1848,7 @@
     <crc32>65AC74CC</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2198,7 +2198,7 @@
     <crc32>52D8D101</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2209,7 +2209,7 @@
     <crc32>946787C0</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2220,7 +2220,7 @@
     <crc32>EC5D6AFD</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2231,7 +2231,7 @@
     <crc32>52FE8A62</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2375,7 +2375,7 @@
     <crc32>CBDA1D31</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2408,7 +2408,7 @@
     <crc32>3A8E31AF</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2420,7 +2420,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x08209700 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -2442,7 +2442,7 @@
     <crc32>28724CA5</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2761,7 +2761,7 @@
     <crc32>7C6D9EF3</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2772,7 +2772,7 @@
     <crc32>BA184025</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2831,7 +2831,7 @@
     <crc32>F2B06467</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -2842,7 +2842,7 @@
     <crc32>FF7987DA</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -3151,7 +3151,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x083D2B3C -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -3163,7 +3163,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x083D250C -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -3175,7 +3175,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x08755D90 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -3708,7 +3708,7 @@
     <crc32>B6D79476</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -4104,7 +4104,7 @@
     <crc32>4D540384</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -4214,7 +4214,7 @@
     <crc32>B30241E2</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -4225,7 +4225,7 @@
     <crc32>21E5A010</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -4388,7 +4388,7 @@
     <crc32>2AF65E94</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -4399,7 +4399,7 @@
     <crc32>02E0CCA4</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -4704,7 +4704,7 @@
     <crc32>7CFF011A</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -4715,7 +4715,7 @@
     <crc32>74BE9148</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -5116,7 +5116,7 @@
     <crc32>EDC0CCEE</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -5127,7 +5127,7 @@
     <crc32>066A2705</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -5248,7 +5248,7 @@
     <crc32>11A9B76E</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -5674,7 +5674,7 @@
     <crc32>E8BF28E2</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -5685,7 +5685,7 @@
     <crc32>22F19169</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -6553,7 +6553,7 @@
     <crc32>7DC40EDA</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -6836,7 +6836,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x087DD270 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -7166,7 +7166,7 @@
     <crc32>51F50F7D</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -8357,7 +8357,7 @@
     <crc32>14D28717</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -8501,7 +8501,7 @@
     <parts>
       <part id="1">
         <!-- Engine Software per the compatibility sheet (marked uncertain there) -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -8513,7 +8513,7 @@
     <parts>
       <part id="1">
         <!-- Engine Software per the compatibility sheet (marked uncertain there) -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -8831,7 +8831,7 @@
     <crc32>2FFF9BA9</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -8842,7 +8842,7 @@
     <crc32>1CE344CA</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -10362,7 +10362,7 @@
     <parts>
       <part id="1">
         <!-- Engine Software (per Will; the sheet had Ubi Soft, a mix-up with The Sum of All Fears) -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -10419,7 +10419,8 @@
     <crc32>1ABBC24F</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <!-- Engine Software: no music bank; the music is long 10512 Hz PCM clips in the sound effect bank (written to fx) -->
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -10430,7 +10431,8 @@
     <crc32>DA90F396</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <!-- Engine Software: no music bank; the music is long 10512 Hz PCM clips in the sound effect bank (written to fx) -->
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -10453,7 +10455,7 @@
     <crc32>928B4E05</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -10465,8 +10467,28 @@
     <crc32>07434E3A</crc32>
     <parts>
       <part id="1">
-        <!-- An unknown engine, different from the final release's GAX: no music, only sound effects, which differ from the final (per Will) -->
-        <program id="1" engine="UNKNOWN" status="incomplete"/>
+        <!-- not GAX like the final release: a simple DMA player (0x08008180) that streams one sound at a time to FIFO A, or to A and B for stereo sounds (type 2), at the rate in the sound's header; each sound is {u32 rate, u32 length, u32 type} followed by its signed 8-bit data; the 17 sounds lie back to back from 0x0823EC00, all mono (type 1) at 22050 Hz; no music, and the sound effects differ from the final (per Will) -->
+        <program id="1" name="Sound effects" engine="PCM">
+          <samples>
+            <sample addr="0x0823EC0C" len="0x4D8" rate="22050" format="s8"/>
+            <sample addr="0x0823F0F0" len="0x4D8" rate="22050" format="s8"/>
+            <sample addr="0x0823F5D4" len="0x81D8" rate="22050" format="s8"/>
+            <sample addr="0x082477B8" len="0x5D40" rate="22050" format="s8"/>
+            <sample addr="0x0824D504" len="0xA764" rate="22050" format="s8"/>
+            <sample addr="0x08257C74" len="0x20A0" rate="22050" format="s8"/>
+            <sample addr="0x08259D20" len="0x2C64" rate="22050" format="s8"/>
+            <sample addr="0x0825C990" len="0x32A0" rate="22050" format="s8"/>
+            <sample addr="0x0825FC3C" len="0x3380" rate="22050" format="s8"/>
+            <sample addr="0x08262FC8" len="0x7840" rate="22050" format="s8"/>
+            <sample addr="0x0826A814" len="0x270C" rate="22050" format="s8"/>
+            <sample addr="0x0826CF2C" len="0x8440" rate="22050" format="s8"/>
+            <sample addr="0x08275378" len="0x30A4" rate="22050" format="s8"/>
+            <sample addr="0x08278428" len="0xBE38" rate="22050" format="s8"/>
+            <sample addr="0x0828426C" len="0x1564" rate="22050" format="s8"/>
+            <sample addr="0x082857DC" len="0x2724" rate="22050" format="s8"/>
+            <sample addr="0x08287F0C" len="0x586C" rate="22050" format="s8"/>
+          </samples>
+        </program>
       </part>
     </parts>
   </rom>
@@ -11169,7 +11191,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x08762184 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -11181,7 +11203,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x08762140 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -11756,7 +11778,7 @@
     <crc32>36717B52</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -11767,7 +11789,7 @@
     <crc32>5F255362</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -12385,7 +12407,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x081A3130 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -12901,7 +12923,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x0818B4D8 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -12913,7 +12935,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x08187E34 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -13137,7 +13159,7 @@
     <crc32>DEBC5439</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -13352,7 +13374,7 @@
     <crc32>C340D5F7</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -13363,7 +13385,7 @@
     <crc32>7B31D4DA</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -13611,7 +13633,7 @@
     <crc32>74E787DC</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -13622,7 +13644,7 @@
     <crc32>C73658F9</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -14408,7 +14430,7 @@
     <crc32>31081996</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -14419,7 +14441,7 @@
     <crc32>EB25BB5B</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -14806,7 +14828,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x087B1024 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -15959,7 +15981,7 @@
     <crc32>7A7B060F</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -15970,7 +15992,7 @@
     <crc32>150BDD9E</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -16351,7 +16373,7 @@
     <crc32>63DF4D36</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -16362,7 +16384,7 @@
     <crc32>1B81CC00</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -16560,7 +16582,7 @@
     <crc32>5412A24D</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -16571,7 +16593,7 @@
     <crc32>C38F3530</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -16582,7 +16604,7 @@
     <crc32>D6101BC0</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -16593,7 +16615,7 @@
     <crc32>AD356FB9</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -17156,7 +17178,7 @@
     <crc32>2B8B3964</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -17794,7 +17816,8 @@
     <crc32>0B79A67B</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <!-- Engine Software: no music bank; the music is long 10512 Hz PCM clips in the sound effect bank (written to fx) -->
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -17938,7 +17961,7 @@
     <crc32>F9652B4D</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -18601,7 +18624,7 @@
     <crc32>AECD1301</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -18624,7 +18647,7 @@
     <crc32>296E1092</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -18635,7 +18658,7 @@
     <crc32>7D902B62</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -18670,7 +18693,7 @@
     <crc32>0B725A08</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -19848,7 +19871,7 @@
     <crc32>45DE1669</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -19859,7 +19882,7 @@
     <crc32>F3DC4E3E</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -19974,7 +19997,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x082AA5B0 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -19986,7 +20009,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x08250B1C -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -20473,7 +20496,7 @@
     <crc32>8CB19DA0</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -20484,7 +20507,7 @@
     <crc32>2FDBE7A8</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -20604,7 +20627,7 @@
     <crc32>7F21D693</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -20616,7 +20639,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x083D950C -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -20628,7 +20651,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x083D947C -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -20639,7 +20662,7 @@
     <crc32>03BBC0C9</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -20718,7 +20741,7 @@
     <crc32>17CD149A</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -22343,7 +22366,7 @@
     <crc32>828020E9</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -22410,7 +22433,7 @@
     <crc32>F0B0F53C</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -22421,7 +22444,7 @@
     <crc32>DDA9A035</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -22432,7 +22455,7 @@
     <crc32>FEAFBD72</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -23561,7 +23584,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x082DA340 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -23573,7 +23596,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x082DA100 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -23585,7 +23608,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x080D3B10 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -23597,7 +23620,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x080D3A58 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -23883,7 +23906,7 @@
     <crc32>FF5C9636</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -23894,7 +23917,7 @@
     <crc32>52919538</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -24114,7 +24137,7 @@
     <crc32>2DF9D7F0</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -24125,7 +24148,7 @@
     <crc32>8F15BF4C</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -25443,7 +25466,7 @@
     <crc32>F42B4E70</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -25454,7 +25477,7 @@
     <crc32>DBD04637</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -25465,7 +25488,7 @@
     <crc32>B9A7E60D</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -25801,7 +25824,7 @@
     <crc32>A959F638</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -25961,7 +25984,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x087E0284 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -25973,7 +25996,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x087D68A0 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -27156,7 +27179,7 @@
     <crc32>5EE9D6C5</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -27215,7 +27238,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x08084910 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -27227,7 +27250,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x08081DCC -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -27699,7 +27722,7 @@
     <crc32>D2E55FB5</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -27710,7 +27733,7 @@
     <crc32>C8F4FF1B</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -28056,7 +28079,7 @@
     <crc32>206933F5</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -28266,7 +28289,8 @@
     <crc32>C5C9B31B</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <!-- Engine Software's early layout: one song, unpacked patterns -->
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -28392,7 +28416,7 @@
     <crc32>F92140C0</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -28403,7 +28427,7 @@
     <crc32>3B8FFDF4</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -29353,7 +29377,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x083C8A7C -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -29365,7 +29389,7 @@
     <parts>
       <part id="1">
         <!-- "Not enough RAM for sound mixer" string at 0x083BD380 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -29530,7 +29554,7 @@
     <crc32>D940B43D</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -29541,7 +29565,7 @@
     <crc32>8BC90ADB</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -30087,7 +30111,7 @@
     <crc32>CF404AEE</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -30098,7 +30122,7 @@
     <crc32>72894E1B</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -30458,7 +30482,7 @@
     <crc32>2FA6DB95</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -30626,7 +30650,7 @@
     <crc32>033229A7</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -30775,7 +30799,7 @@
     <crc32>848F9D42</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -31012,7 +31036,7 @@
     <crc32>A41D22AD</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -31023,7 +31047,7 @@
     <crc32>94D2737A</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -31372,7 +31396,7 @@
     <crc32>383CF600</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -31383,7 +31407,7 @@
     <crc32>51A42F19</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -31583,7 +31607,7 @@
     <crc32>25123D97</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -31594,7 +31618,7 @@
     <crc32>5EC8EA61</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -31638,7 +31662,7 @@
     <crc32>F4634DBD</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -32866,7 +32890,7 @@
     <crc32>16C3CAC3</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -32877,7 +32901,7 @@
     <crc32>F74B3C7D</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -33346,7 +33370,7 @@
     <crc32>FFD0A045</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -33357,7 +33381,7 @@
     <crc32>47BC61B5</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -33850,7 +33874,7 @@
     <crc32>3E69A610</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -34512,7 +34536,7 @@
     <crc32>108C3535</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -34523,7 +34547,7 @@
     <crc32>CF467E1B</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -34623,7 +34647,7 @@
     <crc32>A13F76A5</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -34915,7 +34939,7 @@
     <crc32>B5213253</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -34992,7 +35016,7 @@
     <crc32>47B49060</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -35080,7 +35104,7 @@
     <crc32>A3CCF1EC</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -35091,7 +35115,7 @@
     <crc32>CAD6376C</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -35249,7 +35273,7 @@
     <crc32>E58EF9A2</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -35433,7 +35457,7 @@
     <crc32>E5A97A58</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -35444,7 +35468,7 @@
     <crc32>5B098A68</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -35477,7 +35501,7 @@
     <crc32>AFCB9CE8</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -35488,7 +35512,7 @@
     <crc32>1D6950A3</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -35901,7 +35925,7 @@
     <parts>
       <part id="1">
         <!-- Engine Software per the compatibility sheet -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -35913,7 +35937,7 @@
     <parts>
       <part id="1">
         <!-- Engine Software per the compatibility sheet -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -35972,7 +35996,7 @@
     <crc32>6DBBC17C</crc32>
     <parts>
       <part id="1">
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -36926,11 +36950,11 @@
     <parts>
       <part id="1" name="Cartoon Network - Block Party">
         <!-- Game at file 0x000000 (header CN SPEED&amp;BLK): the standalone Block Party (U) except one 4 KiB block. Engine Software per the compatibility sheet. -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
       <part id="2" name="Cartoon Network - Speedway">
         <!-- Game at file 0x400000 (blank header), relinked for that address. Engine Software per the compatibility sheet. -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -36942,11 +36966,11 @@
     <parts>
       <part id="1" name="Cartoon Network - Block Party">
         <!-- Game at file 0x000000 (header CNDOUBLEGAME): the standalone Block Party (U) except one 4 KiB block. Engine Software per the compatibility sheet. -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
       <part id="2" name="Cartoon Network - Speedway">
         <!-- Game at file 0x400000 (blank header), relinked for that address. Engine Software per the compatibility sheet. -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -37882,7 +37906,7 @@
       <!-- The sheet lists this cart as LEGO Bionicle and Knights' Kingdom. -->
       <part id="1" name="LEGO Bionicle - The Game">
         <!-- Game at file 0x000000 (header LEGOKK&amp;BB_EG); Engine Software per the compatibility sheet -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
       <part id="2" name="LEGO Knights' Kingdom">
         <!-- Game at file 0x800000 (header LEGO_KNIGHTS BKNP); GBAMODPlay v3 data at file 0x401C4 of the game -->
@@ -38261,11 +38285,11 @@
     <parts>
       <part id="1" name="Pac-Man World">
         <!-- RADriver ("Not enough RAM for sound mixer" string at 0x08035B58); both games are in one program (header PMWANDMPMMM at file 0x000000) -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
       <part id="2" name="Ms. Pac-Man - Maze Madness">
         <!-- RADriver, same program as part 1 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -38277,11 +38301,11 @@
     <parts>
       <part id="1" name="Pac-Man World">
         <!-- RADriver ("Not enough RAM for sound mixer" string at 0x08035B58); both games are in one program (header PMWANDMPMMM at file 0x000000) -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
       <part id="2" name="Ms. Pac-Man - Maze Madness">
         <!-- RADriver, same program as part 1 -->
-        <program id="1" engine="RADRIVER" status="incomplete"/>
+        <program id="1" engine="RADRIVER"/>
       </part>
     </parts>
   </rom>
@@ -39142,11 +39166,11 @@
     <parts>
       <part id="1" name="Titeuf - Ze Gagmachine">
         <!-- Engine Software per the compatibility sheet; game and menu at file 0x000000 (header TITEUF DUO) -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
       <part id="2" name="Titeuf - Mega Compet">
         <!-- Game at file 0x400000 (header TITEUF THE C BTCF); Engine Software -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
     </parts>
   </rom>
@@ -39217,7 +39241,7 @@
     <parts>
       <part id="1" name="Winnie the Pooh's Rumbly Tumbly Adventure">
         <!-- Engine Software per the compatibility sheet; game at file 0x000000 (header WINNIE-RM3) -->
-        <program id="1" engine="ENGINESOFT" status="incomplete"/>
+        <program id="1" engine="ENGINESOFT"/>
       </part>
       <part id="2" name="Rayman 3 - Hoodlum Havoc">
         <!-- Game at file 0x800000 (header RAYMAN 3 AYZP), relinked for that address -->

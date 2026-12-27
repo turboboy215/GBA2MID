@@ -164,6 +164,8 @@
     <ClInclude Include="KHStream.h" />
     <ClInclude Include="Krawall.h" />
     <ClInclude Include="GBAMOD.h" />
+    <ClInclude Include="Engine.h" />
+    <ClInclude Include="RADriver.h" />
     <ClInclude Include="MusyX.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="KCEO.h" />
@@ -188,6 +190,8 @@
     <ClCompile Include="KHStream.c" />
     <ClCompile Include="Krawall.c" />
     <ClCompile Include="GBAMOD.c" />
+    <ClCompile Include="Engine.c" />
+    <ClCompile Include="RADriver.c" />
     <ClCompile Include="MusyX.c" />
     <ClCompile Include="KCEO.c" />
     <ClCompile Include="NintSMA.c" />

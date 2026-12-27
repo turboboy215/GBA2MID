@@ -31,6 +31,8 @@ static unsigned long addrSize;		/*size of the multiboot image*/
 #include "KHStream.h"
 #include "Krawall.h"
 #include "GBAMOD.h"
+#include "Engine.h"
+#include "RADriver.h"
 #include "Sakura.h"
 #include "MVSDK.h"
 #include "PCM.h"
@@ -87,6 +89,8 @@ static const EngineProc engineProcs[ENGINE_COUNT] =
 	[ENGINE_KHSTREAM] = KHStreamProc,
 	[ENGINE_KRAWALL] = KrawallProc,
 	[ENGINE_GBAMODPLAY] = GBAModPlayProc,
+	[ENGINE_ENGINESOFT] = EngineSoftProc,
+	[ENGINE_RADRIVER] = RADriverProc,
 	[ENGINE_SAKURA] = SakuraProc,
 	[ENGINE_MVDK] = MVSDKProc,
 	[ENGINE_PCM] = PCMProc,
